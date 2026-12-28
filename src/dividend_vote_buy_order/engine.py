@@ -105,7 +105,12 @@ def summary(stocks, ledger):
         "remaining_after_top4_subtotal": round(sum(s.price for s in stocks[4:]), 2),
         "original_131_subtotal": round(sum(s.price for s in stocks[:131]), 2),
         "appended_subtotal": round(sum(s.price for s in stocks[131:]), 2),
-        "still_to_spend": round(sum(s.price for s in stocks if not s.bought), 2),
+        # Remaining cost to one full (voting) share of each stock, crediting
+        # fractional shares already held or scheduled (top-up cost).
+        "still_to_spend": round(sum(
+            max(0.0, 1.0 - (r["shares_owned_complete"] + r["scheduled_shares"])) * s.price
+            for s, r in zip(sorted(stocks, key=lambda x: x.rank), h)
+            if r["shares_owned_complete"] < 1), 2),
         "est_annual_dividend_all": round(sum(s.yearly_dividend for s in stocks), 3),
         "pct_stocks_bought": (sum(s.bought for s in stocks) / len(stocks)) if stocks else 0.0,
         "voting_ready_count": sum(r["voting_goal_status"] == "1+ Full Share" for r in h),
@@ -154,9 +159,14 @@ def music_distribution_summary(fund, ledger, stocks):
     withdrawals = []
     for x in all_withdrawals:
         linked = [e for e in ledger if e.withdrawal_id == x["withdrawal_id"] and e.status != "Cancelled"]
-        net = 0 if x.get("status") == "Cancelled" else float(x["gross_amount"]) - float(x.get("payout_fees") or 0)
+        expected_net = 0 if x.get("status") == "Cancelled" else float(x["gross_amount"]) - float(x.get("payout_fees") or 0)
+        # Pending money is expected, not received: net_received/remaining_cash
+        # stay 0 until status is Received.
+        net_received = expected_net if x.get("status") == "Received" else 0
         used = sum(e.net_cost for e in linked)
-        withdrawals.append({**x, "net_received": net, "used_for_stocks": used, "remaining_cash": net - used, "linked_trades": len(linked)})
+        withdrawals.append({**x, "expected_net": round(expected_net, 2), "net_received": round(net_received, 2),
+                            "used_for_stocks": used, "remaining_cash": round(net_received - used, 2),
+                            "linked_trades": len(linked)})
     known = sum(v["earnings"] for v in by_type.values() if v["earnings"] is not None)
     personal = list(fund.get("source_trace", []))
     if not personal:
@@ -230,3 +240,23 @@ def recommended_purchases(stocks, ledger, budget=None, limit=25):
     for i, row in enumerate(out, 1):
         row["recommendation_rank"] = i
     return out[:limit] if limit else out
+
+
+def pending_withdrawal_summary(fund):
+    """Pending (not yet received) withdrawal totals from funding data.
+
+    Derived from the withdrawal records, never hardcoded: when a pending
+    withdrawal is marked Received in the data, these totals drop to zero.
+    """
+    pending = []
+    for x in fund.get("withdrawals", []):
+        if x.get("status") == "Pending": pending.append(x)
+    for t in fund.get("royalty_types", []):
+        for x in t.get("withdrawals", []):
+            if x.get("status") == "Pending": pending.append(x)
+    gross = round(sum(float(x["gross_amount"]) for x in pending), 2)
+    fees = round(sum(float(x.get("payout_fees") or 0) for x in pending), 2)
+    return {"pending_withdrawal_gross": gross, "pending_payout_fees": fees,
+            "pending_expected_net": round(gross - fees, 2),
+            "pending_status": "Pending, not cash in hand" if pending else "No pending withdrawal",
+            "pending_withdrawal_ids": [x.get("withdrawal_id") for x in pending]}

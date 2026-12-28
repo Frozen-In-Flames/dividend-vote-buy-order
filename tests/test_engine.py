@@ -45,7 +45,7 @@ class SheetParity(unittest.TestCase):
         self.assertEqual(d["source_trace"][0]["route"],"Personal / Cash App")
         self.assertEqual(d["source_trace"][0]["ticker"],"GOOGL")
         self.assertEqual(self.ledger[0].funding_source,"music_distribution:production_consultations")
-        self.assertEqual(d["allocated_to_stocks"],14.0); self.assertEqual(len(d["withdrawals"]),2); md=[w for w in d["withdrawals"] if w["withdrawal_id"]=="MD-001"][0]; self.assertEqual(md["status"],"Pending"); self.assertAlmostEqual(md["net_received"],60.31); self.assertEqual(d["net_cash_received"],14.0)
+        self.assertEqual(d["allocated_to_stocks"],14.0); self.assertEqual(len(d["withdrawals"]),2); md=[w for w in d["withdrawals"] if w["withdrawal_id"]=="MD-001"][0]; self.assertEqual(md["status"],"Pending"); self.assertEqual(md["net_received"],0); self.assertAlmostEqual(md["expected_net"],60.31); self.assertEqual(md["remaining_cash"],0); self.assertEqual(d["net_cash_received"],14.0)
     def test_csv_json_parity(self):
         self.assertEqual(load_stocks(D/"stocks.csv"),self.stocks)
         self.assertEqual(load_ledger(D/"ledger.csv"),self.ledger)
@@ -107,8 +107,29 @@ class LiveRefresh(unittest.TestCase):
         self.assertEqual(rows3[0]["yearly_dividend"],1)  # anomalous dividend rejected
     def test_demo_live_refresh_on_load_and_workflow(self):
         html=(ROOT/"docs/index.html").read_text()
-        for needle in ("live-status","refreshStooq","refreshRepoData","Holdings live value","dated fallback","Stooq live quote on load"):
+        for needle in ("live-status","refreshStooq","refreshRepoData","Holdings value","dated fallback","Stooq live quote on load"):
             self.assertIn(needle,html)
         wf=(ROOT/".github/workflows/refresh-live-data.yml").read_text()
         for needle in ("schedule:","workflow_dispatch","contents: write","scripts/refresh_live.py","git push"):
             self.assertIn(needle,wf)
+
+
+class PendingAndTopUp(unittest.TestCase):
+    def test_pending_derived_not_hardcoded_and_still_to_spend_credits_fractional(self):
+        stocks=load_stocks(D/"stocks.json"); ledger=load_ledger(D/"ledger.json")
+        fund=load_music_distribution(D/"music_distribution_funding.json")
+        pend=pending_withdrawal_summary(fund)
+        self.assertEqual((pend["pending_withdrawal_gross"],pend["pending_payout_fees"],pend["pending_expected_net"]),(61.43,1.12,60.31))
+        received=json.loads(json.dumps(fund))
+        for ty in received["royalty_types"]:
+            for w in ty.get("withdrawals",[]):
+                if w["status"]=="Pending": w["status"]="Received"
+        self.assertEqual(pending_withdrawal_summary(received)["pending_expected_net"],0)
+        s=summary(stocks,ledger)
+        # GOOGL 0.04778 scheduled shares credited: still to spend is one-share
+        # cost of everything minus the scheduled fraction's current value.
+        self.assertAlmostEqual(s["still_to_spend"],round(sum(x.price for x in stocks)-0.04778*stocks[0].price,2),places=2)
+        data=json.loads((ROOT/"docs/data.json").read_text())
+        self.assertTrue(data["recommended"][0]["affordable"])  # budget = pending expected net
+        md=[w for w in data["music_distribution"]["withdrawals"] if w["withdrawal_id"]=="MD-001"][0]
+        self.assertEqual((md["status"],md["net_received"]),( "Pending",0))

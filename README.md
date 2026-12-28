@@ -11,9 +11,12 @@ Universe: **1,752 stocks**. Ranks 1-131 are the original workbook in
 original order (GOOGL, MSFT, AAPL, META first). Ranks 132-1,752 append
 the comprehensive US-listed dividend-paying common-equity universe found
 in public sources, ranked by trailing yearly dividend / price,
-descending. One share of each costs $164,921.03 at dated input prices
+descending. One share of each cost $164,921.03 at the initial dated input prices
 (original 131: $23,076.37; appended 1,621: $141,844.66) for an estimated
-$3,006.353/year in dividends.
+$3,006.353/year in dividends. These are the initial-snapshot totals;
+the scheduled live refresh updates prices/dividends in `data/` and the
+demo, so current totals move with each refresh (see
+`data/live_refresh.json`).
 
 ## Sources and method (2026-12-28)
 

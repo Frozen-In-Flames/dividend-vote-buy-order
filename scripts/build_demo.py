@@ -5,10 +5,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
 from dividend_vote_buy_order import (load_stocks, load_ledger, load_music_distribution,
-    summary, current_holdings, recommended_purchases, music_distribution_summary)
+    summary, current_holdings, recommended_purchases, music_distribution_summary,
+    pending_withdrawal_summary)
 
 stocks = load_stocks(ROOT/"data/stocks.json"); ledger = load_ledger(ROOT/"data/ledger.json")
 fund = load_music_distribution(ROOT/"data/music_distribution_funding.json")
+pending = pending_withdrawal_summary(fund)
 live_meta = {}
 try: live_meta = json.loads((ROOT/"data/live_refresh.json").read_text())
 except Exception: pass
@@ -18,11 +20,9 @@ data = {
   "summary": summary(stocks, ledger),
   "current_holdings": current_holdings(stocks, ledger),
   "ledger": [vars(e) for e in ledger],
-  "recommended": recommended_purchases(stocks, ledger, limit=100),
+  "recommended": recommended_purchases(stocks, ledger, budget=pending["pending_expected_net"], limit=100),
   "music_distribution": music_distribution_summary(fund, ledger, stocks),
-  "portfolio": {"cash_on_hand": fund.get("cash_on_hand", 0.0),
-    "pending_withdrawal_gross": 61.43, "pending_payout_fees": 1.12,
-    "pending_expected_net": 60.31, "pending_status": "Pending, not cash in hand"},
+  "portfolio": {"cash_on_hand": fund.get("cash_on_hand", 0.0), **pending},
   "goal": "Buy full shares as fast as possible: lower cost to one full share, highest dividend yield, gain voting power. Never sell; hold for life.",
   "score_formula": "score = dividend yield / cost to one full share (fractional shares already held or scheduled credited as top-up)",
 }
@@ -35,13 +35,13 @@ html = r"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <style>body{font-family:system-ui,sans-serif;margin:2rem auto;max-width:1100px;padding:0 1rem;background:#0b0f14;color:#e6edf3}
 a{color:#58a6ff}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #30363d;padding:.45rem;text-align:left}
 th{background:#161b22}.card{display:inline-block;border:1px solid #30363d;border-radius:10px;padding:1rem;margin:.3rem;background:#161b22}
-.big{font-size:1.6rem;font-weight:700}.ok{color:#3fb950}.muted{color:#8b949e}input{padding:.4rem;font-size:1rem}</style></head>
+.big{font-size:1.6rem;font-weight:700}.ok{color:#3fb950}.muted{color:#8b949e}input{padding:.4rem;font-size:1rem}#holdings,#recs,#funding-source,#royalties{overflow-x:auto}table{min-width:640px}@media(max-width:600px){body{margin:1rem auto}th,td{padding:.3rem;font-size:.85rem}.card{display:block;margin:.3rem 0}}</style></head>
 <body><h1>Dividend Vote Buy Order</h1>
 <p id="goal"></p><p class="muted" id="formula"></p><p id="live-status" class="ok">Loading dated fallback data, then live-refreshing on load...</p><div id="cards"></div>
 <h2>Current holdings</h2><div id="holdings"></div>
 <h2>Where the money came from</h2><div id="funding-source"></div>
 <h2>Next recommended full-share purchases</h2>
-<p>Cash on hand: $0 (spent). Pending music distribution withdrawal: $61.43 gross minus $1.12 fee = $60.31 expected net, not yet received. Recommendations below are sized to that pending net.</p><label>Budget $ (pending expected net) <input id="budget" type="number" min="0" step="0.01" value="60.31"></label>
+<p id="pending-note"></p><label>Budget $ (pending expected net) <input id="budget" type="number" min="0" step="0.01" value="0"></label>
 <p id="afford"></p><div id="recs"></div>
 <h2>Music distribution funding by royalty type</h2><div id="royalties"></div>
 <p class="muted">Live refresh on load: newest committed repo data, then public no-key Stooq quotes via a public CORS proxy for holdings and recommended tickers. If live sources fail, dated fallback data is shown and labeled. Dividends carry per-row source/date in repo data. Unknown royalty earnings stay unknown, never invented and never shown as zero earned. Fractional shares earn proportional dividends; voting-ready at one full share. Hold for life, never sell.</p>
@@ -71,11 +71,11 @@ function render(status){
  document.getElementById("live-status").textContent=status;
  document.getElementById("cards").innerHTML=
   [["Stocks tracked",s.total_stocks],["Voting-ready",s.voting_ready_count],
-   ["Scheduled pending",fmt$(s.scheduled_pending)],["Holdings live value",fmt$(s.current_portfolio_value)],
+   ["Scheduled pending",fmt$(s.scheduled_pending)],["Holdings value",fmt$(s.current_portfolio_value)],
    ["Est. annual dividends",fmt$(s.est_annual_dividend_income)],
    ["Known royalty earnings",fmt$(D.music_distribution.earnings_known)]]
   .map(([k,v])=>`<span class="card"><div class="muted">${k}</div><div class="big">${v}</div></span>`).join("");
- document.getElementById("holdings").innerHTML="<table><tr><th>Ticker</th><th>Company</th><th>Complete shares</th><th>Scheduled shares</th><th>Invested</th><th>Live price</th><th>Live value</th><th>Price source / as of</th><th>Est. annual dividend</th><th>Voting</th></tr>"+
+ document.getElementById("holdings").innerHTML="<table><tr><th>Ticker</th><th>Company</th><th>Complete shares</th><th>Scheduled shares</th><th>Invested</th><th>Price</th><th>Value</th><th>Price source / as of</th><th>Est. annual dividend</th><th>Voting</th></tr>"+
   D.current_holdings.map(h=>`<tr><td>${h.ticker}</td><td>${h.company}</td><td>${h.shares_owned_complete}</td><td>${h.scheduled_shares}</td><td>${fmt$(h.total_invested)}</td><td>${fmt$(h.current_price)}</td><td>${fmt$(h.market_value)}</td><td>${h.price_source||""} ${h.price_as_of||""}</td><td>${fmt$(h.est_annual_dividend)}</td><td>${h.voting_eligibility} (${h.voting_goal_status})</td></tr>`).join("")+"</table>";
  const budget=parseFloat(document.getElementById("budget").value)||0;
  let left=budget,votes=0,spent=0;
@@ -129,6 +129,8 @@ async function refreshStooq(){
 }
 fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(async d=>{
  D=d; renderStatic();
+ document.getElementById("budget").value=D.portfolio.pending_expected_net;
+ document.getElementById("pending-note").textContent=`Cash on hand: ${fmt$(D.portfolio.cash_on_hand)} (spent). Pending music distribution withdrawal: ${fmt$(D.portfolio.pending_withdrawal_gross)} gross minus ${fmt$(D.portfolio.pending_payout_fees)} fee = ${fmt$(D.portfolio.pending_expected_net)} expected net, not yet received. Recommendations below are sized to that pending net.`;
  document.getElementById("budget").addEventListener("input",()=>render(document.getElementById("live-status").textContent));
  const dated=(D.live_refresh&&D.live_refresh.refreshed_at)?("repo live data refreshed "+D.live_refresh.refreshed_at):"dated fallback data generated "+D.generated_at;
  render("Dated fallback shown first ("+dated+"). Live-refreshing on load...");
@@ -137,10 +139,10 @@ fetch("data.json",{cache:"no-store"}).then(r=>r.json()).then(async d=>{
   const repo=await refreshRepoData();
   status="Live sync on load: newest committed repo data ("+(repo.meta.refreshed_at?("refreshed "+repo.meta.refreshed_at+" via "+repo.meta.source):"dated rows, awaiting first scheduled refresh")+", "+repo.n+" holding/recommendation rows).";
   render(status);
- }catch(e){ status="Repo live sync failed; dated fallback data labeled above. "; }
+ }catch(e){ status="Repo live sync failed; showing dated fallback ("+dated+"). "; }
  try{
   const live=await refreshStooq();
-  render("Live refresh on load: Stooq public no-key quotes fetched "+new Date().toISOString()+", quote time "+live.quoteAt+", "+live.updated+" holding/recommendation prices updated. Holdings live value and next purchases recomputed. Dividends keep per-row source/date.");
+  render("Live refresh on load: Stooq public no-key quotes fetched "+new Date().toISOString()+", quote time "+live.quoteAt+", "+live.updated+" holding/recommendation prices updated. Holdings value and next purchases recomputed. Dividends keep per-row source/date.");
  }catch(e){
   render((status||"")+"Live quote refresh unavailable ("+e.message+"); showing labeled repo/dated fallback, no fake data.");
  }
