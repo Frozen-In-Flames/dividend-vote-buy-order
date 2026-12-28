@@ -1,0 +1,10 @@
+{
+  "refreshed_at": null,
+  "source": "dated input data",
+  "quotes_returned": 0,
+  "updated_prices": 0,
+  "updated_dividends": 0,
+  "kept_dated_prices": 1752,
+  "total_stocks": 1752,
+  "note": "Awaiting first scheduled live refresh; per-row provenance is dated."
+}

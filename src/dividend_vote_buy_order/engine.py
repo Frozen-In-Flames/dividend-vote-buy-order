@@ -15,6 +15,8 @@ class Stock:
     rank: int; bought: bool; company: str; ticker: str
     price: float; yearly_dividend: float; notes: str = ""
     source: str = ""; as_of: str = ""; exchange: str = ""
+    price_source: str = ""; price_as_of: str = ""
+    dividend_source: str = ""; dividend_as_of: str = ""
     @property
     def yield_(self): return self.yearly_dividend / self.price if self.price else 0.0
 
@@ -36,7 +38,7 @@ def load_stocks(path):
     p = Path(path)
     rows = json.loads(p.read_text()) if p.suffix == ".json" else list(csv.DictReader(p.read_text().splitlines()))
     return [Stock(int(r["rank"]), _bool(r["bought"]), r["company"], r["ticker"],
-                  float(r["price"]), float(r["yearly_dividend"]), r.get("notes") or "", r.get("source") or "", r.get("as_of") or "", r.get("exchange") or "") for r in rows]
+                  float(r["price"]), float(r["yearly_dividend"]), r.get("notes") or "", r.get("source") or "", r.get("as_of") or "", r.get("exchange") or "", r.get("price_source") or r.get("source") or "", r.get("price_as_of") or r.get("as_of") or "", r.get("dividend_source") or r.get("source") or "", r.get("dividend_as_of") or r.get("as_of") or "") for r in rows]
 def load_ledger(path):
     p = Path(path)
     rows = json.loads(p.read_text()) if p.suffix == ".json" else list(csv.DictReader(p.read_text().splitlines()))
@@ -84,7 +86,10 @@ def holdings(stocks, ledger):
             "dividends_received": divs, "est_annual_dividend": est_div,
             "yield_on_cost": est_div / invested if invested else 0.0,
             "voting_eligibility": voting, "voting_goal_status": goal,
-            "total_spent": invested,
+            "total_spent": invested, "price_source": s.price_source or s.source,
+            "price_as_of": s.price_as_of or s.as_of,
+            "dividend_source": s.dividend_source or s.source,
+            "dividend_as_of": s.dividend_as_of or s.as_of,
         })
     return rows
 
@@ -218,6 +223,8 @@ def recommended_purchases(stocks, ledger, budget=None, limit=25):
             "affordable": (budget is not None and cost <= budget),
             "voting_goal_status": r["voting_goal_status"],
             "source": s.source, "as_of": s.as_of, "notes": s.notes,
+            "price_source": s.price_source or s.source, "price_as_of": s.price_as_of or s.as_of,
+            "dividend_source": s.dividend_source or s.source, "dividend_as_of": s.dividend_as_of or s.as_of,
         })
     out.sort(key=lambda x: (-x["score"], x["cost_to_full_share"], -x["yield"], x["rank"]))
     for i, row in enumerate(out, 1):

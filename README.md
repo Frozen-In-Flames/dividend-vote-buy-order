@@ -32,8 +32,8 @@ $3,006.353/year in dividends.
   Exclusion counts and limits: `data/universe.json`.
 
 This is comprehensive from those public sources, not a guarantee that
-every security in existence is present. Prices/dividends are dated
-inputs, not live quotes; no prices were invented.
+every security in existence is present. Prices/dividends carry per-row source/date (`price_source`/`price_as_of`,
+`dividend_source`/`dividend_as_of`); no prices were invented.
 
 ## Music distribution funding
 
@@ -110,3 +110,20 @@ recommendation order.
 Spreadsheet sync: see `SYNC.md` (`scripts/sync_drive.py pull|push|auto`,
 scheduled local cron documented there). Drive Live sheet and repo data
 stay synced; live demo regenerates with `scripts/build_demo.py`.
+
+## Live refresh sync
+
+- Demo live-refreshes on load: it renders labeled dated fallback first,
+  then fetches the newest committed repo data (raw GitHub, cache-busted),
+  then public no-key Stooq quotes via a public CORS proxy for current
+  holdings and recommended tickers, recomputing holdings live value and
+  next purchases in the browser. If live sources fail, the dated fallback
+  stays and is labeled; no fake data.
+- The repository updates itself: `.github/workflows/refresh-live-data.yml`
+  runs on a weekday schedule (every 30 minutes 14:00-22:00 UTC plus a
+  daily after-close run) and on manual dispatch. It runs
+  `scripts/refresh_live.py` (Yahoo Finance screener via yfinance, no API
+  key), regenerates holdings/demo, tests, and commits refreshed
+  prices/dividends with per-row source/date back to `main`. Rows with no
+  valid live quote keep dated values/provenance. `data/live_refresh.json`
+  records each refresh.
