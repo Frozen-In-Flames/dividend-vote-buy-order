@@ -1,9 +1,9 @@
 {
-  "refreshed_at": "2026-12-28T07:47:09Z",
+  "refreshed_at": "2026-12-28T23:36:33Z",
   "source": "Yahoo Finance screener via yfinance (live refresh)",
-  "quotes_returned": 2657,
+  "quotes_returned": 2658,
   "updated_prices": 1752,
-  "updated_dividends": 1750,
+  "updated_dividends": 1752,
   "kept_dated_prices": 0,
   "total_stocks": 1752,
   "note": "Rows not updated keep dated price/dividend provenance per row."
