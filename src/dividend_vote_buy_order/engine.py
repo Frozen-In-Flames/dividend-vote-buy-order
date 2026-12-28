@@ -114,7 +114,7 @@ def summary(stocks, ledger):
         "est_annual_dividend_income": round(sum(r["est_annual_dividend"] for r in h), 8),
     }
 
-ROYALTY_TYPES = ["streaming","video_ads","video_premium","downloads","sync","mechanical","performance_pro","neighboring_rights","ugc_content_id","physical","licensing","ghostwriting_production","sample_preset_instrument_sales","label_revenue","ebook_publishing","book","print","audiobook"]
+ROYALTY_TYPES = ["streaming","video_ads","video_premium","downloads","sync","mechanical","performance_pro","neighboring_rights","ugc_content_id","physical","licensing","ghostwriting_production","sample_preset_instrument_sales","label_revenue","ebook_publishing","book","print","audiobook","production_consultations"]
 
 def _royalty_slug(entry):
     src = (entry.funding_source or "").strip()
@@ -153,7 +153,14 @@ def music_distribution_summary(fund, ledger, stocks):
         used = sum(e.net_cost for e in linked)
         withdrawals.append({**x, "net_received": net, "used_for_stocks": used, "remaining_cash": net - used, "linked_trades": len(linked)})
     known = sum(v["earnings"] for v in by_type.values() if v["earnings"] is not None)
-    return {"reporting_period": fund.get("reporting_period"), "earnings_known": known, "earnings": known,
+    personal = list(fund.get("source_trace", []))
+    if not personal:
+        personal = [{"source": e.funding_source, "amount": e.net_cost, "status": e.status,
+                     "ticker": e.ticker, "transaction": e.transaction, "shares": e.shares,
+                     "share_price": e.share_price, "notes": e.notes}
+                    for e in ledger if _royalty_slug(e) is None and e.action in ("Buy", "DRIP") and e.status != "Cancelled"]
+    return {"source_trace": personal,
+        "source_trace_total": round(sum(float(x.get("amount") or 0) for x in personal), 2),"reporting_period": fund.get("reporting_period"), "earnings_known": known, "earnings": known,
         "unknown_royalty_types": [k for k,v in by_type.items() if v["earnings"] is None],
         "total_gross_withdrawals": sum(v["total_gross_withdrawals"] for v in by_type.values()),
         "total_payout_fees": sum(v["total_payout_fees"] for v in by_type.values()),

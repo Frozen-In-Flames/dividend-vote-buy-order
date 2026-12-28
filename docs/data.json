@@ -41,6 +41,26 @@
       "total_spent": 14.0
     }
   ],
+  "ledger": [
+    {
+      "date": "Friday, 4:18 PM",
+      "action": "Buy",
+      "status": "Scheduled",
+      "broker": "Cash App",
+      "order_type": "Market buy",
+      "transaction": "1zg1xms",
+      "ticker": "GOOGL",
+      "cash_amount": 14.0,
+      "fees": 0.0,
+      "share_price": 293.04,
+      "shares": 0.04778,
+      "realized_gain_loss": 0.0,
+      "dividend_received": 0.0,
+      "notes": "Scheduled fractional buy (next market open 9:30 AM ET); update exact fill price & shares once executed. Source to purchase: $14.00 came from producing for someone else (Production Consultations / ghostwriting production), received/spent through Personal / Cash App (cash on hand spent, $0), spent on GOOGL.",
+      "funding_source": "music_distribution:production_consultations",
+      "withdrawal_id": "PC-001"
+    }
+  ],
   "recommended": [
     {
       "ticker": "NHTC",
@@ -1844,9 +1864,24 @@
     }
   ],
   "music_distribution": {
+    "source_trace": [
+      {
+        "source": "Production Consultations / ghostwriting production (producing for someone else)",
+        "amount": 14.0,
+        "route": "Personal / Cash App",
+        "status": "spent_scheduled_buy",
+        "ticker": "GOOGL",
+        "transaction": "1zg1xms",
+        "shares": 0.04778,
+        "share_price": 293.04,
+        "withdrawal_id": "PC-001",
+        "notes": "Scheduled fractional buy (next market open 9:30 AM ET); update exact fill price & shares once executed. Source to purchase: $14.00 came from producing for someone else (Production Consultations / ghostwriting production), received/spent through Personal / Cash App (cash on hand spent, $0), spent on GOOGL."
+      }
+    ],
+    "source_trace_total": 14.0,
     "reporting_period": "November 2025 thru November 2026",
-    "earnings_known": 61.43,
-    "earnings": 61.43,
+    "earnings_known": 75.43,
+    "earnings": 75.43,
     "unknown_royalty_types": [
       "video_ads",
       "video_premium",
@@ -1866,15 +1901,15 @@
       "print",
       "audiobook"
     ],
-    "total_gross_withdrawals": 61.43,
+    "total_gross_withdrawals": 75.43,
     "total_payout_fees": 1.12,
-    "net_cash_received": 0,
+    "net_cash_received": 14.0,
     "available": 0.0,
-    "allocated_to_stocks": 0,
-    "unallocated_cash": 0,
-    "shares_market_value": 0,
-    "gain_loss": 0,
-    "est_annual_dividends": 0,
+    "allocated_to_stocks": 14.0,
+    "unallocated_cash": 0.0,
+    "shares_market_value": 13.995239800000002,
+    "gain_loss": -0.004760199999997994,
+    "est_annual_dividends": 0.042046400000000005,
     "by_royalty_type": {
       "streaming": {
         "slug": "streaming",
@@ -2163,6 +2198,22 @@
         "shares_market_value": 0,
         "gain_loss": 0,
         "est_annual_dividends": 0
+      },
+      "production_consultations": {
+        "slug": "production_consultations",
+        "name": "Production Consultations",
+        "status": "known",
+        "reporting_period": "Source of $14.00 GOOGL buy",
+        "earnings": 14.0,
+        "total_gross_withdrawals": 14.0,
+        "total_payout_fees": 0.0,
+        "net_cash_received": 14.0,
+        "available": 0.0,
+        "allocated_to_stocks": 14.0,
+        "unallocated_cash": 0.0,
+        "shares_market_value": 13.995239800000002,
+        "gain_loss": -0.004760199999997994,
+        "est_annual_dividends": 0.042046400000000005
       }
     },
     "withdrawals": [
@@ -2181,6 +2232,22 @@
         "used_for_stocks": 0,
         "remaining_cash": 60.31,
         "linked_trades": 0
+      },
+      {
+        "withdrawal_id": "PC-001",
+        "royalty_type": "production_consultations",
+        "date_initiated": null,
+        "date_received": null,
+        "period_covered": null,
+        "status": "Received",
+        "payout_method": "Personal / Cash App",
+        "gross_amount": 14.0,
+        "payout_fees": 0.0,
+        "notes": "$14.00 came from producing for someone else (Production Consultations / ghostwriting production); spent through Personal / Cash App on GOOGL. Cash on hand spent ($0). Counted once under Production Consultations; ghostwriting/production type remains unknown to avoid double-counting.",
+        "net_received": 14.0,
+        "used_for_stocks": 14.0,
+        "remaining_cash": 0.0,
+        "linked_trades": 1
       }
     ]
   },

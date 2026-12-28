@@ -43,7 +43,14 @@ Royalties fund purchases, tracked per type in
 video premium, downloads, sync, mechanical, performance/PRO,
 neighboring rights, UGC/Content ID, physical, licensing,
 ghostwriting/production, sample/preset/instrument sales, label revenue,
-ebook publishing, book, print, and audiobook royalties.
+ebook publishing, book, print, audiobook royalties, and Production Consultations.
+
+Production Consultations known: $14.00 from producing for someone else
+(Production Consultations / ghostwriting production), spent through
+Personal / Cash App on GOOGL. Source to purchase is tracked in the
+ledger, live demo, and spreadsheet, counted once under Production
+Consultations (ghostwriting/production remains unknown to avoid
+double-counting). Cash on hand spent ($0).
 
 Known: streaming/distribution $61.43 (Nov 2025 thru Nov 2026), withdrawal pending (see Live demo section). Every
 other type is `unknown` (ebook publishing `delayed_unknown`) with earnings
@@ -57,7 +64,9 @@ stocks, market value, and estimated dividends are auditable separately.
 - `data/stocks.csv` / `stocks.json` — 1,752 stocks with source/date.
 - `data/universe.json` — universe method, sources, exclusions, limits.
 - `data/ledger.csv` / `ledger.json` — trades; seed GOOGL $14.00
-  scheduled fractional buy, 0.04778 shares at $293.04.
+  scheduled fractional buy, 0.04778 shares at $293.04, funding
+  source Production Consultations (producing for someone else),
+  spent through Personal / Cash App.
 - `data/holdings.csv` / `holdings.json` — generated rollup and voting
   eligibility (`1+ Share` at >= 1 complete share).
 - `src/dividend_vote_buy_order/engine.py` — `summary()`, `holdings()`,

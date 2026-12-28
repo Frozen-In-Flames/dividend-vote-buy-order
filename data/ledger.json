@@ -13,8 +13,8 @@
     "shares": 0.04778,
     "realized_gain_loss": 0.0,
     "dividend_received": 0.0,
-    "notes": "Scheduled fractional buy (next market open 9:30 AM ET); update exact fill price & shares once executed.",
-    "funding_source": "Personal / Cash App",
-    "withdrawal_id": ""
+    "notes": "Scheduled fractional buy (next market open 9:30 AM ET); update exact fill price & shares once executed. Source to purchase: $14.00 came from producing for someone else (Production Consultations / ghostwriting production), received/spent through Personal / Cash App (cash on hand spent, $0), spent on GOOGL.",
+    "funding_source": "music_distribution:production_consultations",
+    "withdrawal_id": "PC-001"
   }
 ]

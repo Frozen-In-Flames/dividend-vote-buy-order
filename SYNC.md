@@ -34,3 +34,6 @@ Drive credentials live on this machine, so schedule locally (cron):
 - Current portfolio basis: GOOGL $14 scheduled fractional (0.04778
   shares), cash on hand spent ($0), pending music distribution
   withdrawal $61.43 gross minus $1.12 fee = $60.31 expected net.
+  $14.00 GOOGL traced source to purchase: producing for someone else
+  (Production Consultations / ghostwriting production), spent through
+  Personal / Cash App.

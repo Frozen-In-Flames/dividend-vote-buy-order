@@ -8,6 +8,7 @@ th{background:#161b22}.card{display:inline-block;border:1px solid #30363d;border
 <body><h1>Dividend Vote Buy Order</h1>
 <p id="goal"></p><p class="muted" id="formula"></p><div id="cards"></div>
 <h2>Current holdings</h2><div id="holdings"></div>
+<h2>Where the money came from</h2><div id="funding-source"></div>
 <h2>Next recommended full-share purchases</h2>
 <p>Cash on hand: $0 (spent). Pending music distribution withdrawal: $61.43 gross minus $1.12 fee = $60.31 expected net, not yet received. Recommendations below are sized to that pending net.</p><label>Budget $ (pending expected net) <input id="budget" type="number" min="0" step="0.01" value="60.31"></label>
 <p id="afford"></p><div id="recs"></div>
@@ -37,6 +38,9 @@ fetch("data.json").then(r=>r.json()).then(d=>{
    d.recommended.slice(0,25).map(r=>`<tr><td>${r.recommendation_rank}</td><td>${r.ticker}</td><td>${r.company}</td><td>${fmt$(r.cost_to_full_share)}</td><td>${pct(r.yield)}</td><td>${fmt$(r.yearly_dividend)}</td><td>${r.score.toFixed(4)}</td><td>${r.cost_to_full_share<=budget?'<span class="ok">yes</span>':"no"}</td></tr>`).join("")+"</table>";
  };
  document.getElementById("budget").addEventListener("input",render); render();
+ document.getElementById("funding-source").innerHTML="<table><tr><th>Amount</th><th>Funding source</th><th>Ticker</th><th>Status</th><th>Transaction</th><th>Trace</th></tr>"+
+  d.ledger.map(e=>`<tr><td>${fmt$(e.cash_amount)}</td><td>${e.funding_source}</td><td>${e.ticker}</td><td>${e.status}</td><td>${e.transaction}</td><td>${e.notes}</td></tr>`).join("")+"</table>"+
+  `<p>Source to purchase: ${fmt$(d.music_distribution.source_trace_total)} came from producing for someone else (Production Consultations / ghostwriting production), spent through Personal / Cash App on GOOGL; cash on hand $0. Counted once under Production Consultations below.</p>`;
  const by=d.music_distribution.by_royalty_type;
  document.getElementById("royalties").innerHTML="<table><tr><th>Royalty type</th><th>Status</th><th>Earnings</th><th>Available</th><th>Allocated to stocks</th></tr>"+
   Object.values(by).map(t=>`<tr><td>${t.name}</td><td>${t.status}</td><td>${fmt$(t.earnings)}</td><td>${fmt$(t.available)}</td><td>${fmt$(t.allocated_to_stocks)}</td></tr>`).join("")+"</table>";
