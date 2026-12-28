@@ -97,3 +97,7 @@ withdrawal MD-001 pending, $61.43 gross minus $1.12 payout fee =
 $60.31 expected net, not yet received. Demo budget defaults to that
 pending expected net and counts how many full-share votes it buys in
 recommendation order.
+
+Spreadsheet sync: see `SYNC.md` (`scripts/sync_drive.py pull|push|auto`,
+scheduled local cron documented there). Drive Live sheet and repo data
+stay synced; live demo regenerates with `scripts/build_demo.py`.
