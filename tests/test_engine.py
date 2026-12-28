@@ -6,18 +6,21 @@ class SheetParity(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.stocks=load_stocks(D/"stocks.json"); cls.ledger=load_ledger(D/"ledger.json")
-        cls.dk=load_distrokid(D/"distrokid_funding.json"); cls.s=summary(cls.stocks,cls.ledger)
+        cls.fund=load_music_distribution(D/"music_distribution_funding.json"); cls.s=summary(cls.stocks,cls.ledger)
         cls.h={r["ticker"]:r for r in holdings(cls.stocks,cls.ledger)}
-    def test_131_unique_ranked(self):
-        self.assertEqual(len(self.stocks),131); self.assertEqual(len({s.ticker for s in self.stocks}),131)
-        self.assertEqual([s.rank for s in self.stocks],list(range(1,132)))
+    def test_universe_unique_ranked_original_first(self):
+        self.assertEqual(len(self.stocks),1752); self.assertEqual(len({s.ticker for s in self.stocks}),1752)
+        self.assertEqual([s.rank for s in self.stocks],list(range(1,1753)))
         self.assertEqual([s.ticker for s in self.stocks[:4]],["GOOGL","MSFT","AAPL","META"])
+        appended=self.stocks[131:]
+        self.assertTrue(all(s.source and s.as_of=="2026-12-28" for s in appended))
+        yields=[s.yield_ for s in appended]
+        self.assertEqual(yields,sorted(yields,reverse=True))
     def test_totals_match_sheet(self):
-        self.assertEqual(self.s["cost_one_share_each"],23076.37)
+        self.assertEqual(self.s["original_131_subtotal"],23076.37)
         self.assertEqual(self.s["top4_openers_subtotal"],1850.93)
-        self.assertEqual(self.s["remaining_127_subtotal"],21225.44)
-        self.assertEqual(self.s["still_to_spend"],23076.37)
-        self.assertAlmostEqual(self.s["est_annual_dividend_all"],452.332,places=3)
+        self.assertAlmostEqual(sum(s.yearly_dividend for s in self.stocks[:131]),452.332,places=3)
+        self.assertEqual(self.s["cost_one_share_each"],round(self.s["original_131_subtotal"]+self.s["appended_subtotal"],2))
     def test_next_buy_and_voting(self):
         self.assertEqual(self.s["next_to_buy"],"GOOGL"); self.assertEqual(self.s["voting_ready_count"],0)
         self.assertEqual(self.h["GOOGL"]["voting_goal_status"],"Scheduled")
@@ -28,25 +31,27 @@ class SheetParity(unittest.TestCase):
         self.assertEqual(self.s["scheduled_pending"],14.0); self.assertEqual(self.s["total_invested_complete"],0)
         self.assertAlmostEqual(self.h["GOOGL"]["market_value"],13.9952398,places=7)
         self.assertAlmostEqual(self.h["GOOGL"]["est_annual_dividend"],0.0420464,places=7)
-    def test_distrokid_funding(self):
-        d=distrokid_summary(self.dk,self.ledger,self.stocks)
-        self.assertEqual(d["earnings"],61.43); self.assertEqual(d["available_in_distrokid"],61.43)
+    def test_music_distribution_funding(self):
+        d=music_distribution_summary(self.fund,self.ledger,self.stocks)
+        self.assertEqual(d["earnings"],61.43); self.assertEqual(d["available"],61.43); self.assertEqual(d["by_royalty_type"]["streaming"]["earnings"],61.43)
+        self.assertIsNone(d["by_royalty_type"]["amazon_kindle"]["earnings"])
+        self.assertEqual(set(d["by_royalty_type"]),set(ROYALTY_TYPES))
         self.assertEqual(d["allocated_to_stocks"],0); self.assertEqual(d["withdrawals"],[])
     def test_csv_json_parity(self):
         self.assertEqual(load_stocks(D/"stocks.csv"),self.stocks)
         self.assertEqual(load_ledger(D/"ledger.csv"),self.ledger)
-        self.assertEqual(len(json.loads((D/"holdings.json").read_text())),131)
+        self.assertEqual(len(json.loads((D/"holdings.json").read_text())),1752)
     def test_voting_ready_when_full_share_complete(self):
         led=[LedgerEntry("d","Buy","Complete","Cash App","Market buy","x","GOOGL",292.91,0,292.91,1.0)]
         h={r["ticker"]:r for r in holdings(self.stocks,led)}
         self.assertEqual(h["GOOGL"]["voting_eligibility"],"1+ Share")
         self.assertEqual(summary(self.stocks,led)["voting_ready_count"],1)
-    def test_next_buy_advances_and_distrokid_allocation(self):
+    def test_next_buy_advances_and_music_distribution_allocation(self):
         stocks=[Stock(1,True,"A","AAA",10,1),Stock(2,False,"B","BBB",20,2)]
         self.assertEqual(next_to_buy(stocks),"BBB")
-        led=[LedgerEntry("d","Buy","Complete","Cash App","Market buy","x","BBB",20,0,20,1,funding_source="DistroKid",withdrawal_id="DK-001")]
-        dk={"reporting_period":"p","earnings":61.43,"withdrawals":[{"withdrawal_id":"DK-001","status":"Received","gross_amount":61.43,"tipalti_fees":1.12}]}
-        d=distrokid_summary(dk,led,stocks)
+        led=[LedgerEntry("d","Buy","Complete","Cash App","Market buy","x","BBB",20,0,20,1,funding_source="music_distribution:streaming",withdrawal_id="MD-001")]
+        dk={"reporting_period":"p","royalty_types":[{"slug":"streaming","name":"Streaming","earnings":61.43,"status":"known","withdrawals":[{"withdrawal_id":"MD-001","status":"Received","gross_amount":61.43,"payout_fees":1.12}]}]}
+        d=music_distribution_summary(dk,led,stocks)
         self.assertAlmostEqual(d["net_cash_received"],60.31); self.assertEqual(d["allocated_to_stocks"],20)
         self.assertAlmostEqual(d["withdrawals"][0]["remaining_cash"],40.31)
 if __name__=="__main__": unittest.main()

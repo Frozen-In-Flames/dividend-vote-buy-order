@@ -1,0 +1,20 @@
+{
+  "as_of": "2026-12-28",
+  "total": 1752,
+  "original": 131,
+  "appended": 1621,
+  "excluded": {
+    "not_common_equity": 128,
+    "preferred_warrant_note_right": 245,
+    "missing_or_anomalous_price_dividend": 208,
+    "original": 131,
+    "not_in_nasdaq_trader_directory": 324
+  },
+  "sources": [
+    "Yahoo Finance equity screener (forward_dividend_yield > 0, exchanges NMS/NGM/NCM/NYQ/ASE) via yfinance, retrieved 2026-12-28",
+    "Nasdaq Trader nasdaqlisted.txt and otherlisted.txt symbol directories, retrieved 2026-12-28",
+    "Original workbook for ranks 1-131"
+  ],
+  "method": "Original 131 preserved in order. Appended US-listed common equity (common/ordinary/ADS/beneficial shares/common units), excluding ETFs, test issues, preferred, warrants, rights, notes; price>0, trailing annual dividend>0, computed yield<=100%; ranked by trailing yearly dividend / price descending.",
+  "limits": "Comprehensive from public screener/directories, not a guarantee every security: OTC, preferred, ETFs/funds flagged ETF, missing/anomalous Yahoo dividend data excluded. Prices/dividends are dated inputs, not live quotes."
+}

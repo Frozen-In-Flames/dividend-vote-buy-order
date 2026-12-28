@@ -3,8 +3,8 @@ requires = ["setuptools>=61"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "dividend-vote-buy-order"
-version = "0.1.0"
-description = "Codified dividend stocks with a vote buy order: 131-stock engine, ledger, holdings, DistroKid funding"
+version = "0.2.0"
+description = "Codified dividend stocks with a vote buy order: 1752-stock engine, ledger, holdings, music distribution funding"
 requires-python = ">=3.10"
 [project.scripts]
 dividend-vote-buy-order = "dividend_vote_buy_order.__main__:main"

@@ -2,45 +2,67 @@
 
 ## What
 
-A codified, test-proven version of the "Dividend stocks with a vote buy
-order" workbook: 131 dividend stocks in buy order, a transaction and
-dividend ledger, a per-ticker holdings rollup with voting eligibility,
-and DistroKid royalty funding allocation. Every `[Auto]` spreadsheet
-column is recomputed by a dependency-free Python engine from input data
-in `data/` (CSV and JSON), so the numbers are reproducible without a
-spreadsheet.
+Codified dividend-stock buy order, transaction/dividend ledger,
+per-ticker holdings with voting eligibility, and music distribution
+funding by royalty type. A dependency-free Python engine recomputes
+every spreadsheet `[Auto]` column from CSV/JSON inputs in `data/`.
 
-## Why
+Universe: **1,752 stocks**. Ranks 1-131 are the original workbook in
+original order (GOOGL, MSFT, AAPL, META first). Ranks 132-1,752 append
+the comprehensive US-listed dividend-paying common-equity universe found
+in public sources, ranked by trailing yearly dividend / price,
+descending. One share of each costs $164,921.03 at dated input prices
+(original 131: $23,076.37; appended 1,621: $141,844.66) for an estimated
+$3,006.353/year in dividends.
 
-The goal is one full share, and therefore a vote, in each of 131
-dividend-paying companies, bought in a fixed order: GOOGL, MSFT, AAPL,
-META first, then the remaining 127 by descending yield. One share of
-each costs $23,076.37 at sheet prices (top 4: $1,850.93; remaining 127:
-$21,225.44) for an estimated $452.332/year in dividends. Music
-royalties (DistroKid) fund purchases; the ledger links each trade to
-its funding source and withdrawal so royalty-to-share conversion is
-auditable end to end.
+## Sources and method (2026-12-28)
+
+- Original workbook: ranks 1-131; top-4 prices Dec 24, 2026 close,
+  remaining original prices preserved from the workbook.
+- Yahoo Finance equity screener via `yfinance`, retrieved 2026-12-28:
+  US exchanges NMS/NGM/NCM/NYQ/ASE, `forward_dividend_yield > 0`;
+  price = regular market price, yearly dividend = trailing annual
+  dividend rate. Rows carry `source`, `as_of`, and `exchange`.
+- Nasdaq Trader symbol directories (`nasdaqlisted.txt`,
+  `otherlisted.txt`), retrieved 2026-12-28: security-type filter.
+- Kept common/ordinary/ADS/beneficial shares/common units. Excluded
+  ETFs, test issues, preferred, warrants, rights, notes, OTC, and
+  missing/anomalous price or dividend data (computed yield >100% or
+  inconsistent with reported yield, e.g. foreign-currency ADR rates).
+  Exclusion counts and limits: `data/universe.json`.
+
+This is comprehensive from those public sources, not a guarantee that
+every security in existence is present. Prices/dividends are dated
+inputs, not live quotes; no prices were invented.
+
+## Music distribution funding
+
+Royalties fund purchases, tracked per type in
+`data/music_distribution_funding.json`, `data/royalty_types.csv`, and
+`data/music_distribution_withdrawals.csv`: streaming, YouTube ads,
+YouTube Premium, downloads, sync, mechanical, performance/PRO,
+neighboring rights, UGC/Content ID, physical, licensing,
+ghostwriting/production, sample/preset/instrument sales, label revenue,
+Amazon Kindle, book, print, and audiobook royalties.
+
+Known: streaming/distribution $61.43 (Nov 2025 thru Nov 2026). Every
+other type is `unknown` (Amazon Kindle `delayed_unknown`) with earnings
+`null`: not invented and not treated as zero earned. Ledger trades tag
+`funding_source` as `music_distribution:<royalty_type>` plus a
+withdrawal ID, so each type's withdrawals, payout fees, allocation to
+stocks, market value, and estimated dividends are auditable separately.
 
 ## Layout
 
-- `data/stocks.csv` / `data/stocks.json` — 131 stocks: rank, bought,
-  company, ticker, price, yearly dividend, notes. Yield is computed.
-- `data/ledger.csv` / `data/ledger.json` — input columns only (date,
-  action, status, broker, order type, transaction, ticker, cash, fees,
-  share price, shares, realized G/L, dividend received, funding source,
-  withdrawal ID). Current seed: GOOGL $14.00 scheduled fractional buy,
-  0.04778 shares at $293.04.
-- `data/holdings.csv` / `data/holdings.json` — generated rollup:
-  shares complete/scheduled, cost basis, market value, unrealized G/L,
-  dividends received, estimated annual dividend, yield on cost, voting
+- `data/stocks.csv` / `stocks.json` — 1,752 stocks with source/date.
+- `data/universe.json` — universe method, sources, exclusions, limits.
+- `data/ledger.csv` / `ledger.json` — trades; seed GOOGL $14.00
+  scheduled fractional buy, 0.04778 shares at $293.04.
+- `data/holdings.csv` / `holdings.json` — generated rollup and voting
   eligibility (`1+ Share` at >= 1 complete share).
-- `data/distrokid_funding.json` / `data/distrokid_withdrawals.csv` —
-  DistroKid earnings ($61.43, Nov 2025 thru Nov 2026) and withdrawal
-  log with Tipalti fees and stock allocation.
-- `src/dividend_vote_buy_order/engine.py` — the engine: `summary()`
-  (next to buy, totals, still to spend, voting-ready count, portfolio
-  value), `holdings()`, `distrokid_summary()`, CSV/JSON loaders.
-- `tests/test_engine.py` — sheet-parity tests proving the totals above.
+- `src/dividend_vote_buy_order/engine.py` — `summary()`, `holdings()`,
+  `music_distribution_summary()`, `ROYALTY_TYPES`, loaders.
+- `tests/test_engine.py` — parity, universe, and royalty-type tests.
 
 ## Run
 
@@ -50,10 +72,6 @@ PYTHONPATH=src python -m dividend_vote_buy_order --data data --export-holdings
 PYTHONPATH=src python -m unittest discover -s tests -v
 ```
 
-## Provenance and limits
-
-Prices: top 4 reflect the Dec 24, 2026 close; remaining 127 preserved
-verbatim from the source workbook. Prices are inputs, not live quotes:
-update `data/stocks.*` to reprice. No bank or account numbers are stored
-in this repository. Fractional shares earn proportional dividends but
-do not count as voting-ready until one full share is complete.
+No bank or account numbers are stored in this repository. Fractional
+shares earn proportional dividends but are not voting-ready until one
+full share is complete.

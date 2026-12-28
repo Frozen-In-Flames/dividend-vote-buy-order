@@ -1,0 +1,152 @@
+{
+  "reporting_period": "November 2025 thru November 2026",
+  "earnings_known": 61.43,
+  "source_note": "Known streaming/distribution earnings $61.43; other royalty types unknown or delayed, amounts not invented and not treated as zero earned.",
+  "royalty_types": [
+    {
+      "slug": "streaming",
+      "name": "Streaming royalties",
+      "earnings": 61.43,
+      "status": "known",
+      "reporting_period": "November 2025 thru November 2026",
+      "withdrawals": []
+    },
+    {
+      "slug": "youtube_ads",
+      "name": "YouTube ads royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "youtube_premium",
+      "name": "YouTube Premium royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "downloads",
+      "name": "Download royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "sync",
+      "name": "Sync royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "mechanical",
+      "name": "Mechanical royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "performance_pro",
+      "name": "Performance / PRO royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "neighboring_rights",
+      "name": "Neighboring rights royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "ugc_content_id",
+      "name": "UGC / Content ID royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "physical",
+      "name": "Physical royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "licensing",
+      "name": "Licensing royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "ghostwriting_production",
+      "name": "Ghostwriting / production royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "sample_preset_instrument_sales",
+      "name": "Sample / preset / instrument sales",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "label_revenue",
+      "name": "Label revenue",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "amazon_kindle",
+      "name": "Amazon Kindle royalties",
+      "earnings": null,
+      "status": "delayed_unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "book",
+      "name": "Book royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "print",
+      "name": "Print royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    },
+    {
+      "slug": "audiobook",
+      "name": "Audiobook royalties",
+      "earnings": null,
+      "status": "unknown",
+      "reporting_period": null,
+      "withdrawals": []
+    }
+  ],
+  "withdrawals": []
+}

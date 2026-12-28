@@ -130,3 +130,1624 @@ rank,ticker,company,shares_owned_complete,scheduled_shares,avg_cost_basis,total_
 129,V,Visa,0,0,0.0,0,448.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
 130,MA,Mastercard,0,0,0.0,0,684.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
 131,WST,West Pharmaceutical,0,0,0.0,0,383.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+132,ECC,Eagle Point Credit Company Common Share of Beneficial Interest,0,0,0.0,0,2.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+133,NHTC,Natural Health Trends Corp.,0,0,0.0,0,0.4614,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+134,SPMC,"Sound Point Meridian Capital, Inc.",0,0,0.0,0,6.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+135,JCSE,JE Cleantech Holdings Limited,0,0,0.0,0,1.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+136,EARN,Ellington Credit Company,0,0,0.0,0,2.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+137,TPVG,TriplePoint Venture Growth BDC Corp.,0,0,0.0,0,3.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+138,HRZN,Horizon Technology Finance Corporation,0,0,0.0,0,3.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+139,CLM,"Cornerstone Strategic Investment Fund, Inc.",0,0,0.0,0,5.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+140,CRF,"Cornerstone Total Return Fund, Inc. (The)",0,0,0.0,0,5.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+141,AOMR,"Angel Oak Mortgage REIT, Inc.",0,0,0.0,0,4.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+142,PNNT,PennantPark Investment Corporation,0,0,0.0,0,3.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+143,CIM,Chimera Investment Corporation,0,0,0.0,0,6.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+144,MNR,Mach Natural Resources LP Common Units representing Limited Partner Interests,0,0,0.0,0,7.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+145,PBR,Petroleo Brasileiro S.A. Petrobras ADS,0,0,0.0,0,16.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+146,CION,CION Investment Corporation,0,0,0.0,0,5.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+147,GGT,"Gabelli Multi-Media Trust, Inc. (The)",0,0,0.0,0,3.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+148,ACP,abrdn Income Credit Strategies Fund,0,0,0.0,0,16.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+149,ADAM,"Adamas Trust, Inc.",0,0,0.0,0,4.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+150,MITT,"TPG Mortgage Investment Trust, Inc.",0,0,0.0,0,4.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+151,SCM,Stellus Capital Investment Corporation,0,0,0.0,0,6.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+152,RWAY,Runway Growth Finance Corp.,0,0,0.0,0,6.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+153,OTF,Blue Owl Technology Finance Corp.,0,0,0.0,0,8.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+154,NHS,Neuberger High Yield Strategies Fund Inc.,0,0,0.0,0,5.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+155,REFI,"Chicago Atlantic Real Estate Finance, Inc.",0,0,0.0,0,9.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+156,PMT,PennyMac Mortgage Investment Trust,0,0,0.0,0,8.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+157,BRSP,"BrightSpire Capital, Inc. Class A",0,0,0.0,0,3.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+158,IGR,CBRE Global Real Estate Income Fund,0,0,0.0,0,11.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+159,IFN,"Aberdeen India Fund, Inc.",0,0,0.0,0,11.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+160,NREF,"NexPoint Real Estate Finance, Inc.",0,0,0.0,0,10.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+161,SUNS,"Sunrise Realty Trust, Inc.",0,0,0.0,0,6.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+162,NMFC,New Mountain Finance Corporation,0,0,0.0,0,6.335,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+163,HIX,Western Asset High Income Fund II Inc.,0,0,0.0,0,3.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+164,PFLT,PennantPark Floating Rate Capital Ltd.,0,0,0.0,0,6.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+165,FSK,FS KKR Capital Corp.,0,0,0.0,0,11.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+166,ECO,Okeanis Eco Tankers Corp.,0,0,0.0,0,89.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+167,SGA,"Saga Communications, Inc. - Class A",0,0,0.0,0,5.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+168,GSBD,"Goldman Sachs BDC, Inc.",0,0,0.0,0,7.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+169,BXMT,"Blackstone Mortgage Trust, Inc.",0,0,0.0,0,10.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+170,MPT,"Medical Properties Trust, Inc.",0,0,0.0,0,2.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+171,SPE,"Special Opportunities Fund, Inc",0,0,0.0,0,11.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+172,IIPR,"Innovative Industrial Properties, Inc.",0,0,0.0,0,44.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+173,BCSF,"Bain Capital Specialty Finance, Inc.",0,0,0.0,0,10.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+174,EHI,Western Asset Global High Income Fund Inc,0,0,0.0,0,5.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+175,DMO,Western Asset Mortgage Opportunity Fund Inc.,0,0,0.0,0,9.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+176,USEA,United Maritime Corporation,0,0,0.0,0,3.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+177,EIC,Eagle Point Income Company,0,0,0.0,0,8.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+178,PCM,"PCM Fund, Inc.",0,0,0.0,0,4.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+179,FAX,"abrdn Asia-Pacific Income Fund, Inc.",0,0,0.0,0,12.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+180,NRT,North European Oil Royality Trust,0,0,0.0,0,6.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+181,LIEN,"Chicago Atlantic BDC, Inc.",0,0,0.0,0,8.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+182,DEC,Diversified Energy Company,0,0,0.0,0,12.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+183,SEVN,Seven Hills Realty Trust,0,0,0.0,0,7.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+184,ACRE,Ares Commercial Real Estate Corporation,0,0,0.0,0,3.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+185,WU,Western Union Company (The),0,0,0.0,0,6.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+186,BWLP,BW LPG Limited,0,0,0.0,0,23.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+187,VVR,Invesco Senior Income Trust Common Stock (DE),0,0,0.0,0,2.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+188,FRA,Blackrock Floating Rate Income Strategies Fund Inc,0,0,0.0,0,9.96,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+189,CCAP,"Crescent Capital BDC, Inc.",0,0,0.0,0,10.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+190,PFL,PIMCO Income Strategy Fund Shares of Beneficial Interest,0,0,0.0,0,6.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+191,FRO,Frontline Plc,0,0,0.0,0,51.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+192,PCF,High Income Securities Fund,0,0,0.0,0,4.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+193,VTS,"Vitesse Energy, Inc.",0,0,0.0,0,12.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+194,FBRT,"Franklin BSP Realty Trust, Inc.",0,0,0.0,0,6.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+195,MSDL,Morgan Stanley Direct Lending Fund,0,0,0.0,0,12.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+196,KREF,KKR Real Estate Finance Trust Inc.,0,0,0.0,0,4.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+197,EPM,"Evolution Petroleum Corporation, Inc.",0,0,0.0,0,3.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+198,DSU,"Blackrock Debt Strategies Fund, Inc.",0,0,0.0,0,8.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+199,FTF,Franklin Limited Duration Income Trust,0,0,0.0,0,5.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+200,FLNG,FLEX LNG Ltd.,0,0,0.0,0,21.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+201,JFR,Nuveen Floating Rate Income Fund,0,0,0.0,0,7.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+202,JQC,Nuveen Credit Strategies Income Fund Shares of Beneficial Interest,0,0,0.0,0,4.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+203,TYG,Tortoise Energy Infrastructure Corporation,0,0,0.0,0,37.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+204,TRTX,"TPG RE Finance Trust, Inc.",0,0,0.0,0,6.96,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+205,MCN,XAI Madison Equity Premium Income Fund,0,0,0.0,0,5.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+206,BXSL,Blackstone Secured Lending Fund,0,0,0.0,0,22.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+207,AWP,Aberdeen World Property Fund,0,0,0.0,0,10.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+208,HIO,"Western Asset High Income Opportunity Fund, Inc.",0,0,0.0,0,3.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+209,GOOD,Gladstone Commercial Corporation - Real Estate Investment Trust,0,0,0.0,0,8.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+210,TRMD,TORM plc - Class A,0,0,0.0,0,38.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+211,RPT,Rithm Property Trust Inc.,0,0,0.0,0,10.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+212,EFC,Ellington Financial Inc. Common Stock,0,0,0.0,0,11.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+213,PCN,Pimco Corporate & Income Strategy Fund,0,0,0.0,0,10.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+214,MRP,"Millrose Properties, Inc. Class A",0,0,0.0,0,23.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+215,UAN,"CVR Partners, LP Common Units representing Limited Partner Interests",0,0,0.0,0,93.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+216,DMLP,"Dorchester Minerals, L.P. - Common Units Representing Limited Partnership Interests",0,0,0.0,0,26.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+217,CAPL,CrossAmerica Partners LP Common Units representing limited partner interests,0,0,0.0,0,16.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+218,GCV,"Gabelli Convertible and Income Securities Fund, Inc. (The)",0,0,0.0,0,3.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+219,EMD,Western Asset Emerging Markets Debt Fund Inc,0,0,0.0,0,8.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+220,CLPR,Clipper Realty Inc.,0,0,0.0,0,2.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+221,AGD,abrdn Global Dynamic Dividend Fund,0,0,0.0,0,10.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+222,NAT,Nordic American Tankers Limited,0,0,0.0,0,7.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+223,IAF,"abrdn Australia Equity Fund, Inc.",0,0,0.0,0,11.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+224,KRP,Kimbell Royalty Partners Common Units Representing Limited Partner Interests,0,0,0.0,0,13.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+225,LOAN,"Manhattan Bridge Capital, Inc",0,0,0.0,0,3.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+226,NXRT,"NexPoint Residential Trust, Inc.",0,0,0.0,0,16.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+227,BBDC,"Barings BDC, Inc.",0,0,0.0,0,8.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+228,TRIN,Trinity Capital Inc.,0,0,0.0,0,16.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+229,AOD,abrdn Total Dynamic Dividend Fund,0,0,0.0,0,9.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+230,BGS,"B&G Foods, Inc.",0,0,0.0,0,4.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+231,TXO,"TXO Partners, L.P. Common Units Representing Limited Partner Interests",0,0,0.0,0,12.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+232,GNL,"Global Net Lease, Inc.",0,0,0.0,0,6.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+233,MCHB,Mechanics Bancorp - Class A,0,0,0.0,0,12.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+234,FINS,Angel Oak Financial Strategies Income Term Trust,0,0,0.0,0,11.215,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+235,CURI,CuriosityStream Inc.  - Class A,0,0,0.0,0,2.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+236,HYT,"Blackrock Corporate High Yield Fund, Inc.",0,0,0.0,0,7.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+237,GLO,Clough Global Opportunities Fund,0,0,0.0,0,5.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+238,USA,Liberty All-Star Equity Fund,0,0,0.0,0,5.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+239,HQH,abrdn Healthcare Investors Shares of Beneficial Interest,0,0,0.0,0,21.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+240,OXM,"Oxford Industries, Inc.",0,0,0.0,0,23.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+241,CIK,"UBS Asset Management Income Fund, Inc.",0,0,0.0,0,2.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+242,GLV,Clough Global Dividend and Income Fund,0,0,0.0,0,5.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+243,GLQ,Clough Global Equity Fund Clough Global Equity Fund,0,0,0.0,0,6.965,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+244,DHY,UBS Asset Management High Yield Credit Fund,0,0,0.0,0,16.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+245,ETD,Ethan Allen Interiors Inc.,0,0,0.0,0,13.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+246,SPOK,"Spok Holdings, Inc.",0,0,0.0,0,10.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+247,RITM,Rithm Capital Corp.,0,0,0.0,0,8.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+248,GAB,"Gabelli Equity Trust, Inc. (The)",0,0,0.0,0,5.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+249,NCV,Virtus Convertible & Income Fund,0,0,0.0,0,14.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+250,JRS,Nuveen Real Estate Income Fund,0,0,0.0,0,7.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+251,CII,"BlackRock Enhanced Large Cap Core Fund, Inc.",0,0,0.0,0,20.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+252,GUT,Gabelli Utility Trust (The),0,0,0.0,0,5.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+253,TSLX,"Sixth Street Specialty Lending, Inc.",0,0,0.0,0,16.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+254,NCZ,Virtus Convertible & Income Fund II,0,0,0.0,0,13.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+255,GNK,Genco Shipping & Trading Limited,0,0,0.0,0,24.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+256,APAM,Artisan Partners Asset Management Inc. Class A,0,0,0.0,0,31.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+257,EAD,Allspring Income Opportunities Fund,0,0,0.0,0,5.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+258,RMR,The RMR Group Inc. - Class A,0,0,0.0,0,16.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+259,TROX,Tronox Holdings plc,0,0,0.0,0,1.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+260,PGP,Pimco Global StocksPlus & Income Fund,0,0,0.0,0,7.72,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+261,JHI,John Hancock Investors Trust,0,0,0.0,0,11.64,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+262,ERC,Allspring Multi-Sector Income Fund,0,0,0.0,0,8.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+263,ARLP,"Alliance Resource Partners, L.P. - Common Units Representing Limited Partnership Interests",0,0,0.0,0,22.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+264,MPV,Barings Participation Investors,0,0,0.0,0,14.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+265,AEF,"abrdn Emerging Markets ex-China Fund, Inc.",0,0,0.0,0,7.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+266,BDN,Brandywine Realty Trust,0,0,0.0,0,3.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+267,EVV,Eaton Vance Limited Duration Income Fund,0,0,0.0,0,8.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+268,NAVI,"Navient Holdings, Inc.",0,0,0.0,0,6.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+269,CHCT,Community Healthcare Trust Incorporated,0,0,0.0,0,15.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+270,IGA,Voya Global Advantage and Premium Opportunity Fund,0,0,0.0,0,10.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+271,NMCO,Nuveen Municipal Credit Opportunities Fund,0,0,0.0,0,8.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+272,TEI,"Templeton Emerging Markets Income Fund, Inc.",0,0,0.0,0,5.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+273,CSWC,Capital Southwest Corporation,0,0,0.0,0,23.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+274,HTGC,"Hercules Capital, Inc.",0,0,0.0,0,16.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+275,MIN,Aberdeen Intermediate Income Fund,0,0,0.0,0,13.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+276,MCI,Barings Corporate Investors,0,0,0.0,0,15.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+277,OWL,Blue Owl Capital Inc. Class A,0,0,0.0,0,9.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+278,MMT,Aberdeen Multi-Market Income Fund,0,0,0.0,0,16.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+279,LADR,Ladder Capital Corp Class A,0,0,0.0,0,9.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+280,RGP,"Resources Connection, Inc.",0,0,0.0,0,2.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+281,SCD,LMP Capital and Income Fund Inc.,0,0,0.0,0,14.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+282,EFT,Eaton Vance Floating Rate Income Trust,0,0,0.0,0,10.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+283,PPT,Franklin Premier Income Trust Shares of Beneficial Interest,0,0,0.0,0,3.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+284,SBLK,Star Bulk Carriers Corp. -,0,0,0.0,0,28.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+285,NAN,Nuveen New York Quality Municipal Income Fund,0,0,0.0,0,9.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+286,BSM,"Black Stone Minerals, L.P. Common units representing limited partner interests",0,0,0.0,0,13.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+287,NMZ,"Nuveen Municipal High Income Opportunity Fund Common Stock, $0.01 par value, per share",0,0,0.0,0,8.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+288,EFR,Eaton Vance Senior Floating-Rate Fund,0,0,0.0,0,10.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+289,DHF,BNY Mellon High Yield Strategies Fund,0,0,0.0,0,2.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+290,WLKP,Westlake Chemical Partners LP Common Units representing limited partner interests,0,0,0.0,0,19.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+291,VRTS,"Virtus Investment Partners, Inc.",0,0,0.0,0,102.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+292,VMO,Invesco Municipal Opportunity Trust,0,0,0.0,0,8.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+293,WHK,WhiteHawk Minerals Corp Class A,0,0,0.0,0,26.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+294,RVT,"Royce Small-Cap Trust, Inc.",0,0,0.0,0,15.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+295,UVV,Universal Corporation,0,0,0.0,0,35.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+296,EOS,Eaton Vance Enhance Equity Income Fund II,0,0,0.0,0,19.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+297,EVG,Eaton Vance Short Diversified Income Fund Eaton Vance Short Duration Diversified Income Fund,0,0,0.0,0,9.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+298,NPV,Nuveen Virginia Quality Municipal Income Fund,0,0,0.0,0,9.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+299,CTVA,"Corteva, Inc. Common Stock",0,0,0.0,0,7.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+300,VKI,Invesco Advantage Municipal Income Trust II,0,0,0.0,0,7.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+301,NEA,Nuveen AMT-Free Municipal Income Fund,0,0,0.0,0,9.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+302,BOE,Blackrock Enhanced Global Dividend Trust,0,0,0.0,0,10.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+303,VGM,Invesco Trust for Investment Grade Municipals Common Stock (DE),0,0,0.0,0,8.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+304,VKQ,Invesco Municipal Trust,0,0,0.0,0,8.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+305,ERH,Allspring Utilities and High Income Fund,0,0,0.0,0,10.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+306,SACH,Sachem Capital Corp.,0,0,0.0,0,0.542,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+307,RC,Ready Capital Corporation,0,0,0.0,0,4.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+308,MSD,"Morgan Stanley Emerging Markets Debt Fund, Inc.",0,0,0.0,0,6.445,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+309,AHRT,"AH Realty Trust, Inc.",0,0,0.0,0,6.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+310,AMSF,"AMERISAFE, Inc.",0,0,0.0,0,17.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+311,NFJ,"Virtus Dividend, Interest & Premium Strategy Fund",0,0,0.0,0,13.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+312,IIM,Invesco Value Municipal Income Trust,0,0,0.0,0,10.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+313,ETY,Eaton Vance Tax-Managed Diversified Equity Income Fund,0,0,0.0,0,13.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+314,SABA,Saba Capital Income & Opportunities Fund II Shares of Beneficial Interest,0,0,0.0,0,7.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+315,NAD,Nuveen Municipal Income Fund Shares of Beneficial Interest,0,0,0.0,0,9.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+316,RFI,"Cohen & Steers Total Return Realty Fund, Inc.",0,0,0.0,0,10.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+317,LAND,Gladstone Land Corporation,0,0,0.0,0,6.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+318,PIM,Franklin Master Intermediate Income Trust Shares of Beneficial Interest,0,0,0.0,0,2.96,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+319,EOI,Eaton Vance Enhance Equity Income Fund Eaton Vance Enhanced Equity Income Fund Shares of Beneficial Interest,0,0,0.0,0,18.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+320,IQI,Invesco Quality Municipal Income Trust,0,0,0.0,0,8.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+321,EHLD,Euroholdings Ltd.,0,0,0.0,0,11.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+322,VCV,Invesco California Value Municipal Income Trust,0,0,0.0,0,8.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+323,AMBP,Ardagh Metal Packaging S.A.,0,0,0.0,0,4.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+324,ETB,Eaton Vance Tax-Managed Buy-Write Income Fund Eaton Vance Tax-Managed Buy-Write Income Fund,0,0,0.0,0,14.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+325,ETW,Eaton Vance Corporation Eaton Vance Tax-Managed Global Buy-Write Opportunites Fund,0,0,0.0,0,9.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+326,WES,"Western Midstream Partners, LP Common Units Representing Limited Partner Interests",0,0,0.0,0,42.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+327,NOG,"Northern Oil and Gas, Inc.",0,0,0.0,0,20.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+328,ZIM,ZIM Integrated Shipping Services Ltd.,0,0,0.0,0,33.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+329,GRNT,"Granite Ridge Resources, Inc.",0,0,0.0,0,5.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+330,IIF,"Morgan Stanley India Investment Fund, Inc.",0,0,0.0,0,23.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+331,DEA,"Easterly Government Properties, Inc.",0,0,0.0,0,20.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+332,VPV,Invesco Pennsylvania Value Municipal Income Trust Common Stock (DE),0,0,0.0,0,9.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+333,MSIF,"MSC Income Fund, Inc.",0,0,0.0,0,12.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+334,RQI,Cohen & Steers Quality Income Realty Fund Inc,0,0,0.0,0,11.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+335,DKL,"Delek Logistics Partners, L.P. Common Units representing Limited Partner Interests",0,0,0.0,0,52.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+336,ETV,Eaton Vance Corporation Eaton Vance Tax-Managed Buy-Write Opportunities Fund,0,0,0.0,0,13.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+337,VTN,Invesco Trust for Investment Grade New York Municipals,0,0,0.0,0,9.64,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+338,MGF,Aberdeen Government Markets Income Fund,0,0,0.0,0,13.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+339,NMT,Nuveen Massachusetts Quality Municipal Income Fund,0,0,0.0,0,9.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+340,GLPI,"Gaming and Leisure Properties, Inc.",0,0,0.0,0,37.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+341,BSL,Blackstone Senior Floating Rate 2027 Term Fund,0,0,0.0,0,12.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+342,OLP,"One Liberty Properties, Inc.",0,0,0.0,0,21.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+343,BFS,"Saul Centers, Inc.",0,0,0.0,0,28.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+344,GRF,"Eagle Capital Growth Fund, Inc.",0,0,0.0,0,10.15,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+345,AGNT,"AGNT, Inc.",0,0,0.0,0,2.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+346,HTD,John Hancock Tax Advantaged Dividend Income Fund,0,0,0.0,0,22.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+347,BCE,"BCE, Inc.",0,0,0.0,0,21.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+348,NAZ,Nuveen Arizona Quality Municipal Income Fund,0,0,0.0,0,9.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+349,TFSL,TFS Financial Corporation,0,0,0.0,0,14.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+350,SAFE,Safehold Inc. New Common Stock,0,0,0.0,0,8.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+351,BRT,BRT Apartments Corp. (MD),0,0,0.0,0,12.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+352,NEWT,"NewtekOne, Inc.",0,0,0.0,0,9.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+353,BHM,"Bluerock Homes Trust, Inc. Class A",0,0,0.0,0,6.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+354,CTO,"CTO Realty Growth, Inc.",0,0,0.0,0,19.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+355,FLC,Flaherty & Crumrine Total Return Fund Inc,0,0,0.0,0,15.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+356,BTO,John Hancock Financial Opportunities Fund,0,0,0.0,0,32.96,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+357,LPG,Dorian LPG Ltd.,0,0,0.0,0,50.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+358,DNP,"DNP Select Income Fund, Inc.",0,0,0.0,0,9.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+359,ENB,Enbridge Inc,0,0,0.0,0,49.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+360,SAMG,Silvercrest Asset Management Group Inc.,0,0,0.0,0,10.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+361,UHT,Universal Health Realty Income Trust,0,0,0.0,0,38.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+362,HY,"Hyster-Yale, Inc. Class A",0,0,0.0,0,18.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+363,ASC,Ardmore Shipping Corporation,0,0,0.0,0,19.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+364,OMF,"OneMain Holdings, Inc.",0,0,0.0,0,54.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+365,DEI,"Douglas Emmett, Inc.",0,0,0.0,0,10.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+366,PEO,"Adams Natural Resources Fund, Inc.",0,0,0.0,0,26.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+367,UTF,"Cohen & Steers Infrastructure Fund, Inc",0,0,0.0,0,25.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+368,MPLX,MPLX LP Common Units Representing Limited Partner Interests,0,0,0.0,0,59.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+369,MMU,"Western Asset Managed Municipals Fund, Inc.",0,0,0.0,0,8.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+370,APC,ARKO Petroleum Corp. - Class A,0,0,0.0,0,16.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+371,MUA,"Blackrock MuniAssets Fund, Inc",0,0,0.0,0,8.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+372,NBH,Neuberger Municipal Fund Inc.,0,0,0.0,0,8.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+373,FMY,First Trust Mortgage Income Fund,0,0,0.0,0,10.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+374,SBR,Sabine Royalty Trust,0,0,0.0,0,61.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+375,PML,Pimco Municipal Income Fund II,0,0,0.0,0,6.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+376,EVT,Eaton Vance Tax Advantaged Dividend Income Fund,0,0,0.0,0,26.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+377,JOF,Japan Smaller Capitalization Fund Inc,0,0,0.0,0,9.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+378,ETO,Eaton Vance Tax-Advantage Global Dividend Opp,0,0,0.0,0,28.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+379,SPH,"Suburban Propane Partners, L.P.",0,0,0.0,0,18.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+380,ALX,"Alexander's, Inc.",0,0,0.0,0,247.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+381,JBS,JBS N.V. Class A,0,0,0.0,0,13.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+382,FFA,First Trust Enhanced Equity Income Fund,0,0,0.0,0,21.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+383,ESEA,Euroseas Ltd.,0,0,0.0,0,63.135,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+384,MHD,"Blackrock MuniHoldings Fund, Inc.",0,0,0.0,0,9.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+385,ARE,"Alexandria Real Estate Equities, Inc.",0,0,0.0,0,40.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+386,MYN,"Blackrock MuniYield New York Quality Fund, Inc.Common Stock",0,0,0.0,0,8.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+387,PINE,"Alpine Income Property Trust, Inc.",0,0,0.0,0,16.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+388,MTN,"Vail Resorts, Inc.",0,0,0.0,0,124.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+389,SHIP,Seanergy Maritime Holdings Corp.,0,0,0.0,0,16.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+390,MQY,"Blackrock MuniYield Quality Fund, Inc.",0,0,0.0,0,9.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+391,MYI,"Blackrock MuniYield Quality Fund III, Inc",0,0,0.0,0,9.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+392,GLU,Gabelli Global Utility,0,0,0.0,0,17.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+393,ETG,Eaton Vance Tax-Advantaged Global Dividend Income Fund,0,0,0.0,0,22.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+394,UTG,Reaves Utility Income Fund,0,0,0.0,0,33.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+395,GBLI,"Global Indemnity Group, LLC - Class A",0,0,0.0,0,20.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+396,EIM,Eaton Vance Municipal Bond Fund,0,0,0.0,0,8.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+397,MUC,"Blackrock MuniHoldings California Quality Fund, Inc.",0,0,0.0,0,9.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+398,FT,Franklin Universal Trust,0,0,0.0,0,7.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+399,AAT,"American Assets Trust, Inc.",0,0,0.0,0,19.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+400,GLP,Global Partners LP Common Units representing Limited Partner Interests,0,0,0.0,0,44.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+401,MHF,"Western Asset Municipal High Income Fund, Inc.",0,0,0.0,0,5.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+402,GAIN,Gladstone Investment Corporation - Business Development Company,0,0,0.0,0,13.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+403,PRGO,Perrigo Company plc,0,0,0.0,0,16.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+404,RHI,Robert Half Inc.,0,0,0.0,0,34.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+405,FTW,Presidio Production Company Class A,0,0,0.0,0,10.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+406,CPB,The Campbell's Company,0,0,0.0,0,20.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+407,GTY,Getty Realty Corporation,0,0,0.0,0,28.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+408,HIW,"Highwoods Properties, Inc.",0,0,0.0,0,29.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+409,UG,"United-Guardian, Inc.",0,0,0.0,0,8.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+410,WASH,"Washington Trust Bancorp, Inc.",0,0,0.0,0,32.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+411,MPA,Blackrock MuniYield Pennsylvania Quality Fund,0,0,0.0,0,9.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+412,PAA,"Plains All American Pipeline, L.P. - Common Units representing Limited Partner Interests",0,0,0.0,0,24.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+413,PAX,Patria Investments Limited - Class A,0,0,0.0,0,9.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+414,LINE,"Lineage, Inc.",0,0,0.0,0,31.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+415,DSWL,"Deswell Industries, Inc. -",0,0,0.0,0,2.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+416,UNB,"Union Bankshares, Inc.",0,0,0.0,0,21.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+417,OIA,Invesco Municipal Income Opportunities Trust,0,0,0.0,0,5.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+418,TSI,"TCW Strategic Income Fund, Inc.",0,0,0.0,0,4.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+419,DLNG,Dynagas LNG Partners LP Common Units,0,0,0.0,0,3.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+420,NTIP,"Network-1 Technologies, Inc.",0,0,0.0,0,1.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+421,OFLX,"Omega Flex, Inc.",0,0,0.0,0,20.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+422,FCPT,"Four Corners Property Trust, Inc.",0,0,0.0,0,22.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+423,MUJ,"Blackrock MuniHoldings New Jersey Quality Fund, Inc.",0,0,0.0,0,10.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+424,KRC,Kilroy Realty Corporation,0,0,0.0,0,34.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+425,SFD,"Smithfield Foods, Inc.",0,0,0.0,0,18.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+426,BNL,"Broadstone Net Lease, Inc.",0,0,0.0,0,18.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+427,VBF,Invesco Bond Fund,0,0,0.0,0,14.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+428,NWBI,"Northwest Bancshares, Inc.",0,0,0.0,0,12.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+429,LKQ,LKQ Corporation,0,0,0.0,0,19.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+430,KMDA,Kamada Ltd.,0,0,0.0,0,9.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+431,PK,Park Hotels & Resorts Inc. Common Stock,0,0,0.0,0,16.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+432,ACCO,Acco Brands Corporation,0,0,0.0,0,4.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+433,SELF,"Global Self Storage, Inc.",0,0,0.0,0,4.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+434,IP,International Paper Company,0,0,0.0,0,30.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+435,UMH,"UMH Properties, Inc.",0,0,0.0,0,14.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+436,WGO,"Winnebago Industries, Inc.",0,0,0.0,0,23.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+437,GDV,Gabelli Dividend & Income Trust,0,0,0.0,0,28.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+438,GSL,Global Ship Lease Inc New Class A,0,0,0.0,0,42.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+439,HVT,"Haverty Furniture Companies, Inc.",0,0,0.0,0,21.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+440,SGU,Star Group L.P.,0,0,0.0,0,12.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+441,MXF,"Mexico Fund, Inc. (The)",0,0,0.0,0,19.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+442,EMN,Eastman Chemical Company,0,0,0.0,0,55.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+443,FIBK,"First Interstate BancSystem, Inc.",0,0,0.0,0,31.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+444,JHS,John Hancock Income Securities Trust,0,0,0.0,0,10.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+445,MKTW,"MarketWise, Inc. - Class A",0,0,0.0,0,19.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+446,VNOM,"Viper Energy, Inc.  - Class A",0,0,0.0,0,39.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+447,RIO,Rio Tinto Plc,0,0,0.0,0,78.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+448,MIY,"Blackrock MuniYield Michigan Quality Fund, Inc.",0,0,0.0,0,11.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+449,MFIN,Medallion Financial Corp.,0,0,0.0,0,8.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+450,GEL,"Genesis Energy, L.P. Common Units",0,0,0.0,0,13.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+451,KRNY,Kearny Financial,0,0,0.0,0,7.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+452,CEV,Eaton Vance California Municipal Income Trust Shares of Beneficial Interest,0,0,0.0,0,10.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+453,EPD,Enterprise Products Partners L.P.,0,0,0.0,0,38.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+454,MFM,Aberdeen Municipal Income Fund,0,0,0.0,0,4.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+455,COLD,"Americold Realty Trust, Inc.",0,0,0.0,0,15.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+456,LAZ,"Lazard, Inc.",0,0,0.0,0,34.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+457,MOV,Movado Group Inc.,0,0,0.0,0,25.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+458,PNI,Pimco New York Municipal Income Fund II,0,0,0.0,0,6.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+459,ACI,"Albertsons Companies, Inc. Class A",0,0,0.0,0,11.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+460,HNNA,"Hennessy Advisors, Inc.",0,0,0.0,0,10.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+461,MC,Moelis & Company Class A,0,0,0.0,0,45.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+462,COLB,"Columbia Banking System, Inc.",0,0,0.0,0,25.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+463,AU,AngloGold Ashanti PLC,0,0,0.0,0,76.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+464,PCQ,PIMCO California Municipal Income Fund,0,0,0.0,0,7.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+465,NHI,"National Health Investors, Inc.",0,0,0.0,0,65.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+466,EMA,Emera Incorporated,0,0,0.0,0,52.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+467,NSP,"Insperity, Inc.",0,0,0.0,0,43.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+468,SBGI,"Sinclair, Inc. - Class A",0,0,0.0,0,17.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+469,JBGS,JBG SMITH Properties,0,0,0.0,0,12.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+470,BNS,Bank Nova Scotia Halifax Pfd 3,0,0,0.0,0,80.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+471,MTR,Mesa Royalty Trust,0,0,0.0,0,2.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+472,PBA,Pembina Pipeline Corp.,0,0,0.0,0,52.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+473,CWEN,"Clearway Energy, Inc. Class C",0,0,0.0,0,33.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+474,EBF,"Ennis, Inc.",0,0,0.0,0,18.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+475,WD,"Walker & Dunlop, Inc",0,0,0.0,0,48.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+476,BLX,"Bladex, Inc. Class E",0,0,0.0,0,49.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+477,QUAD,"Quad Graphics, Inc Class A",0,0,0.0,0,6.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+478,RYN,Rayonier Inc. REIT,0,0,0.0,0,19.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+479,DLX,Deluxe Corporation,0,0,0.0,0,21.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+480,DSM,"BNY Mellon Strategic Municipal Bond Fund, Inc.",0,0,0.0,0,5.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+481,DMB,"BNY Mellon Municipal Bond Infrastructure Fund, Inc.",0,0,0.0,0,9.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+482,OHI,"Omega Healthcare Investors, Inc.",0,0,0.0,0,49.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+483,SOBO,South Bow Corporation,0,0,0.0,0,36.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+484,KNTK,Kinetik Holdings Inc. Class A,0,0,0.0,0,59.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+485,MLKN,"MillerKnoll, Inc.",0,0,0.0,0,13.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+486,OLN,Olin Corporation,0,0,0.0,0,14.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+487,FMNB,Farmers National Banc Corp.,0,0,0.0,0,12.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+488,SLF,Sun Life Financial Inc.,0,0,0.0,0,68.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+489,SHOE,"Shoe Station Group, Inc.",0,0,0.0,0,12.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+490,MATW,Matthews International Corporation - Class A,0,0,0.0,0,18.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+491,CQP,"Cheniere Energy Partners, LP Common Units",0,0,0.0,0,61.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+492,AVA,Avista Corporation,0,0,0.0,0,36.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+493,EGY,"VAALCO Energy, Inc.",0,0,0.0,0,4.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+494,CNQ,Canadian Natural Resources Limited,0,0,0.0,0,46.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+495,LFVN,Lifevantage Corporation,0,0,0.0,0,3.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+496,AGM-A,Federal Agricultural Mortgage Corporation,0,0,0.0,0,118.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+497,MMD,NYLIM MacKay DefinedTerm Muni Opportunities Fund,0,0,0.0,0,13.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+498,SBRA,"Sabra Health Care REIT, Inc.",0,0,0.0,0,22.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+499,PMM,Franklin Managed Municipal Income Trust Shares of Beneficial Interest,0,0,0.0,0,5.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+500,NMI,"Nuveen Municipal High Income Fund, Inc.",0,0,0.0,0,8.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+501,XRN,Chiron Real Estate Inc.,0,0,0.0,0,38.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+502,HOPE,"Hope Bancorp, Inc.",0,0,0.0,0,10.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+503,NL,"NLI Holdings, Inc.",0,0,0.0,0,7.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+504,TAP,Molson Coors Beverage Company Class B,0,0,0.0,0,36.72,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+505,VET,Vermilion Energy Inc. Common (Canada),0,0,0.0,0,10.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+506,CET,Central Securities Corporation,0,0,0.0,0,53.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+507,FG,"F&G Annuities & Life, Inc.",0,0,0.0,0,19.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+508,EMF,Templeton Emerging Markets Fund,0,0,0.0,0,17.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+509,RCI,"Rogers Communication, Inc.",0,0,0.0,0,38.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+510,APLE,"Apple Hospitality REIT, Inc.",0,0,0.0,0,18.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+511,TDF,"Templeton Dragon Fund, Inc.",0,0,0.0,0,8.72,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+512,NWL,Newell Brands Inc.,0,0,0.0,0,5.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+513,OTEX,Open Text Corporation -,0,0,0.0,0,21.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+514,PEBO,Peoples Bancorp Inc.,0,0,0.0,0,32.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+515,RLJ,RLJ Lodging Trust,0,0,0.0,0,11.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+516,JOUT,Johnson Outdoors Inc. - Class A,0,0,0.0,0,25.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+517,SMG,Scotts Miracle-Gro Company (The),0,0,0.0,0,51.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+518,NOA,North American Construction Group Ltd.,0,0,0.0,0,9.46,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+519,UPBD,"Upbound Group, Inc.",0,0,0.0,0,30.825,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+520,ING,"ING Group, N.V.",0,0,0.0,0,29.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+521,TRP,TC Energy Corporation,0,0,0.0,0,68.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+522,LTC,"LTC Properties, Inc.",0,0,0.0,0,45.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+523,SBSI,"Southside Bancshares, Inc.",0,0,0.0,0,28.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+524,CSR,D/B/A Centerspace,0,0,0.0,0,61.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+525,WEN,Wendy's Company (The),0,0,0.0,0,9.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+526,JCAP,"Jefferson Capital, Inc.",0,0,0.0,0,19.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+527,OCFC,OceanFirst Financial Corp.,0,0,0.0,0,15.935,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+528,SB,"Safe Bulkers, Inc Common Stock ($0.001 par value)",0,0,0.0,0,8.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+529,SQM,Sociedad Quimica y Minera S.A.,0,0,0.0,0,48.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+530,KRT,Karat Packaging Inc.,0,0,0.0,0,36.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+531,NOMD,Nomad Foods Limited,0,0,0.0,0,12.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+532,MAA,"Mid-America Apartment Communities, Inc.",0,0,0.0,0,123.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+533,LEO,"BNY Mellon Strategic Municipals, Inc.",0,0,0.0,0,5.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+534,TPG,TPG Inc. - Class A,0,0,0.0,0,47.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+535,NXP,Nuveen Select Tax Free Income Portfolio,0,0,0.0,0,12.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+536,MSBI,"Midland States Bancorp, Inc.",0,0,0.0,0,26.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+537,NKE,"Nike, Inc.",0,0,0.0,0,33.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+538,PMO,Franklin Municipal Opportunities Trust Shares of Beneficial Interest,0,0,0.0,0,9.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+539,LCNB,LCNB Corporation,0,0,0.0,0,17.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+540,NVEC,NVE Corporation,0,0,0.0,0,81.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+541,EPSN,Epsilon Energy Ltd. -,0,0,0.0,0,5.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+542,HVT-A,"Haverty Furniture Companies, Inc.",0,0,0.0,0,26.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+543,UBCP,"United Bancorp, Inc.",0,0,0.0,0,15.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+544,CFFN,"Capitol Federal Financial, Inc.",0,0,0.0,0,7.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+545,NUV,"Nuveen Municipal Value Fund, Inc.",0,0,0.0,0,8.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+546,DBI,Designer Brands Inc. Class A,0,0,0.0,0,4.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+547,TFC,Truist Financial Corporation,0,0,0.0,0,42.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+548,FHB,"First Hawaiian, Inc.",0,0,0.0,0,21.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+549,CNXC,Concentrix Corporation,0,0,0.0,0,29.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+550,CMCSA,Comcast Corporation - Class A,0,0,0.0,0,27.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+551,ILPT,Industrial Logistics Properties Trust -,0,0,0.0,0,6.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+552,WSBC,"WesBanco, Inc.",0,0,0.0,0,31.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+553,SLVM,Sylvamo Corporation,0,0,0.0,0,37.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+554,FNLC,"First Bancorp, Inc (ME)",0,0,0.0,0,31.325,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+555,FNF,"Fidelity National Financial, Inc.",0,0,0.0,0,43.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+556,TTE,TotalEnergies SE,0,0,0.0,0,84.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+557,CUBE,CubeSmart,0,0,0.0,0,44.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+558,NE,Noble Corporation plc A,0,0,0.0,0,41.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+559,SFNC,Simmons First National Corporation,0,0,0.0,0,17.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+560,KRG,Kite Realty Group Trust,0,0,0.0,0,24.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+561,BOH,Bank of Hawaii Corporation,0,0,0.0,0,58.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+562,POR,Portland General Electric Co,0,0,0.0,0,45.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+563,CRGY,Crescent Energy Company Class A,0,0,0.0,0,10.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+564,DOX,Amdocs Limited,0,0,0.0,0,47.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+565,FVR,"FrontView REIT, Inc.",0,0,0.0,0,18.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+566,BBT,Beacon Financial Corporation,0,0,0.0,0,27.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+567,STRA,"Strategic Education, Inc.",0,0,0.0,0,50.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+568,CRT,Cross Timbers Royalty Trust,0,0,0.0,0,13.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+569,ASIX,AdvanSix Inc. Common Stock,0,0,0.0,0,13.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+570,F,Ford Motor Company,0,0,0.0,0,12.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+571,CZNC,Citizens & Northern Corp,0,0,0.0,0,24.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+572,INN,"Summit Hotel Properties, Inc.",0,0,0.0,0,6.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+573,MUR,Murphy Oil Corporation,0,0,0.0,0,29.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+574,CBL,"CBL & Associates Properties, Inc.",0,0,0.0,0,45.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+575,NNY,Nuveen New York Municipal Income Fund,0,0,0.0,0,7.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+576,HOFT,Hooker Furnishings Corporation,0,0,0.0,0,12.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+577,DMC,Del Monte Corporation,0,0,0.0,0,25.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+578,NKSH,"National Bankshares, Inc.",0,0,0.0,0,32.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+579,CCI,Crown Castle Inc.,0,0,0.0,0,91.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+580,REXR,"Rexford Industrial Realty, Inc.",0,0,0.0,0,37.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+581,MFC,Manulife Financial Corporation,0,0,0.0,0,41.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+582,NUS,"Nu Skin Enterprises, Inc.",0,0,0.0,0,5.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+583,UGI,UGI Corporation,0,0,0.0,0,32.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+584,HR,Healthcare Realty Trust Incorporated,0,0,0.0,0,21.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+585,SW,Smurfit WestRock plc,0,0,0.0,0,39.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+586,HBAN,Huntington Bancshares Incorporated,0,0,0.0,0,13.59,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+587,STC,Stewart Information Services Corporation,0,0,0.0,0,46.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+588,WSO-B,"Watsco, Inc. Class B",0,0,0.0,0,277.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+589,NTST,NetSTREIT Corp.,0,0,0.0,0,19.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+590,LNC,Lincoln National Corporation,0,0,0.0,0,39.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+591,BMO,Bank Of Montreal,0,0,0.0,0,148.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+592,HASI,"HA Sustainable Infrastructure Capital, Inc.",0,0,0.0,0,37.46,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+593,ICL,ICL Group Ltd.,0,0,0.0,0,4.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+594,SLG,SL Green Realty Corp,0,0,0.0,0,52.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+595,KEY,KeyCorp,0,0,0.0,0,18.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+596,AUB,Atlantic Union Bankshares Corporation,0,0,0.0,0,32.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+597,WAFD,"WaFd, Inc.",0,0,0.0,0,24.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+598,UDR,"UDR, Inc.",0,0,0.0,0,38.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+599,WSO,"Watsco, Inc.",0,0,0.0,0,281.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+600,TAP-A,Molson Coors Beverage Company Class A,0,0,0.0,0,42.72,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+601,EDU,"New Oriental Education & Technology Group, Inc. Sponsored ADR representing 10 Ordinary Share (Cayman Islands)",0,0,0.0,0,44.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+602,RF,Regions Financial Corporation,0,0,0.0,0,24.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+603,BMY,Bristol-Myers Squibb Company,0,0,0.0,0,56.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+604,SD,"SandRidge Energy, Inc.",0,0,0.0,0,11.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+605,PII,Polaris Inc.,0,0,0.0,0,60.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+606,ENR,"Energizer Holdings, Inc.",0,0,0.0,0,27.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+607,BCML,BayCom Corp,0,0,0.0,0,27.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+608,RMBI,"Richmond Mutual Bancorporation, Inc.",0,0,0.0,0,13.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+609,AQN,Algonquin Power & Utilities Corp.,0,0,0.0,0,5.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+610,TRN,"Trinity Industries, Inc.",0,0,0.0,0,28.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+611,SXC,"SunCoke Energy, Inc.",0,0,0.0,0,10.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+612,NCA,Nuveen California Municipal Income Fund,0,0,0.0,0,7.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+613,BXP,"BXP, Inc.",0,0,0.0,0,63.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+614,FRME,First Merchants Corporation,0,0,0.0,0,33.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+615,BX,Blackstone Inc.,0,0,0.0,0,115.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+616,IRT,"Independence Realty Trust, Inc.",0,0,0.0,0,16.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+617,HUN,Huntsman Corporation,0,0,0.0,0,8.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+618,REPX,"Riley Exploration Permian, Inc.",0,0,0.0,0,37.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+619,EPRT,"Essential Properties Realty Trust, Inc.",0,0,0.0,0,28.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+620,WY,Weyerhaeuser Company,0,0,0.0,0,19.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+621,LZB,La-Z-Boy Incorporated,0,0,0.0,0,22.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+622,PSTL,"Postal Realty Trust, Inc. Class A",0,0,0.0,0,22.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+623,DGICA,"Donegal Group, Inc. - Class A",0,0,0.0,0,17.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+624,BSET,"Bassett Furniture Industries, Incorporated",0,0,0.0,0,18.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+625,FTS,Fortis Inc.,0,0,0.0,0,59.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+626,CUZ,Cousins Properties Incorporated,0,0,0.0,0,30.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+627,BMRC,Bank of Marin Bancorp,0,0,0.0,0,23.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+628,INVH,Invitation Homes Inc.,0,0,0.0,0,28.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+629,KGS,"Kodiak Gas Services, Inc.",0,0,0.0,0,46.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+630,KIM,Kimco Realty Corporation (HC),0,0,0.0,0,25.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+631,PFIS,Peoples Financial Services Corp.,0,0,0.0,0,59.115,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+632,NWFL,Norwood Financial Corp.,0,0,0.0,0,30.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+633,NBHC,National Bank Holdings Corporation,0,0,0.0,0,30.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+634,OZK,Bank OZK,0,0,0.0,0,44.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+635,CPA,"Copa Holdings, S.A. Class A",0,0,0.0,0,160.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+636,M,Macy's Inc,0,0,0.0,0,18.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+637,AFCG,Advanced Flower Capital Inc.,0,0,0.0,0,3.585,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+638,GTN-A,"Gray Media, Inc. Class A",0,0,0.0,0,7.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+639,CNS,Cohen & Steers Inc,0,0,0.0,0,62.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+640,TEN,Tsakos Energy Navigation Ltd,0,0,0.0,0,48.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+641,LAMR,Lamar Advertising Company - Class A,0,0,0.0,0,153.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+642,CPT,Camden Property Trust,0,0,0.0,0,101.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+643,BBVA,Banco Bilbao Vizcaya Argentaria S.A.,0,0,0.0,0,23.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+644,BTI,"British American Tobacco  Industries, p.l.c. Common Stock ADR",0,0,0.0,0,59.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+645,BUSE,First Busey Corporation,0,0,0.0,0,24.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+646,AM,Antero Midstream Corporation,0,0,0.0,0,21.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+647,BRX,Brixmor Property Group Inc.,0,0,0.0,0,29.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+648,BBY,"Best Buy Co., Inc.",0,0,0.0,0,92.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+649,SR,Spire Inc.,0,0,0.0,0,80.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+650,PAYX,"Paychex, Inc.",0,0,0.0,0,112.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+651,CHRD,Chord Energy Corporation,0,0,0.0,0,126.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+652,REG,Regency Centers Corporation,0,0,0.0,0,73.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+653,PXED,"Phoenix Education Partners, Inc.",0,0,0.0,0,20.96,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+654,SGC,"Superior Group of Companies, Inc.",0,0,0.0,0,13.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+655,RM,Regional Management Corp.,0,0,0.0,0,29.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+656,AMH,American Homes 4 Rent,0,0,0.0,0,34.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+657,WHG,Westwood Holdings Group Inc,0,0,0.0,0,14.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+658,UE,Urban Edge Properties,0,0,0.0,0,20.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+659,CNA,CNA Financial Corporation,0,0,0.0,0,46.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+660,EXR,Extra Space Storage Inc,0,0,0.0,0,159.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+661,GTN,"Gray Media, Inc.",0,0,0.0,0,7.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+662,CM,Canadian Imperial Bank of Commerce,0,0,0.0,0,105.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+663,AUBN,"Auburn National Bancorporation, Inc.",0,0,0.0,0,26.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+664,CVBF,CVB Financial Corporation,0,0,0.0,0,19.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+665,WTBA,West Bancorporation,0,0,0.0,0,24.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+666,HFWA,Heritage Financial Corporation,0,0,0.0,0,24.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+667,GROW,"U.S. Global Investors, Inc. - Class A",0,0,0.0,0,2.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+668,WSBF,"Waterstone Financial, Inc.",0,0,0.0,0,16.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+669,FIP,FTAI Infrastructure Inc.,0,0,0.0,0,2.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+670,TD,Toronto Dominion Bank (The),0,0,0.0,0,109.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+671,LKFN,Lakeland Financial Corporation,0,0,0.0,0,52.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+672,D,"Dominion Energy, Inc.",0,0,0.0,0,66.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+673,ARTNA,Artesian Resources Corporation - Class A Non-Voting,0,0,0.0,0,31.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+674,AKR,Acadia Realty Trust,0,0,0.0,0,20.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+675,HAFC,Hanmi Financial Corporation,0,0,0.0,0,27.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+676,REYN,Reynolds Consumer Products Inc.,0,0,0.0,0,23.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+677,GBX,"Greenbrier Companies, Inc. (The)",0,0,0.0,0,33.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+678,CDP,COPT Defense Properties,0,0,0.0,0,31.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+679,FE,FirstEnergy Corp.,0,0,0.0,0,45.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+680,GEF,Greif Inc. Class A,0,0,0.0,0,59.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+681,ASR,"Grupo Aeroportuario del Sureste, S.A. de C.V.",0,0,0.0,0,252.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+682,STEW,"SRH Total Return Fund, Inc.",0,0,0.0,0,18.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+683,MKC,"McCormick & Company, Incorporated",0,0,0.0,0,48.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+684,MOS,Mosaic Company (The),0,0,0.0,0,22.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+685,MKC-V,"McCormick & Company, Incorporated",0,0,0.0,0,48.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+686,AUDC,AudioCodes Ltd.,0,0,0.0,0,10.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+687,ARES,Ares Management Corporation Class A,0,0,0.0,0,132.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+688,DKS,Dick's Sporting Goods Inc,0,0,0.0,0,127.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+689,NTB,Bank of N.T. Butterfield & Son Limited (The) Voting,0,0,0.0,0,51.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+690,JEF,Jefferies Financial Group Inc.,0,0,0.0,0,41.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+691,SVC,Service Properties Trust -,0,0,0.0,0,5.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+692,GCMG,GCM Grosvenor Inc. - Class A,0,0,0.0,0,12.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+693,MLCI,Mount Logan Capital Inc.,0,0,0.0,0,3.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+694,CRC,California Resources Corporation,0,0,0.0,0,42.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+695,HCKT,"The Hackett Group, Inc.",0,0,0.0,0,12.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+696,NIM,Nuveen Select Maturities Municipal Fund,0,0,0.0,0,8.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+697,PB,"Prosperity Bancshares, Inc.",0,0,0.0,0,62.64,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+698,QNBC,QNB Corp.,0,0,0.0,0,40.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+699,ZDGE,"Zedge, Inc. Class B Common Stock",0,0,0.0,0,2.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+700,HWC,Hancock Whitney Corporation,0,0,0.0,0,51.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+701,FFBC,First Financial Bancorp.,0,0,0.0,0,26.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+702,OPBK,OP Bancorp,0,0,0.0,0,13.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+703,ATNI,"ATN International, Inc.",0,0,0.0,0,29.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+704,CTBI,"Community Trust Bancorp, Inc.",0,0,0.0,0,60.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+705,CTRE,"CareTrust REIT, Inc.",0,0,0.0,0,39.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+706,CG,The Carlyle Group Inc.,0,0,0.0,0,37.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+707,FULT,Fulton Financial Corporation,0,0,0.0,0,20.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+708,FAF,First American Corporation (New),0,0,0.0,0,59.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+709,EXC,Exelon Corporation,0,0,0.0,0,44.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+710,INGR,Ingredion Incorporated,0,0,0.0,0,87.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+711,RGCO,RGC Resources Inc.,0,0,0.0,0,23.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+712,WLK,Westlake Corporation,0,0,0.0,0,56.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+713,AGM,Federal Agricultural Mortgage Corporation,0,0,0.0,0,167.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+714,BHB,"Bar Harbor Bankshares, Inc.",0,0,0.0,0,35.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+715,MATV,"Mativ Holdings, Inc.",0,0,0.0,0,10.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+716,COFS,"ChoiceOne Financial Services, Inc.",0,0,0.0,0,31.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+717,OVLY,Oak Valley Bancorp (CA),0,0,0.0,0,30.215,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+718,ASB,Associated Banc-Corp,0,0,0.0,0,25.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+719,NJR,NewJersey Resources Corporation,0,0,0.0,0,52.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+720,MRBK,Meridian Corporation,0,0,0.0,0,15.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+721,PSA,Public Storage,0,0,0.0,0,327.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+722,CNNE,"Cannae Holdings, Inc.",0,0,0.0,0,16.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+723,PNW,Pinnacle West Capital Corporation,0,0,0.0,0,99.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+724,UBSI,"United Bankshares, Inc.",0,0,0.0,0,41.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+725,TY,Tri Continental Corporation,0,0,0.0,0,30.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+726,HPQ,HP Inc.,0,0,0.0,0,32.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+727,HZN,Bright Horizon Energy Corporation,0,0,0.0,0,76.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+728,FBP,First BanCorp. New,0,0,0.0,0,21.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+729,HBNC,"Horizon Bancorp, Inc.",0,0,0.0,0,17.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+730,GAP,"Gap, Inc. (The)",0,0,0.0,0,19.15,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+731,FISI,"Financial Institutions, Inc.",0,0,0.0,0,35.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+732,MCBS,"MetroCity Bankshares, Inc.",0,0,0.0,0,30.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+733,ARKO,ARKO Corp.,0,0,0.0,0,3.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+734,AROW,Arrow Financial Corporation,0,0,0.0,0,33.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+735,HRB,"H&R Block, Inc.",0,0,0.0,0,48.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+736,VLY,Valley National Bancorp,0,0,0.0,0,12.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+737,INDB,Independent Bank Corp.,0,0,0.0,0,70.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+738,WABC,Westamerica Bancorporation,0,0,0.0,0,52.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+739,OUT,OUTFRONT Media Inc.,0,0,0.0,0,34.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+740,CBU,"Community Financial System, Inc.",0,0,0.0,0,53.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+741,SU,Suncor Energy  Inc.,0,0,0.0,0,67.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+742,MZTI,The Marzetti Company,0,0,0.0,0,113.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+743,BKE,"Buckle, Inc. (The)",0,0,0.0,0,39.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+744,SAFT,"Safety Insurance Group, Inc.",0,0,0.0,0,104.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+745,SUI,"Sun Communities, Inc.",0,0,0.0,0,124.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+746,OMC,Omnicom Group Inc.,0,0,0.0,0,91.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+747,JJSF,J & J Snack Foods Corp.,0,0,0.0,0,91.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+748,TOWN,Towne Bank,0,0,0.0,0,31.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+749,PEG,Public Service Enterprise Group Incorporated,0,0,0.0,0,75.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+750,PWP,Perella Weinberg Partners - Class A,0,0,0.0,0,8.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+751,VALU,"Value Line, Inc.",0,0,0.0,0,38.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+752,NXST,"Nexstar Media Group, Inc.",0,0,0.0,0,214.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+753,FCBC,"First Community Bankshares, Inc.",0,0,0.0,0,37.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+754,BKU,"BankUnited, Inc.",0,0,0.0,0,37.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+755,PTEN,"Patterson-UTI Energy, Inc.",0,0,0.0,0,11.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+756,CMRE,Costamare Inc. Common Stock $0.0001 par value,0,0,0.0,0,13.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+757,NECB,"NorthEast Community Bancorp, Inc.",0,0,0.0,0,26.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+758,UTL,UNITIL Corporation,0,0,0.0,0,54.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+759,IBCP,Independent Bank Corporation,0,0,0.0,0,32.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+760,FITB,Fifth Third Bancorp,0,0,0.0,0,47.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+761,MVBF,MVB Financial Corp.,0,0,0.0,0,19.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+762,BHRB,Burke & Herbert Financial Services Corp.,0,0,0.0,0,64.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+763,BPRN,"Princeton Bancorp, Inc.",0,0,0.0,0,39.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+764,DTF,DTF Tax-Free Income 2028 Term Fund Inc.,0,0,0.0,0,11.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+765,PCB,PCB Bancorp,0,0,0.0,0,25.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+766,THFF,First Financial Corporation,0,0,0.0,0,65.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+767,TIGO,Millicom International Cellular S.A.,0,0,0.0,0,88.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+768,DTE,DTE Energy Company,0,0,0.0,0,137.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+769,FPI,Farmland Partners Inc.,0,0,0.0,0,9.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+770,FR,"First Industrial Realty Trust, Inc.",0,0,0.0,0,57.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+771,PPL,PPL Corporation,0,0,0.0,0,33.46,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+772,NBTB,NBT Bancorp Inc.,0,0,0.0,0,44.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+773,OEC,Orion S.A.,0,0,0.0,0,2.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+774,ELS,"Equity Lifestyle Properties, Inc.",0,0,0.0,0,63.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+775,ISBA,Isabella Bank Corporation,0,0,0.0,0,33.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+776,GBCI,"Glacier Bancorp, Inc.",0,0,0.0,0,39.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+777,OGE,OGE Energy Corp,0,0,0.0,0,50.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+778,SLM,SLM Corporation,0,0,0.0,0,15.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+779,STBA,"S&T Bancorp, Inc.",0,0,0.0,0,44.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+780,HOMB,"Home BancShares, Inc.",0,0,0.0,0,25.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+781,HST,"Host Hotels & Resorts, Inc.",0,0,0.0,0,23.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+782,BF-B,Brown Forman Inc Class B,0,0,0.0,0,27.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+783,BANR,Banner Corporation,0,0,0.0,0,61.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+784,MTH,Meritage Homes Corporation,0,0,0.0,0,56.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+785,ATLO,Ames National Corporation,0,0,0.0,0,27.72,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+786,SKT,Tanger Inc.,0,0,0.0,0,37.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+787,DUK,Duke Energy Corporation (Holding Company),0,0,0.0,0,129.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+788,ABX,"Abacus Global Management, Inc. Class A",0,0,0.0,0,6.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+789,MTDR,Matador Resources Company,0,0,0.0,0,45.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+790,UCB,"United Community Banks, Inc.",0,0,0.0,0,30.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+791,FNB,F.N.B. Corporation,0,0,0.0,0,15.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+792,EIG,Employers Holdings Inc,0,0,0.0,0,40.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+793,CFG,"Citizens Financial Group, Inc.",0,0,0.0,0,55.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+794,SRE,DBA Sempra,0,0,0.0,0,79.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+795,EVRG,"Evergy, Inc.",0,0,0.0,0,84.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+796,LVS,Las Vegas Sands Corp.,0,0,0.0,0,36.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+797,HSY,The Hershey Company,0,0,0.0,0,174.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+798,NTR,Nutrien Ltd.,0,0,0.0,0,67.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+799,PFG,Principal Financial Group Inc,0,0,0.0,0,99.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+800,MAN,ManpowerGroup,0,0,0.0,0,44.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+801,BG,Bunge Limited,0,0,0.0,0,87.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+802,TRNO,Terreno Realty Corporation,0,0,0.0,0,65.46,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+803,MGA,"Magna International, Inc.",0,0,0.0,0,60.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+804,SGHC,Super Group (SGHC) Limited,0,0,0.0,0,11.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+805,FFIN,"First Financial Bankshares, Inc.",0,0,0.0,0,25.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+806,ZION,Zions Bancorporation N.A.,0,0,0.0,0,56.46,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+807,PPHC,"Public Policy Holding Company, Inc.",0,0,0.0,0,11.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+808,JRSH,"Jerash Holdings (US), Inc.",0,0,0.0,0,6.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+809,BF-A,Brown Forman Inc Class A,0,0,0.0,0,28.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+810,FHN,First Horizon Corporation,0,0,0.0,0,20.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+811,KFRC,"Kforce, Inc.",0,0,0.0,0,49.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+812,IVT,InvenTrust Properties Corp.,0,0,0.0,0,30.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+813,JAKK,"JAKKS Pacific, Inc.",0,0,0.0,0,31.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+814,SIRI,SiriusXM Holdings Inc.,0,0,0.0,0,33.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+815,PLOW,"Douglas Dynamics, Inc.",0,0,0.0,0,36.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+816,TSN,"Tyson Foods, Inc.",0,0,0.0,0,63.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+817,TCBK,TriCo Bancshares,0,0,0.0,0,45.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+818,QSR,Restaurant Brands International Inc.,0,0,0.0,0,80.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+819,NC,"NACCO Industries, Inc.",0,0,0.0,0,32.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+820,CVE,Cenovus Energy Inc,0,0,0.0,0,26.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+821,TRST,TrustCo Bank Corp NY,0,0,0.0,0,48.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+822,ORRF,"Orrstown Financial Services, Inc.",0,0,0.0,0,36.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+823,CC,Chemours Company (The),0,0,0.0,0,11.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+824,WEC,"WEC Energy Group, Inc.",0,0,0.0,0,117.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+825,AROC,"Archrock, Inc.",0,0,0.0,0,28.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+826,SO,Southern Company (The),0,0,0.0,0,94.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+827,CMS,CMS Energy Corporation,0,0,0.0,0,70.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+828,LEN,Lennar Corporation Class A,0,0,0.0,0,63.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+829,OGS,"ONE Gas, Inc.",0,0,0.0,0,85.64,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+830,ORI,Old Republic International Corporation,0,0,0.0,0,39.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+831,OBMT,"Opportunity Bancorp, Inc.",0,0,0.0,0,18.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+832,MDLZ,"Mondelez International, Inc. - Class A",0,0,0.0,0,63.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+833,PROV,"Provident Financial Holdings, Inc.",0,0,0.0,0,17.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+834,KMT,Kennametal Inc.,0,0,0.0,0,25.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+835,TMP,Tompkins Financial Corporation,0,0,0.0,0,85.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+836,EGP,"EastGroup Properties, Inc.",0,0,0.0,0,203.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+837,BANC,"Banc of California, Inc.",0,0,0.0,0,14.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+838,ALLY,Ally Financial Inc.,0,0,0.0,0,38.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+839,MTB,M&T Bank Corporation,0,0,0.0,0,192.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+840,HTO,H2O America,0,0,0.0,0,55.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+841,WLYB,"John Wiley & Sons, Inc.",0,0,0.0,0,45.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+842,ESCA,"Escalade, Incorporated",0,0,0.0,0,19.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+843,CAC,Camden National Corporation,0,0,0.0,0,53.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+844,SWBI,"Smith & Wesson Brands, Inc.",0,0,0.0,0,16.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+845,OFG,OFG Bancorp,0,0,0.0,0,43.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+846,FRST,Primis Financial Corp.,0,0,0.0,0,12.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+847,THO,"Thor Industries, Inc.",0,0,0.0,0,67.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+848,KFY,Korn Ferry,0,0,0.0,0,68.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+849,JXN,Jackson Financial Inc. Class A Common Stock,0,0,0.0,0,113.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+850,CBFV,"CB Financial Services, Inc.",0,0,0.0,0,35.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+851,FCF,First Commonwealth Financial Corporation,0,0,0.0,0,18.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+852,OTTR,Otter Tail Corporation,0,0,0.0,0,73.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+853,CIX,CompX International Inc.,0,0,0.0,0,38.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+854,WLY,"John Wiley & Sons, Inc.",0,0,0.0,0,46.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+855,HMN,Horace Mann Educators Corporation,0,0,0.0,0,46.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+856,SWX,"Southwest Gas Holdings, Inc. Common Stock (DE)",0,0,0.0,0,82.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+857,STZ,"Constellation Brands, Inc.",0,0,0.0,0,133.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+858,EFSI,Eagle Financial Services Inc,0,0,0.0,0,40.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+859,NVS,Novartis AG,0,0,0.0,0,152.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+860,CASK,"Sempreon, Inc.",0,0,0.0,0,15.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+861,PR,Permian Resources Corporation Class A,0,0,0.0,0,20.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+862,CLDT,Chatham Lodging Trust (REIT),0,0,0.0,0,12.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+863,MPB,Mid Penn Bancorp,0,0,0.0,0,29.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+864,DB,Deutsche Bank AG,0,0,0.0,0,32.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+865,CAL,"Caleres, Inc.",0,0,0.0,0,9.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+866,MDU,"MDU Resources Group, Inc. Common Stock (Holding Company)",0,0,0.0,0,18.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+867,CMCL,Caledonia Mining Corporation Plc,0,0,0.0,0,18.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+868,ONL,Orion Properties Inc.,0,0,0.0,0,2.64,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+869,IVZ,Invesco Ltd,0,0,0.0,0,28.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+870,SMA,"SmartStop Self Storage REIT, Inc.",0,0,0.0,0,39.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+871,LW,"Lamb Weston Holdings, Inc. Common Stock",0,0,0.0,0,50.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+872,LEA,Lear Corporation,0,0,0.0,0,102.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+873,JILL,"J. Jill, Inc.",0,0,0.0,0,11.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+874,EBC,"Eastern Bankshares, Inc.",0,0,0.0,0,18.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+875,KTB,"Kontoor Brands, Inc. Common Stock",0,0,0.0,0,70.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+876,CRBG,Corebridge Financial Inc.,0,0,0.0,0,32.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+877,KRO,Kronos Worldwide Inc,0,0,0.0,0,6.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+878,AEP,"American Electric Power Company, Inc.",0,0,0.0,0,126.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+879,MBWM,Mercantile Bank Corporation,0,0,0.0,0,52.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+880,MGY,Magnolia Oil & Gas Corporation Class A,0,0,0.0,0,22.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+881,HLNE,Hamilton Lane Incorporated - Class A,0,0,0.0,0,76.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+882,IRM,Iron Mountain Incorporated (Delaware)Common Stock REIT,0,0,0.0,0,115.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+883,FMAO,"Farmers & Merchants Bancorp, Inc.",0,0,0.0,0,31.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+884,FSBW,"FS Bancorp, Inc.",0,0,0.0,0,38.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+885,SHO,"Sunstone Hotel Investors, Inc. Sunstone Hotel Investors, Inc.",0,0,0.0,0,12.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+886,WTRG,"Essential Utilities, Inc.",0,0,0.0,0,46.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+887,MAC,Macerich Company (The),0,0,0.0,0,22.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+888,BSRR,Sierra Bancorp,0,0,0.0,0,35.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+889,GABC,"German American Bancorp, Inc.",0,0,0.0,0,41.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+890,LNT,Alliant Energy Corporation,0,0,0.0,0,71.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+891,VABK,Virginia National Bankshares Corporation,0,0,0.0,0,45.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+892,ACN,Accenture plc Class A,0,0,0.0,0,225.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+893,TNL,Travel   Leisure Co. Common  Stock,0,0,0.0,0,79.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+894,FDBC,"Fidelity D & D Bancorp, Inc.",0,0,0.0,0,58.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+895,YORW,The York Water Company,0,0,0.0,0,30.905,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+896,DCOM,"Dime Commercial Bancshares, Inc.",0,0,0.0,0,33.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+897,ALRS,Alerus Financial Corporation,0,0,0.0,0,29.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+898,CNI,Canadian National Railway Company,0,0,0.0,0,123.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+899,XEL,Xcel Energy Inc.,0,0,0.0,0,80.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+900,RBB,RBB Bancorp,0,0,0.0,0,21.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+901,WCCB,West Coast Community Bancorp,0,0,0.0,0,56.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+902,CBT,Cabot Corporation,0,0,0.0,0,63.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+903,KALU,Kaiser Aluminum Corporation,0,0,0.0,0,105.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+904,MSM,"MSC Industrial Direct Company, Inc.",0,0,0.0,0,120.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+905,CHCO,City Holding Company,0,0,0.0,0,124.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+906,ALV,"Autoliv, Inc.",0,0,0.0,0,119.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+907,III,"Information Services Group, Inc.",0,0,0.0,0,6.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+908,DLB,Dolby Laboratories,0,0,0.0,0,50.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+909,RES,"RPC, Inc.",0,0,0.0,0,5.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+910,CCEC,Capital Clean Energy Carriers Corp. - Common Share,0,0,0.0,0,20.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+911,CCS,"Century Communities, Inc.",0,0,0.0,0,43.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+912,CRI,"Carter's, Inc.",0,0,0.0,0,34.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+913,IMMR,Immersion Corporation,0,0,0.0,0,9.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+914,SM,SM Energy Company,0,0,0.0,0,29.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+915,CIVB,"Civista Bancshares, Inc.",0,0,0.0,0,24.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+916,HBT,"HBT Financial, Inc.",0,0,0.0,0,32.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+917,LARK,Landmark Bancorp Inc.,0,0,0.0,0,27.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+918,CRD-B,Crawford & Company,0,0,0.0,0,10.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+919,WNC,Wabash National Corporation,0,0,0.0,0,11.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+920,TXNM,"TXNM Energy, Inc.",0,0,0.0,0,59.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+921,IMO,Imperial Oil Limited,0,0,0.0,0,117.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+922,TSBK,"Timberland Bancorp, Inc.",0,0,0.0,0,40.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+923,VLGEA,"Village Super Market, Inc. - Class A",0,0,0.0,0,35.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+924,CNOB,"ConnectOne Bancorp, Inc.",0,0,0.0,0,26.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+925,XHR,"Xenia Hotels & Resorts, Inc.",0,0,0.0,0,19.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+926,GIL,"Gildan Activewear, Inc. Class A Sub. Vot.",0,0,0.0,0,34.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+927,RNST,Renasant Corporation,0,0,0.0,0,33.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+928,AGRO,Adecoagro S.A.,0,0,0.0,0,8.64,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+929,CZFS,"Citizens Financial Services, Inc.",0,0,0.0,0,72.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+930,USCB,"USCB Financial Holdings, Inc.  - Class A",0,0,0.0,0,16.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+931,DLR,"Digital Realty Trust, Inc.",0,0,0.0,0,174.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+932,CATY,Cathay General Bancorp,0,0,0.0,0,54.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+933,HP,"Helmerich & Payne, Inc.",0,0,0.0,0,35.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+934,SSB,SouthState Bank Corporation,0,0,0.0,0,88.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+935,PRK,Park National Corporation,0,0,0.0,0,157.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+936,SHOO,"Steven Madden, Ltd.",0,0,0.0,0,30.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+937,FUNC,First United Corporation,0,0,0.0,0,38.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+938,SYY,Sysco Holdings Corporation,0,0,0.0,0,78.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+939,WMB,"Williams Companies, Inc. (The)",0,0,0.0,0,74.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+940,SNA,Snap-On Incorporated,0,0,0.0,0,352.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+941,STEP,StepStone Group Inc. - Class A,0,0,0.0,0,42.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+942,CBAN,"Colony Bankcorp, Inc.",0,0,0.0,0,17.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+943,ACNB,ACNB Corporation,0,0,0.0,0,57.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+944,EOG,"EOG Resources, Inc.",0,0,0.0,0,147.72,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+945,KDP,Keurig Dr Pepper Inc.,0,0,0.0,0,33.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+946,SPB,"Spectrum Brands Holdings, Inc.",0,0,0.0,0,68.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+947,RDN,Radian Group Inc.,0,0,0.0,0,37.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+948,SBCF,Seacoast Banking Corporation of Florida,0,0,0.0,0,27.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+949,HNI,HNI Corporation,0,0,0.0,0,50.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+950,SAH,"Sonic Automotive, Inc.",0,0,0.0,0,58.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+951,GEF-B,"Greif, Inc. Corporation Class B",0,0,0.0,0,86.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+952,DTM,"DT Midstream, Inc. Common Stock",0,0,0.0,0,127.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+953,MCHP,Microchip Technology Incorporated,0,0,0.0,0,67.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+954,AEE,Ameren Corporation,0,0,0.0,0,109.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+955,CASS,"Cass Information Systems, Inc",0,0,0.0,0,47.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+956,ONB,Old National Bancorp,0,0,0.0,0,21.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+957,AVNT,Avient Corporation,0,0,0.0,0,40.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+958,PKBK,"Parke Bancorp, Inc.",0,0,0.0,0,28.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+959,RYZ,Ryerson Holding Corporation,0,0,0.0,0,28.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+960,FSBC,Five Star Bancorp,0,0,0.0,0,37.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+961,EXE,Expand Energy Corporation,0,0,0.0,0,86.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+962,HUBG,"Hub Group, Inc. - Class A",0,0,0.0,0,18.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+963,SHBI,"Shore Bancshares, Inc.",0,0,0.0,0,19.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+964,PANL,Pangaea Logistics Solutions Ltd.,0,0,0.0,0,9.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+965,SCCO,Southern Copper Corporation,0,0,0.0,0,142.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+966,LEVI,Levi Strauss & Co Class A,0,0,0.0,0,21.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+967,LCUT,"Lifetime Brands, Inc.",0,0,0.0,0,6.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+968,PAG,"Penske Automotive Group, Inc.",0,0,0.0,0,215.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+969,LBRT,Liberty Energy Inc. Class A,0,0,0.0,0,13.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+970,WEYS,"Weyco Group, Inc.",0,0,0.0,0,41.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+971,DRH,Diamondrock Hospitality Company,0,0,0.0,0,14.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+972,SCHL,Scholastic Corporation,0,0,0.0,0,34.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+973,VSNT,"Versant Media Group, Inc. - Class A",0,0,0.0,0,42.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+974,WAL,Western Alliance Bancorporation Common Stock (DE),0,0,0.0,0,63.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+975,AEO,"American Eagle Outfitters, Inc.",0,0,0.0,0,19.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+976,SCL,Stepan Company,0,0,0.0,0,60.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+977,FXNC,First National Corporation,0,0,0.0,0,25.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+978,EWBC,"East West Bancorp, Inc.",0,0,0.0,0,114.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+979,HAS,"Hasbro, Inc.",0,0,0.0,0,107.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+980,CCNE,CNB Financial Corporation,0,0,0.0,0,28.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+981,CVI,CVR Energy Inc.,0,0,0.0,0,25.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+982,TRMK,Trustmark Corporation,0,0,0.0,0,38.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+983,TSCO,Tractor Supply Company,0,0,0.0,0,36.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+984,UVSP,Univest Financial Corporation,0,0,0.0,0,35.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+985,MS,Morgan Stanley,0,0,0.0,0,168.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+986,UNH,UnitedHealth Group Incorporated Common Stock (DE),0,0,0.0,0,350.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+987,MSEX,Middlesex Water Company,0,0,0.0,0,55.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+988,KELYA,"Kelly Services, Inc. - Class A",0,0,0.0,0,11.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+989,RBCAA,"Republic Bancorp, Inc. - Class A",0,0,0.0,0,75.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+990,OLED,Universal Display Corporation,0,0,0.0,0,75.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+991,DVN,Devon Energy Corporation,0,0,0.0,0,43.59,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+992,IPAR,"Interparfums, Inc.",0,0,0.0,0,124.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+993,VAC,Marriott Vacations Worldwide Corporation,0,0,0.0,0,124.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+994,OVBC,Ohio Valley Banc Corp.,0,0,0.0,0,37.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+995,EFSC,Enterprise Financial Services Corporation,0,0,0.0,0,52.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+996,ESRT,"Empire State Realty Trust, Inc. Class A",0,0,0.0,0,5.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+997,DRI,"Darden Restaurants, Inc.",0,0,0.0,0,244.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+998,IDA,"IDACORP, Inc.",0,0,0.0,0,138.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+999,HOG,"Harley-Davidson, Inc.",0,0,0.0,0,29.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1000,POOL,Pool Corporation,0,0,0.0,0,200.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1001,MEI,"Methode Electronics, Inc.",0,0,0.0,0,7.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1002,ASRV,AmeriServ Financial Inc.,0,0,0.0,0,4.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1003,FANG,"Diamondback Energy, Inc.",0,0,0.0,0,174.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1004,CRD-A,Crawford & Company,0,0,0.0,0,12.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1005,SBAC,SBA Communications Corporation - Class A,0,0,0.0,0,192.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1006,GSBC,"Great Southern Bancorp, Inc.",0,0,0.0,0,68.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1007,PLBC,Plumas Bancorp,0,0,0.0,0,51.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1008,MET,"MetLife, Inc.",0,0,0.0,0,92.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1009,TRI,Thomson Reuters Corp -,0,0,0.0,0,102.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1010,KBH,KB Home,0,0,0.0,0,39.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1011,PBI,Pitney Bowes Inc.,0,0,0.0,0,15.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1012,UBS,UBS Group AG Registered,0,0,0.0,0,44.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1013,SLB,SLB Limited,0,0,0.0,0,47.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1014,UNM,Unum Group,0,0,0.0,0,77.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1015,MDRR,"Medalist Diversified, Inc.",0,0,0.0,0,10.8916,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1016,ZTS,Zoetis Inc. Class A,0,0,0.0,0,84.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1017,APOG,"Apogee Enterprises, Inc.",0,0,0.0,0,43.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1018,COP,ConocoPhillips,0,0,0.0,0,136.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1019,DAC,Danaos Corporation,0,0,0.0,0,150.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1020,AIG,"American International Group, Inc. New",0,0,0.0,0,77.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1021,VTRS,Viatris Inc.,0,0,0.0,0,19.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1022,AFG,"American Financial Group, Inc.",0,0,0.0,0,146.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1023,TMUS,"T-Mobile US, Inc.",0,0,0.0,0,172.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1024,BC,Brunswick Corporation,0,0,0.0,0,72.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1025,WKC,World Kinect Corporation,0,0,0.0,0,35.46,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1026,NRC,NRC Health,0,0,0.0,0,26.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1027,DOLE,Dole plc,0,0,0.0,0,14.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1028,OC,Owens Corning Inc Common Stock New,0,0,0.0,0,130.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1029,SMP,"Standard Motor Products, Inc.",0,0,0.0,0,41.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1030,FMBM,F&M Bank Corp.,0,0,0.0,0,43.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1031,GIC,Global Industrial Company,0,0,0.0,0,45.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1032,FHI,"Federated Hermes, Inc.",0,0,0.0,0,59.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1033,OTIS,Otis Worldwide Corporation Common Stock,0,0,0.0,0,71.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1034,CCBG,Capital City Bank Group,0,0,0.0,0,44.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1035,ETR,Entergy Corporation,0,0,0.0,0,106.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1036,BPOP,"Popular, Inc.",0,0,0.0,0,131.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1037,GNTX,Gentex Corporation,0,0,0.0,0,20.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1038,APA,APA Corporation,0,0,0.0,0,41.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1039,FMBH,"First Mid Bancshares, Inc.",0,0,0.0,0,42.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1040,PATK,"Patrick Industries, Inc.",0,0,0.0,0,79.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1041,PKG,Packaging Corporation of America,0,0,0.0,0,232.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1042,GSM,Ferroglobe PLC,0,0,0.0,0,2.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1043,IOSP,Innospec Inc.,0,0,0.0,0,75.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1044,BOKF,BOK Financial Corporation,0,0,0.0,0,113.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1045,CI,The Cigna Group,0,0,0.0,0,264.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1046,SBUX,Starbucks Corporation,0,0,0.0,0,106.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1047,MTG,MGIC Investment Corporation,0,0,0.0,0,26.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1048,ASH,Ashland Inc.,0,0,0.0,0,71.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1049,ESP,Espey Mfg. & Electronics Corp.,0,0,0.0,0,43.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1050,WNEB,"Western New England Bancorp, Inc.",0,0,0.0,0,12.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1051,WFC,Wells Fargo & Company,0,0,0.0,0,79.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1052,SBFG,"SB Financial Group, Inc.",0,0,0.0,0,27.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1053,PRDO,Perdoceo Education Corporation,0,0,0.0,0,27.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1054,ERIE,Erie Indemnity Company - Class A,0,0,0.0,0,254.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1055,BTE,Baytex Energy Corp,0,0,0.0,0,3.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1056,DINO,HF Sinclair Corporation,0,0,0.0,0,88.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1057,EQH,"Equitable Holdings, Inc.",0,0,0.0,0,51.15,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1058,SRCE,1st Source Corporation,0,0,0.0,0,75.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1059,SKYD,Skydance Corporation Class B,0,0,0.0,0,8.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1060,KSS,Kohl's Corporation,0,0,0.0,0,21.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1061,EPC,Edgewell Personal Care Company,0,0,0.0,0,26.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1062,CLAR,Clarus Corporation,0,0,0.0,0,4.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1063,FCCO,First Community Corporation,0,0,0.0,0,29.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1064,PBHC,"Pathfinder Bancorp, Inc.",0,0,0.0,0,17.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1065,CURB,Curbline Properties Corp.,0,0,0.0,0,29.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1066,CNP,"CenterPoint Energy, Inc (Holding Co)",0,0,0.0,0,40.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1067,WH,"Wyndham Hotels & Resorts, Inc. Common Stock",0,0,0.0,0,75.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1068,AGO,Assured Guaranty Ltd.,0,0,0.0,0,65.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1069,AWK,"American Water Works Company, Inc.",0,0,0.0,0,153.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1070,FBIN,"Fortune Brands Innovations, Inc.",0,0,0.0,0,45.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1071,CWCO,Consolidated Water Co. Ltd.,0,0,0.0,0,25.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1072,WMG,Warner Music Group Corp. - Class A,0,0,0.0,0,34.46,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1073,PLGO,Pelagos Insurance Capital Limited,0,0,0.0,0,27.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1074,AVY,Avery Dennison Corporation,0,0,0.0,0,176.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1075,C,"Citigroup, Inc.",0,0,0.0,0,112.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1076,ADT,ADT Inc.,0,0,0.0,0,10.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1077,HBCP,"Home Bancorp, Inc.",0,0,0.0,0,56.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1078,GS,"Goldman Sachs Group, Inc. (The)",0,0,0.0,0,819.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1079,HAL,Halliburton Company,0,0,0.0,0,31.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1080,VTR,"Ventas, Inc.",0,0,0.0,0,93.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1081,PEBK,"Peoples Bancorp of North Carolina, Inc.",0,0,0.0,0,37.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1082,CWBC,Community West Bancshares,0,0,0.0,0,21.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1083,CEE,"The Central and Eastern Europe Fund, Inc. (The)",0,0,0.0,0,17.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1084,MMS,"Maximus, Inc.",0,0,0.0,0,60.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1085,STNG,Scorpio Tankers Inc.,0,0,0.0,0,81.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1086,CTSH,Cognizant Technology Solutions Corporation - Class A,0,0,0.0,0,60.64,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1087,BSVN,Bank7 Corp.,0,0,0.0,0,51.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1088,GLNG,Golar LNG Limited -,0,0,0.0,0,46.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1089,CMTV,Community Bancorp.,0,0,0.0,0,46.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1090,STT,State Street Corporation,0,0,0.0,0,158.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1091,BAH,Booz Allen Hamilton Holding Corporation,0,0,0.0,0,107.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1092,SLGN,Silgan Holdings Inc.,0,0,0.0,0,38.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1093,KR,Kroger Company (The),0,0,0.0,0,69.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1094,WERN,"Werner Enterprises, Inc.",0,0,0.0,0,26.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1095,RRR,"Red Rock Resorts, Inc. - Class A",0,0,0.0,0,48.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1096,HWBK,"Hawthorn Bancshares, Inc.",0,0,0.0,0,38.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1097,ACT,"Enact Holdings, Inc.",0,0,0.0,0,42.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1098,BFST,"Business First Bancshares, Inc.",0,0,0.0,0,28.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1099,SFBS,"ServisFirst Bancshares, Inc.",0,0,0.0,0,35.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1100,OBT,"Orange County Bancorp, Inc.",0,0,0.0,0,33.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1101,PRMB,Primo Brands Corporation Class A,0,0,0.0,0,21.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1102,CPK,Chesapeake Utilities Corporation,0,0,0.0,0,134.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1103,BCAL,California BanCorp,0,0,0.0,0,19.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1104,HNVR,"Hanover Bancorp, Inc.",0,0,0.0,0,19.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1105,DIN,"Dine Brands Global, Inc.",0,0,0.0,0,36.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1106,YUMC,"Yum China Holdings, Inc.",0,0,0.0,0,52.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1107,VOYA,"Voya Financial, Inc.",0,0,0.0,0,89.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1108,NTRS,Northern Trust Corporation,0,0,0.0,0,156.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1109,NGVC,"Natural Grocers by Vitamin Cottage, Inc.",0,0,0.0,0,28.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1110,WFG,West Fraser Timber Co. Ltd,0,0,0.0,0,61.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1111,AMGN,Amgen Inc.,0,0,0.0,0,476.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1112,RNGR,"Ranger Energy Services, Inc. Class A",0,0,0.0,0,11.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1113,ESNT,Essent Group Ltd.,0,0,0.0,0,65.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1114,GOLD,"Gold.com, Inc.",0,0,0.0,0,38.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1115,FRAF,Franklin Financial Services Corporation,0,0,0.0,0,64.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1116,NX,Quanex Building Products Corporation,0,0,0.0,0,15.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1117,MRTN,"Marten Transport, Ltd.",0,0,0.0,0,11.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1118,DAN,Dana Incorporated Common Stock,0,0,0.0,0,22.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1119,DGICB,"Donegal Group, Inc. - Class B",0,0,0.0,0,36.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1120,DPZ,Domino's Pizza Inc,0,0,0.0,0,378.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1121,IFF,"International Flavors & Fragrances, Inc.",0,0,0.0,0,78.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1122,SF,Stifel Financial Corporation,0,0,0.0,0,64.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1123,BR,"Broadridge Financial Solutions, Inc.",0,0,0.0,0,198.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1124,HLI,"Houlihan Lokey, Inc. Class A",0,0,0.0,0,128.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1125,VFC,V.F. Corporation,0,0,0.0,0,17.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1126,BANF,BancFirst Corporation,0,0,0.0,0,98.59,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1127,PAAS,Pan American Silver Corp.,0,0,0.0,0,33.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1128,PKE,Park Aerospace Corp.,0,0,0.0,0,24.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1129,BUR,Burford Capital Limited,0,0,0.0,0,3.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1130,VIRC,Virco Manufacturing Corporation,0,0,0.0,0,4.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1131,FBIZ,"First Business Financial Services, Inc.",0,0,0.0,0,65.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1132,PNFP,"Pinnacle Financial Partners, Inc.",0,0,0.0,0,87.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1133,UFPI,"UFP Industries, Inc.",0,0,0.0,0,71.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1134,GILD,"Gilead Sciences, Inc.",0,0,0.0,0,163.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1135,CHMG,Chemung Financial Corp,0,0,0.0,0,69.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1136,TFII,TFI International Inc.,0,0,0.0,0,94.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1137,EG,"Everest Group, Ltd.",0,0,0.0,0,403.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1138,CFFI,C&F Financial Corporation,0,0,0.0,0,95.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1139,EVC,Entravision Communications Corporation,0,0,0.0,0,10.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1140,PSX,Phillips 66,0,0,0.0,0,252.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1141,OXY,Occidental Petroleum Corporation,0,0,0.0,0,52.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1142,OSPN,OneSpan Inc.,0,0,0.0,0,26.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1143,CCL,Carnival Corporation Ltd.,0,0,0.0,0,30.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1144,SYBT,"Stock Yards Bancorp, Inc.",0,0,0.0,0,65.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1145,BLK,"BlackRock, Inc.",0,0,0.0,0,1142.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1146,HFBL,"Home Federal Bancorp, Inc. of Louisiana",0,0,0.0,0,20.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1147,MLR,"Miller Industries, Inc.",0,0,0.0,0,42.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1148,VNO,Vornado Realty Trust,0,0,0.0,0,38.09,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1149,SYF,Synchrony Financial,0,0,0.0,0,64.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1150,MYE,"Myers Industries, Inc.",0,0,0.0,0,28.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1151,FCAP,"First Capital, Inc.",0,0,0.0,0,64.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1152,NSSC,"NAPCO Security Technologies, Inc.",0,0,0.0,0,31.72,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1153,NOV,NOV Inc.,0,0,0.0,0,17.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1154,UNP,Union Pacific Corporation,0,0,0.0,0,290.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1155,POWI,"Power Integrations, Inc.",0,0,0.0,0,44.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1156,ANDE,"The Andersons, Inc.",0,0,0.0,0,41.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1157,MGYR,"Magyar Bancorp, Inc.",0,0,0.0,0,21.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1158,CF,"CF Industries Holdings, Inc.",0,0,0.0,0,110.72,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1159,SFBC,"Sound Financial Bancorp, Inc.",0,0,0.0,0,43.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1160,ROL,"Rollins, Inc.",0,0,0.0,0,38.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1161,CRCT,"Cricut, Inc. - Class A",0,0,0.0,0,10.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1162,BKR,Baker Hughes Company,0,0,0.0,0,48.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1163,LSBK,"Lake Shore Bancorp, Inc.",0,0,0.0,0,19.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1164,APO,"Apollo Global Management, Inc. (New)",0,0,0.0,0,116.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1165,CARR,Carrier Global Corporation Common Stock,0,0,0.0,0,50.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1166,EQIX,"Equinix, Inc.",0,0,0.0,0,1072.96,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1167,PFSI,"PennyMac Financial Services, Inc.",0,0,0.0,0,64.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1168,TNET,"TriNet Group, Inc.",0,0,0.0,0,61.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1169,USPH,"U.S. Physical Therapy, Inc.",0,0,0.0,0,97.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1170,WMK,"Weis Markets, Inc.",0,0,0.0,0,72.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1171,AVT,"Avnet, Inc.",0,0,0.0,0,76.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1172,ULH,"Universal Logistics Holdings, Inc.",0,0,0.0,0,22.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1173,COF,Capital One Financial Corporation,0,0,0.0,0,171.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1174,HIG,"The Hartford Insurance Group, Inc.",0,0,0.0,0,129.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1175,ISTR,Investar Holding Corporation,0,0,0.0,0,24.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1176,SCI,Service Corporation International,0,0,0.0,0,75.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1177,FRBA,First Bank,0,0,0.0,0,17.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1178,VIRT,"Virtu Financial, Inc. Class A",0,0,0.0,0,52.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1179,HRI,Herc Holdings Inc. Common Stock,0,0,0.0,0,152.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1180,PRI,"Primerica, Inc.",0,0,0.0,0,261.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1181,FBK,FB Financial Corporation,0,0,0.0,0,44.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1182,SPFI,"South Plains Financial, Inc.",0,0,0.0,0,37.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1183,VCTR,"Victory Capital Holdings, Inc.",0,0,0.0,0,108.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1184,MTCH,"Match Group, Inc.",0,0,0.0,0,43.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1185,CPHC,Canterbury Park Holding Corporation,0,0,0.0,0,15.382,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1186,EQBK,"Equity Bancshares, Inc. Class A",0,0,0.0,0,41.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1187,KBR,"KBR, Inc.",0,0,0.0,0,36.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1188,AZN,AstraZeneca PLC,0,0,0.0,0,178.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1189,PBF,PBF Energy Inc. Class A,0,0,0.0,0,60.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1190,DK,"Delek US Holdings, Inc.",0,0,0.0,0,56.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1191,LHX,"L3Harris Technologies, Inc.",0,0,0.0,0,274.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1192,COLM,Columbia Sportswear Company,0,0,0.0,0,66.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1193,FVCB,"FVCBankcorp, Inc.",0,0,0.0,0,15.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1194,CMI,Cummins Inc.,0,0,0.0,0,456.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1195,BFC,Bank First Corporation,0,0,0.0,0,117.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1196,FDX,FedEx Corporation,0,0,0.0,0,311.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1197,AIN,"Albany Innovative Materials, Inc. Class A",0,0,0.0,0,62.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1198,FERG,Ferguson Enterprises Inc.,0,0,0.0,0,241.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1199,CCEP,Coca-Cola Europacific Partners plc,0,0,0.0,0,116.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1200,RCL,Royal Caribbean Cruises Ltd.,0,0,0.0,0,309.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1201,WDFC,WD-40 Company,0,0,0.0,0,229.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1202,ELV,"Elevance Health, Inc.",0,0,0.0,0,387.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1203,BTU,Peabody Energy Corporation Common Stock,0,0,0.0,0,16.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1204,HBB,Hamilton Beach Brands Holding Company Class A Common Stock,0,0,0.0,0,27.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1205,MRSH,Marsh,0,0,0.0,0,214.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1206,WS,"Worthington Steel, Inc.",0,0,0.0,0,36.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1207,UTMD,"Utah Medical Products, Inc.",0,0,0.0,0,70.59,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1208,VHI,"Valhi, Inc.",0,0,0.0,0,18.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1209,INTU,Intuit Inc.,0,0,0.0,0,284.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1210,CSPI,CSP Inc.,0,0,0.0,0,6.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1211,SII,Sprott Inc.,0,0,0.0,0,97.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1212,CRH,CRH PLC,0,0,0.0,0,88.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1213,NRG,"NRG Energy, Inc.",0,0,0.0,0,109.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1214,MCY,Mercury General Corporation,0,0,0.0,0,73.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1215,TAC,TransAlta Corporation,0,0,0.0,0,15.59,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1216,FBNC,First Bancorp,0,0,0.0,0,54.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1217,NEU,NewMarket Corp,0,0,0.0,0,695.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1218,SMBC,"Southern Missouri Bancorp, Inc.",0,0,0.0,0,59.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1219,AXS,Axis Capital Holdings Limited,0,0,0.0,0,102.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1220,WWW,"Wolverine World Wide, Inc.",0,0,0.0,0,23.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1221,XYL,Xylem Inc. Common Stock New,0,0,0.0,0,98.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1222,HII,"Huntington Ingalls Industries, Inc.",0,0,0.0,0,322.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1223,LPX,Louisiana-Pacific Corporation,0,0,0.0,0,69.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1224,BOTJ,"Bank of the James Financial Group, Inc.",0,0,0.0,0,23.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1225,FUSB,"First US Bancshares, Inc.",0,0,0.0,0,16.405,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1226,CALM,"Cal-Maine Foods, Inc.",0,0,0.0,0,63.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1227,TTC,Toro Company (The),0,0,0.0,0,91.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1228,DG,Dollar General Corporation,0,0,0.0,0,139.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1229,TNC,Tennant Company,0,0,0.0,0,73.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1230,G,Genpact Limited,0,0,0.0,0,43.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1231,B,Barrick Mining Corporation,0,0,0.0,0,35.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1232,WTTR,"Select Water Solutions, Inc. Class A",0,0,0.0,0,16.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1233,NMRK,"Newmark Group, Inc. - Class A",0,0,0.0,0,10.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1234,SIGI,"Selective Insurance Group, Inc.",0,0,0.0,0,102.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1235,ORCL,Oracle Corporation,0,0,0.0,0,120.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1236,WSM,"Williams-Sonoma, Inc. Common Stock (DE)",0,0,0.0,0,177.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1237,GGG,Graco Inc.,0,0,0.0,0,71.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1238,LUV,Southwest Airlines Company,0,0,0.0,0,43.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1239,JBSS,"John B. Sanfilippo & Son, Inc.",0,0,0.0,0,57.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1240,TXRH,"Texas Roadhouse, Inc.",0,0,0.0,0,177.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1241,NOC,Northrop Grumman Corporation,0,0,0.0,0,582.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1242,MMM,3M Company,0,0,0.0,0,186.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1243,PHIN,PHINIA Inc.,0,0,0.0,0,71.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1244,SUNB,"Sunbelt Rentals Holdings, Inc.",0,0,0.0,0,82.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1245,MAS,Masco Corporation,0,0,0.0,0,77.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1246,WTFC,Wintrust Financial Corporation,0,0,0.0,0,131.46,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1247,WINA,Winmark Corporation,0,0,0.0,0,242.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1248,BTG,B2Gold Corp,0,0,0.0,0,4.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1249,NGS,"Natural Gas Services Group, Inc.",0,0,0.0,0,31.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1250,AMAL,Amalgamated Financial Corp.,0,0,0.0,0,41.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1251,NSC,Norfolk Southern Corporation,0,0,0.0,0,332.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1252,RPC,"Ridgepost Capital, Inc. Class A",0,0,0.0,0,9.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1253,VC,Visteon Corporation,0,0,0.0,0,86.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1254,JVA,"Coffee Holding Co., Inc.",0,0,0.0,0,4.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1255,GNE,Genie Energy Ltd. Class B Common Stock Stock,0,0,0.0,0,18.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1256,ALL,Allstate Corporation (The),0,0,0.0,0,264.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1257,DOO,BRP Inc. - Common Subordinate Voting Shares,0,0,0.0,0,60.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1258,BCC,"Boise Cascade, L.L.C.",0,0,0.0,0,55.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1259,CME,CME Group Inc. - Class A,0,0,0.0,0,321.96,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1260,WSC,WillScot Holdings Corporation - Class A,0,0,0.0,0,17.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1261,MGRC,McGrath RentCorp,0,0,0.0,0,124.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1262,UFCS,"United Fire Group, Inc",0,0,0.0,0,47.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1263,DD,"DuPont de Nemours, Inc.",0,0,0.0,0,151.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1264,OSK,Oshkosh Corporation (Holding Company)Common Stock,0,0,0.0,0,140.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1265,ESOA,Energy Services of America Corporation,0,0,0.0,0,8.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1266,IGIC,International General Insurance Holdings Ltd.,0,0,0.0,0,23.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1267,CBRL,"Cracker Barrel Old Country Store, Inc.",0,0,0.0,0,63.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1268,LNN,Lindsay Corporation,0,0,0.0,0,94.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1269,BNY,The Bank of New York Mellon Corporation,0,0,0.0,0,142.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1270,CZWI,"Citizens Community Bancorp, Inc.",0,0,0.0,0,20.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1271,BDL,"Flanigan's Enterprises, Inc.",0,0,0.0,0,38.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1272,VSH,"Vishay Intertechnology, Inc.",0,0,0.0,0,25.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1273,FLXS,"Flexsteel Industries, Inc.",0,0,0.0,0,58.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1274,UMBF,UMB Financial Corporation,0,0,0.0,0,115.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1275,ACM,AECOM,0,0,0.0,0,81.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1276,GIII,"G-III Apparel Group, LTD.",0,0,0.0,0,26.235,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1277,GEN,Gen Digital Inc.,0,0,0.0,0,32.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1278,JKHY,"Jack Henry & Associates, Inc.",0,0,0.0,0,158.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1279,NXPI,NXP Semiconductors N.V.,0,0,0.0,0,267.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1280,WM,"Waste Management, Inc.",0,0,0.0,0,241.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1281,AHR,"American Healthcare REIT, Inc.",0,0,0.0,0,66.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1282,RGA,"Reinsurance Group of America, Incorporated",0,0,0.0,0,250.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1283,TRGP,"Targa Resources, Inc.",0,0,0.0,0,316.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1284,DLO,DLocal Limited - Class A,0,0,0.0,0,12.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1285,PSO,"Pearson, Plc",0,0,0.0,0,17.15,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1286,LII,"Lennox International, Inc.",0,0,0.0,0,356.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1287,RELL,"Richardson Electronics, Ltd.",0,0,0.0,0,16.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1288,FLOC,Flowco Holdings Inc. Class A,0,0,0.0,0,23.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1289,FDS,FactSet Research Systems Inc.,0,0,0.0,0,310.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1290,GRMN,Garmin Ltd. Common Stock (Switzerland),0,0,0.0,0,285.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1291,DIS,Walt Disney Company (The),0,0,0.0,0,136.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1292,KLIC,"Kulicke and Soffa Industries, Inc.",0,0,0.0,0,56.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1293,KWR,Quaker Houghton,0,0,0.0,0,141.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1294,CMCO,Columbus McKinnon Corporation,0,0,0.0,0,19.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1295,WTI,"W&T Offshore, Inc.",0,0,0.0,0,2.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1296,NVGS,Navigator Gas plc,0,0,0.0,0,20.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1297,RCKY,"Rocky Brands, Inc.",0,0,0.0,0,45.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1298,LYTS,LSI Industries Inc.,0,0,0.0,0,13.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1299,TRAK,"ReposiTrak, Inc.",0,0,0.0,0,5.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1300,VOXR,Vox Royalty Corp.,0,0,0.0,0,4.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1301,JRVR,"James River Group Holdings, Inc.",0,0,0.0,0,2.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1302,DCI,"Donaldson Company, Inc.",0,0,0.0,0,87.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1303,UVE,UNIVERSAL INSURANCE HOLDINGS INC,0,0,0.0,0,44.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1304,AMTB,Amerant Bancorp Inc. Class A,0,0,0.0,0,25.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1305,GATX,GATX Corporation,0,0,0.0,0,181.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1306,BY,"Byline Bancorp, Inc.",0,0,0.0,0,33.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1307,SNDR,"Schneider National, Inc.",0,0,0.0,0,27.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1308,GTX,Garrett Motion Inc.,0,0,0.0,0,22.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1309,SIG,Signet Jewelers Limited,0,0,0.0,0,96.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1310,NHC,National HealthCare Corporation,0,0,0.0,0,185.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1311,ATR,"AptarGroup, Inc.",0,0,0.0,0,136.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1312,CBNK,"Capital Bancorp, Inc.",0,0,0.0,0,35.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1313,HTB,"HomeTrust Bancshares, Inc.",0,0,0.0,0,39.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1314,RBA,"RB Global, Inc.",0,0,0.0,0,91.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1315,RJF,"Raymond James Financial, Inc.",0,0,0.0,0,154.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1316,ASTE,"Astec Industries, Inc.",0,0,0.0,0,37.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1317,RICK,"RCI Hospitality Holdings, Inc.",0,0,0.0,0,21.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1318,TKO,"TKO Group Holdings, Inc. Class A",0,0,0.0,0,227.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1319,JMSB,"John Marshall Bancorp, Inc.",0,0,0.0,0,20.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1320,NBBK,"NB Bancorp, Inc.",0,0,0.0,0,20.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1321,RPRX,Royalty Pharma plc - Class A,0,0,0.0,0,67.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1322,DHI,"D.R. Horton, Inc.",0,0,0.0,0,131.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1323,CSV,"Carriage Services, Inc.",0,0,0.0,0,32.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1324,ROK,"Rockwell Automation, Inc.",0,0,0.0,0,404.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1325,AMP,"Ameriprise Financial, Inc.",0,0,0.0,0,484.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1326,TIPT,Tiptree Inc.,0,0,0.0,0,17.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1327,BWA,BorgWarner Inc.,0,0,0.0,0,50.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1328,R,"Ryder System, Inc.",0,0,0.0,0,275.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1329,EQT,EQT Corporation,0,0,0.0,0,48.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1330,PAHC,Phibro Animal Health Corporation - Class A,0,0,0.0,0,35.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1331,TEL,TE Connectivity plc,0,0,0.0,0,220.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1332,SSNC,"SS&C Technologies Holdings, Inc.",0,0,0.0,0,82.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1333,CNO,"CNO Financial Group, Inc.",0,0,0.0,0,52.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1334,EL,"Estee Lauder Companies, Inc. (The)",0,0,0.0,0,104.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1335,HQI,"HireQuest, Inc.",0,0,0.0,0,17.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1336,PIPR,Piper Sandler Companies,0,0,0.0,0,54.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1337,CDW,CDW Corporation,0,0,0.0,0,188.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1338,WLFC,Willis Lease Finance Corporation,0,0,0.0,0,39.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1339,TJX,"TJX Companies, Inc. (The)",0,0,0.0,0,139.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1340,RTX,RTX Corporation,0,0,0.0,0,211.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1341,FNWD,Finward Bancorp,0,0,0.0,0,35.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1342,PCG,Pacific Gas & Electric Co.,0,0,0.0,0,15.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1343,MCS,Marcus Corporation (The),0,0,0.0,0,25.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1344,EML,Eastern Company (The),0,0,0.0,0,33.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1345,GCBC,"Greene Bancorp, Inc.",0,0,0.0,0,31.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1346,CXT,"Crane NXT, Co.",0,0,0.0,0,54.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1347,SXT,Sensient Technologies Corporation,0,0,0.0,0,124.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1348,OSBC,"Old Second Bancorp, Inc.",0,0,0.0,0,21.395,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1349,BWFG,"Bankwell Financial Group, Inc.",0,0,0.0,0,61.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1350,EXPO,"Exponent, Inc.",0,0,0.0,0,94.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1351,ODC,Oil-Dri Corporation Of America,0,0,0.0,0,66.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1352,ETN,"Eaton Corporation, PLC",0,0,0.0,0,335.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1353,VLO,Valero Energy Corporation,0,0,0.0,0,365.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1354,TKR,Timken Company (The),0,0,0.0,0,110.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1355,RVSB,Riverview Bancorp Inc,0,0,0.0,0,6.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1356,SCHW,Charles Schwab Corporation (The),0,0,0.0,0,95.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1357,TPR,"Tapestry, Inc.",0,0,0.0,0,129.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1358,HUBB,Hubbell Inc,0,0,0.0,0,444.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1359,ST,Sensata Technologies Holding plc,0,0,0.0,0,37.72,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1360,CMC,Commercial Metals Company,0,0,0.0,0,59.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1361,PCAR,PACCAR Inc.,0,0,0.0,0,107.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1362,WFRD,Weatherford International Corp,0,0,0.0,0,85.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1363,BRC,Brady Corporation,0,0,0.0,0,78.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1364,EFX,"Equifax, Inc.",0,0,0.0,0,173.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1365,KELYB,"Kelly Services, Inc. - Class B",0,0,0.0,0,23.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1366,EVR,Evercore Inc. Class A,0,0,0.0,0,279.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1367,MWA,MUELLER WATER PRODUCTS,0,0,0.0,0,22.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1368,IEX,IDEX Corporation,0,0,0.0,0,231.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1369,DGX,Quest Diagnostics Incorporated,0,0,0.0,0,271.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1370,LMAT,"LeMaitre Vascular, Inc.",0,0,0.0,0,76.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1371,CAKE,The Cheesecake Factory Incorporated,0,0,0.0,0,94.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1372,EBAY,eBay Inc.,0,0,0.0,0,98.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1373,WYNN,"Wynn Resorts, Limited",0,0,0.0,0,80.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1374,BALL,Ball Corporation,0,0,0.0,0,64.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1375,MLI,"Mueller Industries, Inc.",0,0,0.0,0,52.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1376,LDOS,"Leidos Holdings, Inc.",0,0,0.0,0,139.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1377,ZGN,Ermenegildo Zegna N.V.,0,0,0.0,0,9.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1378,OGC,OceanaGold Corporation,0,0,0.0,0,24.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1379,INGM,Ingram Micro Holding Corporation,0,0,0.0,0,27.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1380,SNN,"Smith & Nephew SNATS, Inc.",0,0,0.0,0,32.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1381,ADI,"Analog Devices, Inc.",0,0,0.0,0,359.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1382,CBC,"Central Bancompany, Inc. - Class A",0,0,0.0,0,33.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1383,SAP,SAP  SE ADS,0,0,0.0,0,205.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1384,TRV,"The Travelers Companies, Inc.",0,0,0.0,0,385.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1385,CDRE,"Cadre Holdings, Inc.",0,0,0.0,0,32.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1386,MSCI,MSCI Inc.,0,0,0.0,0,654.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1387,MEOH,Methanex Corporation,0,0,0.0,0,61.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1388,TCBS,"Texas Community Bancshares, Inc.",0,0,0.0,0,18.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1389,RS,"Reliance, Inc.",0,0,0.0,0,411.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1390,SRBK,"SR Bancorp, Inc.",0,0,0.0,0,18.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1391,GOLF,Acushnet Holdings Corp.,0,0,0.0,0,83.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1392,UNTY,"Unity Bancorp, Inc.",0,0,0.0,0,53.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1393,MMLP,Martin Midstream Partners L.P. - Common Units Representing Limited Partnership Interests,0,0,0.0,0,1.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1394,AXP,American Express Company,0,0,0.0,0,306.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1395,LECO,"Lincoln Electric Holdings, Inc. -",0,0,0.0,0,264.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1396,PRG,"PROG Holdings, Inc.",0,0,0.0,0,46.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1397,WELL,Welltower Inc.,0,0,0.0,0,266.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1398,ALLE,Allegion plc,0,0,0.0,0,182.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1399,AGCO,AGCO Corporation,0,0,0.0,0,100.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1400,SYK,Stryker Corporation,0,0,0.0,0,298.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1401,WOR,"Worthington Enterprises, Inc.",0,0,0.0,0,66.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1402,FCX,"Freeport-McMoRan, Inc.",0,0,0.0,0,51.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1403,RUSHA,"Rush Enterprises, Inc. - Class A",0,0,0.0,0,43.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1404,INBK,First Internet Bancorp,0,0,0.0,0,20.595,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1405,MCB,Metropolitan Bank Holding Corp.,0,0,0.0,0,82.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1406,NNI,"Nelnet, Inc.",0,0,0.0,0,114.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1407,BBSI,"Barrett Business Services, Inc.",0,0,0.0,0,27.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1408,AIZ,"Assurant, Inc.",0,0,0.0,0,305.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1409,ABCB,Ameris Bancorp,0,0,0.0,0,69.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1410,PKOH,Park-Ohio Holdings Corp.,0,0,0.0,0,43.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1411,MCRI,"Monarch Casino & Resort, Inc.",0,0,0.0,0,104.995,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1412,MXC,Mexco Energy Corporation,0,0,0.0,0,8.765,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1413,CFBK,CF Bankshares Inc.,0,0,0.0,0,30.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1414,CSL,Carlisle Companies Incorporated,0,0,0.0,0,399.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1415,BHE,"Benchmark Electronics, Inc.",0,0,0.0,0,59.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1416,TEX,Terex Corporation,0,0,0.0,0,60.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1417,KOP,Koppers Holdings Inc.,0,0,0.0,0,31.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1418,JCI,Johnson Controls International plc Ordinary Share,0,0,0.0,0,142.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1419,ADEA,Adeia Inc.,0,0,0.0,0,17.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1420,ICE,Intercontinental Exchange Inc.,0,0,0.0,0,181.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1421,SGI,Somnigroup International Inc.,0,0,0.0,0,58.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1422,MPC,Marathon Petroleum Corporation,0,0,0.0,0,366.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1423,HPE,Hewlett Packard Enterprise Company,0,0,0.0,0,50.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1424,AA,Alcoa Corporation Common Stock,0,0,0.0,0,35.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1425,CSX,CSX Corporation,0,0,0.0,0,49.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1426,CRM,"Salesforce, Inc.",0,0,0.0,0,156.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1427,GPN,Global Payments Inc.,0,0,0.0,0,90.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1428,NYT,New York Times Company (The),0,0,0.0,0,79.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1429,LSTR,"Landstar System, Inc.",0,0,0.0,0,149.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1430,GRC,Gorman-Rupp Company (The),0,0,0.0,0,69.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1431,AMKR,"Amkor Technology, Inc.",0,0,0.0,0,30.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1432,RGR,"Sturm, Ruger & Company, Inc.",0,0,0.0,0,53.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1433,RYAN,"Ryan Specialty Holdings, Inc. Class A",0,0,0.0,0,46.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1434,FELE,"Franklin Electric Co., Inc.",0,0,0.0,0,101.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1435,BKNG,Booking Holdings Inc.,0,0,0.0,0,153.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1436,IDCC,"InterDigital, Inc.",0,0,0.0,0,264.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1437,WSFS,WSFS Financial Corporation,0,0,0.0,0,68.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1438,CBK,"Commercial Bancgroup, Inc.",0,0,0.0,0,29.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1439,TGLS,Tecnoglass Holdings Inc.,0,0,0.0,0,56.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1440,CP,Canadian Pacific Kansas City Limited,0,0,0.0,0,93.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1441,STN,Stantec Inc,0,0,0.0,0,91.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1442,ASO,"Academy Sports and Outdoors, Inc.",0,0,0.0,0,56.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1443,YOU,"Clear Secure, Inc. Class A",0,0,0.0,0,54.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1444,BFH,"Bread Financial Holdings, Inc.",0,0,0.0,0,87.59,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1445,GLW,Corning Incorporated,0,0,0.0,0,107.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1446,CGAU,Centerra Gold Inc.,0,0,0.0,0,19.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1447,KINS,"Kingstone Companies, Inc",0,0,0.0,0,20.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1448,SEIC,SEI Investments Company,0,0,0.0,0,100.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1449,SHEN,Shenandoah Telecommunications Co,0,0,0.0,0,10.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1450,TECK,Teck Resources Ltd,0,0,0.0,0,48.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1451,BMI,"Badger Meter, Inc.",0,0,0.0,0,159.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1452,FLS,Flowserve Corporation,0,0,0.0,0,84.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1453,RSG,"Republic Services, Inc.",0,0,0.0,0,248.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1454,STE,STERIS plc (Ireland),0,0,0.0,0,252.4,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1455,AEM,Agnico Eagle Mines Limited,0,0,0.0,0,171.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1456,ESI,Element Solutions Inc.,0,0,0.0,0,31.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1457,RMD,ResMed Inc.,0,0,0.0,0,243.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1458,DE,Deere & Company,0,0,0.0,0,641.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1459,JOE,St. Joe Company (The),0,0,0.0,0,63.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1460,NTAP,"NetApp, Inc.",0,0,0.0,0,206.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1461,NDAQ,"Nasdaq, Inc.",0,0,0.0,0,115.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1462,ACU,Acme United Corporation.,0,0,0.0,0,63.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1463,AEBI,Aebi Schmidt Holding AG,0,0,0.0,0,9.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1464,RL,Ralph Lauren Corporation,0,0,0.0,0,380.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1465,MRX,Marex Group Limited,0,0,0.0,0,61.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1466,BYD,Boyd Gaming Corporation,0,0,0.0,0,77.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1467,SAIC,Science Applications International Corporation,0,0,0.0,0,147.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1468,RUSHB,"Rush Enterprises, Inc. - Class B",0,0,0.0,0,51.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1469,WHD,"Cactus, Inc. Class A",0,0,0.0,0,57.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1470,VYLR,Vylor Inc.,0,0,0.0,0,67.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1471,RRBI,"Red River Bancshares, Inc.",0,0,0.0,0,91.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1472,PLUS,ePlus inc.,0,0,0.0,0,105.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1473,CHH,"Choice Hotels International, Inc.",0,0,0.0,0,117.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1474,MBIN,Merchants Bancorp,0,0,0.0,0,43.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1475,CRAI,"CRA International,Inc.",0,0,0.0,0,232.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1476,PYPL,"PayPal Holdings, Inc.",0,0,0.0,0,57.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1477,HLIO,"Helios Technologies, Inc.",0,0,0.0,0,46.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1478,AMRZ,Amrize Ltd,0,0,0.0,0,45.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1479,AJG,Arthur J. Gallagher & Co.,0,0,0.0,0,286.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1480,DAL,"Delta Air Lines, Inc.",0,0,0.0,0,84.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1481,OPY,"Oppenheimer Holdings, Inc. Class A Common Stock (DE)",0,0,0.0,0,81.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1482,HIFS,Hingham Institution for Savings,0,0,0.0,0,264.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1483,DRS,"Leonardo DRS, Inc.",0,0,0.0,0,37.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1484,AON,Aon plc Class A,0,0,0.0,0,328.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1485,ZWS,Zurn Elkay Water Solutions Corporation,0,0,0.0,0,46.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1486,J,Jacobs Solutions Inc.,0,0,0.0,0,147.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1487,FCFS,"FirstCash Holdings, Inc.",0,0,0.0,0,178.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1488,VTOL,"Bristow Group, Inc.",0,0,0.0,0,39.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1489,NIC,Nicolet Bankshares Inc.,0,0,0.0,0,144.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1490,STLD,"Steel Dynamics, Inc.",0,0,0.0,0,222.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1491,VRSN,"VeriSign, Inc.",0,0,0.0,0,342.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1492,TXR,Torex Resources Inc.,0,0,0.0,0,47.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1493,FTAI,FTAI Aviation Ltd.,0,0,0.0,0,200.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1494,GFF,Griffon Corporation,0,0,0.0,0,95.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1495,ALG,"Alamo Group, Inc.",0,0,0.0,0,144.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1496,PHM,"PulteGroup, Inc.",0,0,0.0,0,113.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1497,IMKTA,"Ingles Markets, Incorporated - Class A",0,0,0.0,0,72.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1498,ALSN,"Allison Transmission Holdings, Inc.",0,0,0.0,0,125.59,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1499,CNXN,"PC Connection, Inc.",0,0,0.0,0,82.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1500,VRSK,"Verisk Analytics, Inc.",0,0,0.0,0,215.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1501,AER,AerCap Holdings N.V.,0,0,0.0,0,176.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1502,CNK,"Cinemark Holdings Inc Cinemark Holdings, Inc.",0,0,0.0,0,39.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1503,ZBH,"Zimmer Biomet Holdings, Inc.",0,0,0.0,0,106.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1504,ROST,"Ross Stores, Inc.",0,0,0.0,0,193.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1505,LAD,"Lithia Motors, Inc.",0,0,0.0,0,288.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1506,IRMD,iRadimed Corporation,0,0,0.0,0,90.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1507,HCI,"HCI Group, Inc.",0,0,0.0,0,181.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1508,MORN,"Morningstar, Inc.",0,0,0.0,0,225.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1509,GL,Globe Life Inc.,0,0,0.0,0,142.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1510,MTX,Minerals Technologies Inc.,0,0,0.0,0,55.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1511,RACE,Ferrari N.V.,0,0,0.0,0,416.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1512,HXL,Hexcel Corporation,0,0,0.0,0,81.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1513,CVLG,"Covenant Logistics Group, Inc. Class A",0,0,0.0,0,32.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1514,FOX,Fox Corporation - Class B,0,0,0.0,0,66.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1515,PSMT,"PriceSmart, Inc.",0,0,0.0,0,163.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1516,KGC,Kinross Gold Corporation,0,0,0.0,0,18.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1517,SMBK,"SmartFinancial, Inc.",0,0,0.0,0,39.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1518,NHP,"National Healthcare Properties, Inc.",0,0,0.0,0,17.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1519,MSI,"Motorola Solutions, Inc.",0,0,0.0,0,568.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1520,DIT,AMCON Distributing Company,0,0,0.0,0,56.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1521,TPL,Texas Pacific Land Corporation,0,0,0.0,0,279.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1522,MCO,Moody's Corporation,0,0,0.0,0,485.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1523,TFX,Teleflex Incorporated,0,0,0.0,0,164.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1524,CNH,CNH Industrial N.V.,0,0,0.0,0,12.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1525,JAN,"Janus Living, Inc. Class A-1",0,0,0.0,0,36.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1526,KKR,KKR & Co. Inc.,0,0,0.0,0,94.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1527,RRC,Range Resources Corporation,0,0,0.0,0,47.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1528,HUM,Humana Inc.,0,0,0.0,0,435.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1529,RRX,Regal Rexnord Corporation,0,0,0.0,0,172.15,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1530,ITIC,Investors Title Company,0,0,0.0,0,226.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1531,ENS,EnerSys,0,0,0.0,0,132.96,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1532,HTLD,"Heartland Express, Inc.",0,0,0.0,0,9.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1533,VG,"Venture Global, Inc. Class A",0,0,0.0,0,11.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1534,STM,STMicroelectronics N.V.,0,0,0.0,0,44.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1535,AVBC,"Avidia Bancorp, Inc.",0,0,0.0,0,19.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1536,WCN,"Waste Connections, Inc.",0,0,0.0,0,174.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1537,EE,"Excelerate Energy, Inc. Class A",0,0,0.0,0,42.5,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1538,JBHT,"J.B. Hunt Transport Services, Inc.",0,0,0.0,0,224.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1539,RCG,"RENN Fund, Inc",0,0,0.0,0,2.6399,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1540,SNX,TD SYNNEX Corporation,0,0,0.0,0,241.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1541,GIB,CGI Inc.,0,0,0.0,0,85.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1542,ARMK,Aramark,0,0,0.0,0,60.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1543,TOL,"Toll Brothers, Inc.",0,0,0.0,0,131.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1544,TTEK,"Tetra Tech, Inc.",0,0,0.0,0,35.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1545,EGO,Eldorado Gold Corporation,0,0,0.0,0,28.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1546,EXPE,"Expedia Group, Inc.",0,0,0.0,0,235.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1547,BCO,Brinks Company (The),0,0,0.0,0,130.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1548,AWI,Armstrong World Industries Inc,0,0,0.0,0,179.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1549,LFUS,"Littelfuse, Inc.",0,0,0.0,0,393.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1550,FSV,FirstService Corporation -,0,0,0.0,0,153.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1551,FOXA,Fox Corporation - Class A,0,0,0.0,0,74.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1552,NPB,"Northpointe Bancshares, Inc.",0,0,0.0,0,13.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1553,PJT,PJT Partners Inc. Class A,0,0,0.0,0,131.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1554,IBP,"Installed Building Products, Inc.",0,0,0.0,0,202.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1555,UNF,Unifirst Corporation,0,0,0.0,0,192.57,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1556,TFPM,Triple Flag Precious Metals Corp.,0,0,0.0,0,30.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1557,BSY,"Bentley Systems, Incorporated - Class B",0,0,0.0,0,37.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1558,LH,Labcorp Holdings Inc.,0,0,0.0,0,381.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1559,GM,General Motors Company,0,0,0.0,0,91.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1560,BWXT,"BWX Technologies, Inc.",0,0,0.0,0,141.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1561,WING,Wingstop Inc.,0,0,0.0,0,163.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1562,TWIN,"Twin Disc, Incorporated",0,0,0.0,0,22.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1563,NWSA,News Corporation - Class A,0,0,0.0,0,26.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1564,RGLD,"Royal Gold, Inc.",0,0,0.0,0,260.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1565,MATX,"Matson, Inc.",0,0,0.0,0,197.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1566,BGC,"BGC Group, Inc. - Class A",0,0,0.0,0,10.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1567,LNG,"Cheniere Energy, Inc.",0,0,0.0,0,314.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1568,VMI,"Valmont Industries, Inc.",0,0,0.0,0,411.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1569,ICFI,"ICF International, Inc.",0,0,0.0,0,78.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1570,QGEN,Qiagen N.V.,0,0,0.0,0,48.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1571,VMC,Vulcan Materials Company (Holding Company),0,0,0.0,0,286.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1572,TRU,TransUnion,0,0,0.0,0,72.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1573,CGNX,Cognex Corporation,0,0,0.0,0,48.78,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1574,ULS,UL Solutions Inc. Class A,0,0,0.0,0,81.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1575,MAR,Marriott International - Class A,0,0,0.0,0,403.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1576,OR,OR Royalties Inc.,0,0,0.0,0,34.64,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1577,AMAT,"Applied Materials, Inc.",0,0,0.0,0,297.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1578,NVT,nVent Electric plc,0,0,0.0,0,121.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1579,AIT,"Applied Industrial Technologies, Inc.",0,0,0.0,0,294.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1580,URI,"United Rentals, Inc.",0,0,0.0,0,1139.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1581,SEI,"Solaris Energy Infrastructure, Inc. Class A",0,0,0.0,0,71.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1582,ESQ,"Esquire Financial Holdings, Inc.",0,0,0.0,0,115.58,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1583,ODFL,"Old Dominion Freight Line, Inc.",0,0,0.0,0,172.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1584,WT,"WisdomTree, Inc.",0,0,0.0,0,18.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1585,EVTC,"Evertec, Inc.",0,0,0.0,0,30.11,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1586,WMS,"Advanced Drainage Systems, Inc.",0,0,0.0,0,114.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1587,GHC,Graham Holdings Company,0,0,0.0,0,1124.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1588,COR,"Cencora, Inc.",0,0,0.0,0,363.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1589,OSW,OneSpaWorld Holdings Limited -,0,0,0.0,0,30.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1590,NWS,News Corporation - Class B,0,0,0.0,0,30.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1591,DELL,Dell Technologies Inc. Class C Common Stock,0,0,0.0,0,369.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1592,ITT,ITT Inc. Common Stock,0,0,0.0,0,231.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1593,SSD,"Simpson Manufacturing Company, Inc.",0,0,0.0,0,182.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1594,WTS,"Watts Water Technologies, Inc. Class A",0,0,0.0,0,357.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1595,GFS,GlobalFoundries Inc. - Ordinary Share,0,0,0.0,0,37.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1596,APH,Amphenol Corporation,0,0,0.0,0,78.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1597,DHR,Danaher Corporation,0,0,0.0,0,239.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1598,NPK,"National Presto Industries, Inc.",0,0,0.0,0,158.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1599,SXI,Standex International Corporation,0,0,0.0,0,217.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1600,LRCX,Lam Research Corporation,0,0,0.0,0,179.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1601,EHC,Encompass Health Corporation,0,0,0.0,0,126.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1602,VST,Vistra Corp.,0,0,0.0,0,148.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1603,PAYC,"Paycom Software, Inc.",0,0,0.0,0,245.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1604,WCC,"WESCO International, Inc.",0,0,0.0,0,320.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1605,KLAC,KLA Corporation,0,0,0.0,0,138.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1606,BCPC,Balchem Corporation,0,0,0.0,0,161.16,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1607,CEG,Constellation Energy Corporation - Common Stock When-Issued,0,0,0.0,0,280.655,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1608,HCA,"HCA Healthcare, Inc.",0,0,0.0,0,515.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1609,COSO,"CoastalSouth Bancshares, Inc.",0,0,0.0,0,25.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1610,MLM,"Martin Marietta Materials, Inc.",0,0,0.0,0,566.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1611,EXP,Eagle Materials Inc,0,0,0.0,0,170.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1612,TPB,"Turning Point Brands, Inc.",0,0,0.0,0,54.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1613,AGX,"Argan, Inc.",0,0,0.0,0,380.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1614,ELE,Elemental Royalty Corporation,0,0,0.0,0,15.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1615,RMCO,Royalty Management Holding Corporation - Class A,0,0,0.0,0,1.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1616,EQX,Equinox Gold Corp.,0,0,0.0,0,9.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1617,BGSI,Boyd Group Services Inc.,0,0,0.0,0,79.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1618,ALCO,"Alico, Inc.",0,0,0.0,0,35.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1619,HWKN,"Hawkins, Inc.",0,0,0.0,0,137.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1620,ESAB,ESAB Corporation,0,0,0.0,0,78.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1621,LB,LandBridge Corporation Class A,0,0,0.0,0,83.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1622,A,"Agilent Technologies, Inc.",0,0,0.0,0,185.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1623,CON,"Concentra Group Holdings Parent, Inc.",0,0,0.0,0,45.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1624,WPM,Wheaton Precious Metals Corp,0,0,0.0,0,136.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1625,ORA,"Ormat Technologies, Inc.",0,0,0.0,0,88.97,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1626,PGC,Peapack-Gladstone Financial Corporation,0,0,0.0,0,37.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1627,VGNT,Versigent PLC,0,0,0.0,0,48.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1628,HSTM,"HealthStream, Inc.",0,0,0.0,0,25.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1629,MPWR,"Monolithic Power Systems, Inc.",0,0,0.0,0,1435.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1630,EFXT,Enerflex Ltd,0,0,0.0,0,23.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1631,MUSA,Murphy USA Inc.,0,0,0.0,0,485.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1632,AGI,Alamos Gold Inc. Class A,0,0,0.0,0,27.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1633,ATEN,"A10 Networks, Inc.",0,0,0.0,0,46.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1634,KAI,Kadant Inc,0,0,0.0,0,275.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1635,MKSI,MKS Inc.,0,0,0.0,0,189.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1636,WRB,W.R. Berkley Corporation,0,0,0.0,0,74.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1637,LLY,Eli Lilly and Company,0,0,0.0,0,1349.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1638,CNR,"Core Natural Resources, Inc.",0,0,0.0,0,80.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1639,RNR,RenaissanceRe Holdings Ltd.,0,0,0.0,0,330.15,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1640,STX,Seagate Technology Holdings PLC,0,0,0.0,0,601.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1641,GE,GE Aerospace,0,0,0.0,0,360.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1642,AAMI,Acadian Asset Management Inc.,0,0,0.0,0,81.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1643,CLB,Core Laboratories Inc.,0,0,0.0,0,8.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1644,IIIN,"Insteel Industries, Inc.",0,0,0.0,0,24.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1645,AG,First Majestic Silver Corp.,0,0,0.0,0,11.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1646,NPO,Enpro Inc.,0,0,0.0,0,264.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1647,ESLT,Elbit Systems Ltd.,0,0,0.0,0,833.98,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1648,QCRH,"QCR Holdings, Inc.",0,0,0.0,0,85.92,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1649,DHC,Diversified Healthcare Trust  -,0,0,0.0,0,8.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1650,FSS,Federal Signal Corporation,0,0,0.0,0,124.64,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1651,FGBI,"First Guaranty Bancshares, Inc.",0,0,0.0,0,8.46,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1652,LPLA,LPL Financial Holdings Inc.,0,0,0.0,0,256.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1653,TDS,"Telephone and Data Systems, Inc.",0,0,0.0,0,34.59,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1654,AAON,"AAON, Inc.",0,0,0.0,0,87.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1655,CHDN,"Churchill Downs, Incorporated",0,0,0.0,0,96.15,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1656,ALC,Alcon Inc.,0,0,0.0,0,78.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1657,VLTO,Veralto Corp Common Stock,0,0,0.0,0,117.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1658,COKE,"Coca-Cola Consolidated, Inc.",0,0,0.0,0,226.66,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1659,TW,Tradeweb Markets Inc. - Class A,0,0,0.0,0,126.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1660,UI,Ubiquiti Inc.,0,0,0.0,0,842.15,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1661,CR,Crane Company,0,0,0.0,0,232.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1662,MLAB,"Mesa Laboratories, Inc.",0,0,0.0,0,150.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1663,LOB,"Live Oak Bancshares, Inc.",0,0,0.0,0,28.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1664,PRIM,Primoris Services Corporation,0,0,0.0,0,75.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1665,FCNCA,"First Citizens BancShares, Inc. - Class A",0,0,0.0,0,1988.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1666,ATMU,Atmus Filtration Technologies Inc.,0,0,0.0,0,53.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1667,FLG,"Flagstar Bank, N.A.",0,0,0.0,0,9.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1668,TRS,TriMas Corporation,0,0,0.0,0,38.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1669,WAB,Westinghouse Air Brake Technologies Corporation,0,0,0.0,0,290.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1670,IBKR,"Interactive Brokers Group, Inc. - Class A",0,0,0.0,0,82.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1671,UHS,"Universal Health Services, Inc.",0,0,0.0,0,198.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1672,COST,Costco Wholesale Corporation,0,0,0.0,0,1051.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1673,CSW,"CSW Industrials, Inc.",0,0,0.0,0,289.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1674,RNG,"RingCentral, Inc. Class A",0,0,0.0,0,71.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1675,TILE,"Interface, Inc.",0,0,0.0,0,28.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1676,FTV,Fortive Corporation Common Stock,0,0,0.0,0,65.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1677,GVA,Granite Construction Incorporated,0,0,0.0,0,135.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1678,ARCB,ArcBest Corporation,0,0,0.0,0,127.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1679,PEGA,Pegasystems Inc.,0,0,0.0,0,28.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1680,FRD,Friedman Industries Inc.,0,0,0.0,0,43.32,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1681,NVDA,NVIDIA Corporation,0,0,0.0,0,141.83,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1682,HCC,"Warrior Met Coal, Inc.",0,0,0.0,0,87.91,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1683,RCBC,River City Bank,0,0,0.0,0,55.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1684,SVM,Silvercorp Metals Inc.,0,0,0.0,0,7.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1685,CCJ,Cameco Corporation,0,0,0.0,0,67.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1686,REGN,"Regeneron Pharmaceuticals, Inc.",0,0,0.0,0,1049.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1687,MOG-A,Moog Inc. Class A,0,0,0.0,0,340.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1688,IDT,IDT Corporation Class B,0,0,0.0,0,78.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1689,H,Hyatt Hotels Corporation Class A,0,0,0.0,0,179.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1690,WWD,"Woodward, Inc.",0,0,0.0,0,377.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1691,PLPC,Preformed Line Products Company,0,0,0.0,0,261.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1692,FTI,TechnipFMC plc Ordinary Share,0,0,0.0,0,62.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1693,SOLS,Solstice Advanced Materials Inc.,0,0,0.0,0,71.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1694,CASY,"Caseys General Stores, Inc.",0,0,0.0,0,783.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1695,MCK,McKesson Corporation,0,0,0.0,0,1092.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1696,CASH,"Pathward Financial, Inc.",0,0,0.0,0,64.39,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1697,JBTM,JBT Marel Corporation,0,0,0.0,0,131.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1698,GOOG,Alphabet Inc. - Class C Capital Stock,0,0,0.0,0,289.2,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1699,Q,"Qnity Electronics, Inc.",0,0,0.0,0,107.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1700,ENTG,"Entegris, Inc.",0,0,0.0,0,143.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1701,CE,Celanese Corporation,0,0,0.0,0,44.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1702,CTS,CTS Corporation,0,0,0.0,0,60.22,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1703,TPC,Tutor Perini Corporation,0,0,0.0,0,102.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1704,TMO,Thermo Fisher Scientific Inc,0,0,0.0,0,728.27,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1705,FIX,"Comfort Systems USA, Inc.",0,0,0.0,0,1191.33,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1706,SEB,Seaboard Corporation,0,0,0.0,0,3620.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1707,RAL,Ralliant Corporation,0,0,0.0,0,80.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1708,GEV,GE Vernova Inc.,0,0,0.0,0,813.74,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1709,AYI,Acuity Inc.,0,0,0.0,0,313.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1710,NMM,Navios Maritime Partners LP Common Units Representing Limited Partner Interests,0,0,0.0,0,93.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1711,CRS,Carpenter Technology Corporation,0,0,0.0,0,329.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1712,L,Loews Corporation,0,0,0.0,0,106.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1713,USLM,"United States Lime & Minerals, Inc.",0,0,0.0,0,102.53,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1714,TER,"Teradyne, Inc.",0,0,0.0,0,220.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1715,VNT,Vontier Corporation Common Stock,0,0,0.0,0,44.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1716,KNSL,"Kinsale Capital Group, Inc.",0,0,0.0,0,407.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1717,POWL,"Powell Industries, Inc.",0,0,0.0,0,166.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1718,HWM,Howmet Aerospace Inc.,0,0,0.0,0,249.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1719,PEB,Pebblebrook Hotel Trust,0,0,0.0,0,20.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1720,VSEC,VSE Corporation,0,0,0.0,0,202.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1721,CW,Curtiss-Wright Corporation,0,0,0.0,0,510.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1722,BDC,Belden Inc,0,0,0.0,0,103.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1723,AEIS,"Advanced Energy Industries, Inc.",0,0,0.0,0,218.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1724,GEHC,GE HealthCare Technologies Inc.,0,0,0.0,0,79.63,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1725,RVTY,"Revvity, Inc.",0,0,0.0,0,158.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1726,ALNT,Allient Inc.,0,0,0.0,0,81.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1727,PVH,PVH Corp.,0,0,0.0,0,88.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1728,HLT,Hilton Worldwide Holdings Inc.,0,0,0.0,0,357.28,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1729,CDE,"Coeur Mining, Inc.",0,0,0.0,0,12.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1730,HBM,Hudbay Minerals Inc.,0,0,0.0,0,18.64,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1731,WDC,Western Digital Corporation,0,0,0.0,0,359.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1732,BAX,Baxter International Inc.,0,0,0.0,0,26.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1733,MRVL,"Marvell Technology, Inc.",0,0,0.0,0,160.61,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1734,BELFA,Bel Fuse Inc. - Class A,0,0,0.0,0,166.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1735,ESE,ESCO Technologies Inc.,0,0,0.0,0,226.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1736,EGBN,"Eagle Bancorp, Inc.",0,0,0.0,0,29.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1737,ENSG,"The Ensign Group, Inc.",0,0,0.0,0,201.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1738,HL,Hecla Mining Company,0,0,0.0,0,11.69,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1739,BELFB,Bel Fuse Inc. - Class B,0,0,0.0,0,200.45,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1740,EPAC,Enerpac Tool Group Corp.,0,0,0.0,0,34.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1741,VRT,"Vertiv Holdings, LLC Class A",0,0,0.0,0,185.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1742,TXT,Textron Inc.,0,0,0.0,0,82.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1743,HEI-A,Heico Corporation,0,0,0.0,0,257.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1744,IR,Ingersoll Rand Inc.,0,0,0.0,0,85.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1745,JBL,Jabil Inc.,0,0,0.0,0,300.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1746,MU,"Micron Technology, Inc.",0,0,0.0,0,760.19,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1747,HEI,Heico Corporation,0,0,0.0,0,348.14,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1748,PWR,"Quanta Services, Inc.",0,0,0.0,0,667.85,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1749,WTM,"White Mountains Insurance Group, Ltd.",0,0,0.0,0,2023.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1750,GPGI,"GPGI, Inc. Class A",0,0,0.0,0,17.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1751,NBN,Northeast Bank,0,0,0.0,0,116.12,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+1752,AMG,"Affiliated Managers Group, Inc.",0,0,0.0,0,384.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
