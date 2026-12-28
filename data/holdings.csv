@@ -1,0 +1,132 @@
+rank,ticker,company,shares_owned_complete,scheduled_shares,avg_cost_basis,total_invested,current_price,market_value,unrealized_gain_loss,unrealized_gain_loss_pct,dividends_received,est_annual_dividend,yield_on_cost,voting_eligibility,voting_goal_status,total_spent
+1,GOOGL,Alphabet (Class A),0,0.04778,293.0096274591879,14.0,292.91,13.995239800000002,-0.004760199999997994,-0.0003400142857141424,0,0.042046400000000005,0.003003314285714286,Fractional / Building,Scheduled,14.0
+2,MSFT,Microsoft,0,0,0.0,0,475.46,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+3,AAPL,Apple,0,0,0.0,0,345.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+4,META,Meta Platforms,0,0,0.0,0,736.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+5,ARR,ARMOUR Residential,0,0,0.0,0,11.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+6,IVR,Invesco Mortgage Capital,0,0,0.0,0,6.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+7,ORC,Orchid Island,0,0,0.0,0,5.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+8,DX,Dynex Capital,0,0,0.0,0,10.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+9,AGNC,AGNC Investment,0,0,0.0,0,8.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+10,NLY,Annaly Capital,0,0,0.0,0,17.99,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+11,OBDC,Blue Owl Capital,0,0,0.0,0,10.68,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+12,ARCC,Ares Capital,0,0,0.0,0,18.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+13,GIS,General Mills,0,0,0.0,0,30.96,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+14,VICI,VICI Properties,0,0,0.0,0,24.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+15,MAIN,Main Street Capital,0,0,0.0,0,59.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+16,FIS,Fidelity National Info.,0,0,0.0,0,24.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+17,KHC,Kraft Heinz,0,0,0.0,0,23.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+18,AMCR,Amcor,0,0,0.0,0,40.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+19,PFE,Pfizer,0,0,0.0,0,26.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+20,HRL,Hormel Foods,0,0,0.0,0,18.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+21,EPR,EPR Properties,0,0,0.0,0,60.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+22,DOC,Healthpeak,0,0,0.0,0,20.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+23,NNN,NNN REIT,0,0,0.0,0,41.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+24,LYB,LyondellBasell,0,0,0.0,0,47.15,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+25,EIX,Edison International,0,0,0.0,0,63.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+26,WPC,W. P. Carey,0,0,0.0,0,66.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+27,MO,Altria,0,0,0.0,0,77.82,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+28,UPS,United Parcel Service,0,0,0.0,0,115.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+29,VZ,Verizon,0,0,0.0,0,51.31,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+30,O,Realty Income,0,0,0.0,0,59.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+31,TROW,T. Rowe Price,0,0,0.0,0,95.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+32,DOW,Dow,0,0,0.0,0,26.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+33,CAG,Conagra Brands,0,0,0.0,0,13.51,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+34,PRU,Prudential Financial,0,0,0.0,0,111.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+35,KMB,Kimberly-Clark,0,0,0.0,0,103.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+36,SON,Sonoco Products,0,0,0.0,0,45.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+37,CLX,Clorox,0,0,0.0,0,105.77,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+38,T,AT&T,0,0,0.0,0,24.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+39,OKE,ONEOK,0,0,0.0,0,94.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+40,ES,Eversource Energy,0,0,0.0,0,70.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+41,ADC,Agree Realty,0,0,0.0,0,74.0,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+42,BEN,Franklin Resources,0,0,0.0,0,31.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+43,PEP,PepsiCo,0,0,0.0,0,141.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+44,STAG,STAG Industrial,0,0,0.0,0,37.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+45,FRT,Federal Realty,0,0,0.0,0,110.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+46,NWN,Northwest Natural,0,0,0.0,0,48.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+47,USB,U.S. Bancorp,0,0,0.0,0,53.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+48,SPG,Simon Property Group,0,0,0.0,0,223.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+49,PNC,PNC Financial,0,0,0.0,0,203.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+50,ESS,Essex Property Trust,0,0,0.0,0,282.18,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+51,GPC,Genuine Parts,0,0,0.0,0,119.55,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+52,AMT,American Tower,0,0,0.0,0,204.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+53,KMI,Kinder Morgan,0,0,0.0,0,34.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+54,PM,Philip Morris Intl,0,0,0.0,0,184.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+55,SJM,J.M. Smucker,0,0,0.0,0,129.88,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+56,CVX,Chevron,0,0,0.0,0,209.81,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+57,ADM,Archer-Daniels-Midland,0,0,0.0,0,61.9,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+58,PECO,Phillips Edison,0,0,0.0,0,39.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+59,CVS,CVS Health,0,0,0.0,0,80.42,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+60,SWK,Stanley Black & Decker,0,0,0.0,0,102.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+61,PLD,Prologis,0,0,0.0,0,133.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+62,NFG,National Fuel Gas,0,0,0.0,0,70.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+63,MDT,Medtronic,0,0,0.0,0,94.13,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+64,ED,Consolidated Edison,0,0,0.0,0,118.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+65,NEE,NextEra Energy,0,0,0.0,0,83.95,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+66,TGT,Target,0,0,0.0,0,157.87,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+67,HD,Home Depot,0,0,0.0,0,332.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+68,CWT,California Water Service,0,0,0.0,0,48.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+69,BAC,Bank of America,0,0,0.0,0,47.46,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+70,MGEE,MGE Energy,0,0,0.0,0,76.01,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+71,MCD,McDonald's,0,0,0.0,0,287.15,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+72,XOM,Exxon Mobil,0,0,0.0,0,160.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+73,PPG,PPG Industries,0,0,0.0,0,116.96,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+74,PG,Procter & Gamble,0,0,0.0,0,176.36,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+75,MRK,Merck,0,0,0.0,0,138.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+76,ITW,Illinois Tool Works,0,0,0.0,0,281.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+77,APD,Air Products,0,0,0.0,0,296.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+78,CBSH,Commerce Bancshares,0,0,0.0,0,45.21,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+79,ATO,Atmos Energy,0,0,0.0,0,167.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+80,IBM,IBM,0,0,0.0,0,284.24,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+81,ABBV,AbbVie,0,0,0.0,0,292.7,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+82,AOS,A.O. Smith,0,0,0.0,0,61.67,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+83,ABT,Abbott Laboratories,0,0,0.0,0,108.08,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+84,LOW,Lowe's,0,0,0.0,0,219.38,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+85,AWR,American States Water,0,0,0.0,0,88.71,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+86,KO,Coca-Cola,0,0,0.0,0,94.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+87,QCOM,Qualcomm,0,0,0.0,0,164.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+88,RPM,RPM International,0,0,0.0,0,102.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+89,LMT,Lockheed Martin,0,0,0.0,0,624.25,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+90,CL,Colgate-Palmolive,0,0,0.0,0,96.34,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+91,ABM,ABM Industries,0,0,0.0,0,53.41,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+92,ADP,Automatic Data Processing,0,0,0.0,0,317.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+93,JPM,JPMorgan Chase,0,0,0.0,0,311.93,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+94,AFL,Aflac,0,0,0.0,0,116.37,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+95,CINF,Cincinnati Financial,0,0,0.0,0,180.43,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+96,JNJ,Johnson & Johnson,0,0,0.0,0,257.8,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+97,FAST,Fastenal,0,0,0.0,0,52.44,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+98,ALB,Albemarle,0,0,0.0,0,82.75,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+99,BDX,Becton Dickinson,0,0,0.0,0,212.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+100,TXN,Texas Instruments,0,0,0.0,0,293.62,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+101,FUL,H.B. Fuller,0,0,0.0,0,46.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+102,CHRW,C.H. Robinson,0,0,0.0,0,147.29,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+103,GD,General Dynamics,0,0,0.0,0,381.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+104,PNR,Pentair,0,0,0.0,0,66.54,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+105,EMR,Emerson Electric,0,0,0.0,0,164.35,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+106,CSCO,Cisco,0,0,0.0,0,133.06,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+107,LIN,Linde,0,0,0.0,0,508.48,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+108,RLI,RLI Corp.,0,0,0.0,0,61.76,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+109,MSA,MSA Safety,0,0,0.0,0,190.56,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+110,CB,Chubb,0,0,0.0,0,362.73,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+111,CHD,Church & Dwight,0,0,0.0,0,110.89,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+112,DOV,Dover,0,0,0.0,0,196.04,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+113,CAT,Caterpillar,0,0,0.0,0,587.6,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+114,TR,Tootsie Roll,0,0,0.0,0,34.03,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+115,NDSN,Nordson,0,0,0.0,0,326.52,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+116,ECL,Ecolab,0,0,0.0,0,306.65,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+117,SHW,Sherwin-Williams,0,0,0.0,0,346.49,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+118,CTAS,Cintas,0,0,0.0,0,228.26,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+119,BRO,Brown & Brown,0,0,0.0,0,74.23,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+120,PH,Parker Hannifin,0,0,0.0,0,954.1,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+121,SPGI,S&P Global,0,0,0.0,0,470.17,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+122,NUE,Nucor,0,0,0.0,0,275.84,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+123,ROP,Roper Technologies,0,0,0.0,0,452.05,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+124,WMT,Walmart,0,0,0.0,0,124.47,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+125,EXPD,Expeditors,0,0,0.0,0,202.86,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+126,CAH,Cardinal Health,0,0,0.0,0,278.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+127,GWW,W.W. Grainger,0,0,0.0,0,1431.3,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+128,AVGO,Broadcom,0,0,0.0,0,396.79,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+129,V,Visa,0,0,0.0,0,448.07,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+130,MA,Mastercard,0,0,0.0,0,684.94,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0
+131,WST,West Pharmaceutical,0,0,0.0,0,383.02,0.0,0.0,0.0,0,0.0,0.0,Not Started,Not Started,0

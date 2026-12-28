@@ -1,0 +1,1181 @@
+[
+  {
+    "rank": 1,
+    "bought": false,
+    "company": "Alphabet (Class A)",
+    "ticker": "GOOGL",
+    "price": 292.91,
+    "yearly_dividend": 0.88,
+    "notes": "Added opener (#1), $0.22/qtr | $14.00 scheduled on Cash App"
+  },
+  {
+    "rank": 2,
+    "bought": false,
+    "company": "Microsoft",
+    "ticker": "MSFT",
+    "price": 475.46,
+    "yearly_dividend": 3.92,
+    "notes": "Moved up from #116, $0.98/qtr"
+  },
+  {
+    "rank": 3,
+    "bought": false,
+    "company": "Apple",
+    "ticker": "AAPL",
+    "price": 345.67,
+    "yearly_dividend": 1.08,
+    "notes": "Moved up from #128, $0.27/qtr"
+  },
+  {
+    "rank": 4,
+    "bought": false,
+    "company": "Meta Platforms",
+    "ticker": "META",
+    "price": 736.89,
+    "yearly_dividend": 2.1,
+    "notes": "Added opener (#4), $0.525/qtr"
+  },
+  {
+    "rank": 5,
+    "bought": false,
+    "company": "ARMOUR Residential",
+    "ticker": "ARR",
+    "price": 11.87,
+    "yearly_dividend": 2.88,
+    "notes": "Mortgage company: high risk, dividend can be cut"
+  },
+  {
+    "rank": 6,
+    "bought": false,
+    "company": "Invesco Mortgage Capital",
+    "ticker": "IVR",
+    "price": 6.04,
+    "yearly_dividend": 1.44,
+    "notes": "Mortgage company: high risk, dividend can be cut. May not be on Cash App"
+  },
+  {
+    "rank": 7,
+    "bought": false,
+    "company": "Orchid Island",
+    "ticker": "ORC",
+    "price": 5.36,
+    "yearly_dividend": 1.2,
+    "notes": "Mortgage company: high risk, dividend can be cut. May not be on Cash App"
+  },
+  {
+    "rank": 8,
+    "bought": false,
+    "company": "Dynex Capital",
+    "ticker": "DX",
+    "price": 10.21,
+    "yearly_dividend": 2.04,
+    "notes": "Mortgage company: high risk, dividend can be cut"
+  },
+  {
+    "rank": 9,
+    "bought": false,
+    "company": "AGNC Investment",
+    "ticker": "AGNC",
+    "price": 8.23,
+    "yearly_dividend": 1.44,
+    "notes": "Mortgage company: high risk, dividend can be cut"
+  },
+  {
+    "rank": 10,
+    "bought": false,
+    "company": "Annaly Capital",
+    "ticker": "NLY",
+    "price": 17.99,
+    "yearly_dividend": 3.0,
+    "notes": "Mortgage company: high risk, dividend can be cut"
+  },
+  {
+    "rank": 11,
+    "bought": false,
+    "company": "Blue Owl Capital",
+    "ticker": "OBDC",
+    "price": 10.68,
+    "yearly_dividend": 1.24,
+    "notes": "Dividend was lowered in 2026"
+  },
+  {
+    "rank": 12,
+    "bought": false,
+    "company": "Ares Capital",
+    "ticker": "ARCC",
+    "price": 18.29,
+    "yearly_dividend": 1.92,
+    "notes": ""
+  },
+  {
+    "rank": 13,
+    "bought": false,
+    "company": "General Mills",
+    "ticker": "GIS",
+    "price": 30.96,
+    "yearly_dividend": 2.44,
+    "notes": ""
+  },
+  {
+    "rank": 14,
+    "bought": false,
+    "company": "VICI Properties",
+    "ticker": "VICI",
+    "price": 24.02,
+    "yearly_dividend": 1.84,
+    "notes": ""
+  },
+  {
+    "rank": 15,
+    "bought": false,
+    "company": "Main Street Capital",
+    "ticker": "MAIN",
+    "price": 59.56,
+    "yearly_dividend": 4.38,
+    "notes": "Total includes extra payouts, not guaranteed"
+  },
+  {
+    "rank": 16,
+    "bought": false,
+    "company": "Fidelity National Info.",
+    "ticker": "FIS",
+    "price": 24.55,
+    "yearly_dividend": 1.76,
+    "notes": "Price from Dec 21"
+  },
+  {
+    "rank": 17,
+    "bought": false,
+    "company": "Kraft Heinz",
+    "ticker": "KHC",
+    "price": 23.54,
+    "yearly_dividend": 1.6,
+    "notes": "Price from Dec 21"
+  },
+  {
+    "rank": 18,
+    "bought": false,
+    "company": "Amcor",
+    "ticker": "AMCR",
+    "price": 40.6,
+    "yearly_dividend": 2.64,
+    "notes": "Price from Dec 21"
+  },
+  {
+    "rank": 19,
+    "bought": false,
+    "company": "Pfizer",
+    "ticker": "PFE",
+    "price": 26.71,
+    "yearly_dividend": 1.72,
+    "notes": ""
+  },
+  {
+    "rank": 20,
+    "bought": false,
+    "company": "Hormel Foods",
+    "ticker": "HRL",
+    "price": 18.76,
+    "yearly_dividend": 1.18,
+    "notes": ""
+  },
+  {
+    "rank": 21,
+    "bought": false,
+    "company": "EPR Properties",
+    "ticker": "EPR",
+    "price": 60.73,
+    "yearly_dividend": 3.72,
+    "notes": ""
+  },
+  {
+    "rank": 22,
+    "bought": false,
+    "company": "Healthpeak",
+    "ticker": "DOC",
+    "price": 20.34,
+    "yearly_dividend": 1.22,
+    "notes": "Price from Dec 21"
+  },
+  {
+    "rank": 23,
+    "bought": false,
+    "company": "NNN REIT",
+    "ticker": "NNN",
+    "price": 41.67,
+    "yearly_dividend": 2.48,
+    "notes": ""
+  },
+  {
+    "rank": 24,
+    "bought": false,
+    "company": "LyondellBasell",
+    "ticker": "LYB",
+    "price": 47.15,
+    "yearly_dividend": 2.76,
+    "notes": "Dividend cut in 2026"
+  },
+  {
+    "rank": 25,
+    "bought": false,
+    "company": "Edison International",
+    "ticker": "EIX",
+    "price": 63.65,
+    "yearly_dividend": 3.72,
+    "notes": "Price from Dec 21"
+  },
+  {
+    "rank": 26,
+    "bought": false,
+    "company": "W. P. Carey",
+    "ticker": "WPC",
+    "price": 66.3,
+    "yearly_dividend": 3.8,
+    "notes": "Dividend cut in the last 3 years"
+  },
+  {
+    "rank": 27,
+    "bought": false,
+    "company": "Altria",
+    "ticker": "MO",
+    "price": 77.82,
+    "yearly_dividend": 4.44,
+    "notes": ""
+  },
+  {
+    "rank": 28,
+    "bought": false,
+    "company": "United Parcel Service",
+    "ticker": "UPS",
+    "price": 115.1,
+    "yearly_dividend": 6.56,
+    "notes": "Your share gets 1 vote; some shares get 10"
+  },
+  {
+    "rank": 29,
+    "bought": false,
+    "company": "Verizon",
+    "ticker": "VZ",
+    "price": 51.31,
+    "yearly_dividend": 2.83,
+    "notes": ""
+  },
+  {
+    "rank": 30,
+    "bought": false,
+    "company": "Realty Income",
+    "ticker": "O",
+    "price": 59.8,
+    "yearly_dividend": 3.29,
+    "notes": ""
+  },
+  {
+    "rank": 31,
+    "bought": false,
+    "company": "T. Rowe Price",
+    "ticker": "TROW",
+    "price": 95.17,
+    "yearly_dividend": 5.2,
+    "notes": ""
+  },
+  {
+    "rank": 32,
+    "bought": false,
+    "company": "Dow",
+    "ticker": "DOW",
+    "price": 26.06,
+    "yearly_dividend": 1.4,
+    "notes": "Dividend cut in 2025"
+  },
+  {
+    "rank": 33,
+    "bought": false,
+    "company": "Conagra Brands",
+    "ticker": "CAG",
+    "price": 13.51,
+    "yearly_dividend": 0.7,
+    "notes": "Dividend cut in the last 3 years"
+  },
+  {
+    "rank": 34,
+    "bought": false,
+    "company": "Prudential Financial",
+    "ticker": "PRU",
+    "price": 111.24,
+    "yearly_dividend": 5.6,
+    "notes": ""
+  },
+  {
+    "rank": 35,
+    "bought": false,
+    "company": "Kimberly-Clark",
+    "ticker": "KMB",
+    "price": 103.36,
+    "yearly_dividend": 5.12,
+    "notes": ""
+  },
+  {
+    "rank": 36,
+    "bought": false,
+    "company": "Sonoco Products",
+    "ticker": "SON",
+    "price": 45.07,
+    "yearly_dividend": 2.16,
+    "notes": ""
+  },
+  {
+    "rank": 37,
+    "bought": false,
+    "company": "Clorox",
+    "ticker": "CLX",
+    "price": 105.77,
+    "yearly_dividend": 5.0,
+    "notes": ""
+  },
+  {
+    "rank": 38,
+    "bought": false,
+    "company": "AT&T",
+    "ticker": "T",
+    "price": 24.44,
+    "yearly_dividend": 1.11,
+    "notes": ""
+  },
+  {
+    "rank": 39,
+    "bought": false,
+    "company": "ONEOK",
+    "ticker": "OKE",
+    "price": 94.94,
+    "yearly_dividend": 4.28,
+    "notes": ""
+  },
+  {
+    "rank": 40,
+    "bought": false,
+    "company": "Eversource Energy",
+    "ticker": "ES",
+    "price": 70.3,
+    "yearly_dividend": 3.15,
+    "notes": ""
+  },
+  {
+    "rank": 41,
+    "bought": false,
+    "company": "Agree Realty",
+    "ticker": "ADC",
+    "price": 74.0,
+    "yearly_dividend": 3.2,
+    "notes": ""
+  },
+  {
+    "rank": 42,
+    "bought": false,
+    "company": "Franklin Resources",
+    "ticker": "BEN",
+    "price": 31.42,
+    "yearly_dividend": 1.32,
+    "notes": ""
+  },
+  {
+    "rank": 43,
+    "bought": false,
+    "company": "PepsiCo",
+    "ticker": "PEP",
+    "price": 141.7,
+    "yearly_dividend": 5.92,
+    "notes": ""
+  },
+  {
+    "rank": 44,
+    "bought": false,
+    "company": "STAG Industrial",
+    "ticker": "STAG",
+    "price": 37.87,
+    "yearly_dividend": 1.56,
+    "notes": ""
+  },
+  {
+    "rank": 45,
+    "bought": false,
+    "company": "Federal Realty",
+    "ticker": "FRT",
+    "price": 110.52,
+    "yearly_dividend": 4.52,
+    "notes": ""
+  },
+  {
+    "rank": 46,
+    "bought": false,
+    "company": "Northwest Natural",
+    "ticker": "NWN",
+    "price": 48.67,
+    "yearly_dividend": 1.97,
+    "notes": ""
+  },
+  {
+    "rank": 47,
+    "bought": false,
+    "company": "U.S. Bancorp",
+    "ticker": "USB",
+    "price": 53.56,
+    "yearly_dividend": 2.16,
+    "notes": ""
+  },
+  {
+    "rank": 48,
+    "bought": false,
+    "company": "Simon Property Group",
+    "ticker": "SPG",
+    "price": 223.38,
+    "yearly_dividend": 9.0,
+    "notes": ""
+  },
+  {
+    "rank": 49,
+    "bought": false,
+    "company": "PNC Financial",
+    "ticker": "PNC",
+    "price": 203.1,
+    "yearly_dividend": 8.0,
+    "notes": ""
+  },
+  {
+    "rank": 50,
+    "bought": false,
+    "company": "Essex Property Trust",
+    "ticker": "ESS",
+    "price": 282.18,
+    "yearly_dividend": 10.36,
+    "notes": ""
+  },
+  {
+    "rank": 51,
+    "bought": false,
+    "company": "Genuine Parts",
+    "ticker": "GPC",
+    "price": 119.55,
+    "yearly_dividend": 4.25,
+    "notes": ""
+  },
+  {
+    "rank": 52,
+    "bought": false,
+    "company": "American Tower",
+    "ticker": "AMT",
+    "price": 204.02,
+    "yearly_dividend": 7.16,
+    "notes": ""
+  },
+  {
+    "rank": 53,
+    "bought": false,
+    "company": "Kinder Morgan",
+    "ticker": "KMI",
+    "price": 34.07,
+    "yearly_dividend": 1.19,
+    "notes": ""
+  },
+  {
+    "rank": 54,
+    "bought": false,
+    "company": "Philip Morris Intl",
+    "ticker": "PM",
+    "price": 184.37,
+    "yearly_dividend": 6.4,
+    "notes": ""
+  },
+  {
+    "rank": 55,
+    "bought": false,
+    "company": "J.M. Smucker",
+    "ticker": "SJM",
+    "price": 129.88,
+    "yearly_dividend": 4.48,
+    "notes": ""
+  },
+  {
+    "rank": 56,
+    "bought": false,
+    "company": "Chevron",
+    "ticker": "CVX",
+    "price": 209.81,
+    "yearly_dividend": 7.12,
+    "notes": ""
+  },
+  {
+    "rank": 57,
+    "bought": false,
+    "company": "Archer-Daniels-Midland",
+    "ticker": "ADM",
+    "price": 61.9,
+    "yearly_dividend": 2.08,
+    "notes": ""
+  },
+  {
+    "rank": 58,
+    "bought": false,
+    "company": "Phillips Edison",
+    "ticker": "PECO",
+    "price": 39.94,
+    "yearly_dividend": 1.33,
+    "notes": ""
+  },
+  {
+    "rank": 59,
+    "bought": false,
+    "company": "CVS Health",
+    "ticker": "CVS",
+    "price": 80.42,
+    "yearly_dividend": 2.66,
+    "notes": ""
+  },
+  {
+    "rank": 60,
+    "bought": false,
+    "company": "Stanley Black & Decker",
+    "ticker": "SWK",
+    "price": 102.13,
+    "yearly_dividend": 3.36,
+    "notes": ""
+  },
+  {
+    "rank": 61,
+    "bought": false,
+    "company": "Prologis",
+    "ticker": "PLD",
+    "price": 133.13,
+    "yearly_dividend": 4.28,
+    "notes": ""
+  },
+  {
+    "rank": 62,
+    "bought": false,
+    "company": "National Fuel Gas",
+    "ticker": "NFG",
+    "price": 70.93,
+    "yearly_dividend": 2.22,
+    "notes": ""
+  },
+  {
+    "rank": 63,
+    "bought": false,
+    "company": "Medtronic",
+    "ticker": "MDT",
+    "price": 94.13,
+    "yearly_dividend": 2.88,
+    "notes": ""
+  },
+  {
+    "rank": 64,
+    "bought": false,
+    "company": "Consolidated Edison",
+    "ticker": "ED",
+    "price": 118.05,
+    "yearly_dividend": 3.56,
+    "notes": ""
+  },
+  {
+    "rank": 65,
+    "bought": false,
+    "company": "NextEra Energy",
+    "ticker": "NEE",
+    "price": 83.95,
+    "yearly_dividend": 2.49,
+    "notes": ""
+  },
+  {
+    "rank": 66,
+    "bought": false,
+    "company": "Target",
+    "ticker": "TGT",
+    "price": 157.87,
+    "yearly_dividend": 4.64,
+    "notes": ""
+  },
+  {
+    "rank": 67,
+    "bought": false,
+    "company": "Home Depot",
+    "ticker": "HD",
+    "price": 332.29,
+    "yearly_dividend": 9.32,
+    "notes": ""
+  },
+  {
+    "rank": 68,
+    "bought": false,
+    "company": "California Water Service",
+    "ticker": "CWT",
+    "price": 48.71,
+    "yearly_dividend": 1.34,
+    "notes": ""
+  },
+  {
+    "rank": 69,
+    "bought": false,
+    "company": "Bank of America",
+    "ticker": "BAC",
+    "price": 47.46,
+    "yearly_dividend": 1.28,
+    "notes": ""
+  },
+  {
+    "rank": 70,
+    "bought": false,
+    "company": "MGE Energy",
+    "ticker": "MGEE",
+    "price": 76.01,
+    "yearly_dividend": 2.03,
+    "notes": ""
+  },
+  {
+    "rank": 71,
+    "bought": false,
+    "company": "McDonald's",
+    "ticker": "MCD",
+    "price": 287.15,
+    "yearly_dividend": 7.44,
+    "notes": ""
+  },
+  {
+    "rank": 72,
+    "bought": false,
+    "company": "Exxon Mobil",
+    "ticker": "XOM",
+    "price": 160.03,
+    "yearly_dividend": 4.12,
+    "notes": ""
+  },
+  {
+    "rank": 73,
+    "bought": false,
+    "company": "PPG Industries",
+    "ticker": "PPG",
+    "price": 116.96,
+    "yearly_dividend": 2.96,
+    "notes": ""
+  },
+  {
+    "rank": 74,
+    "bought": false,
+    "company": "Procter & Gamble",
+    "ticker": "PG",
+    "price": 176.36,
+    "yearly_dividend": 4.35,
+    "notes": ""
+  },
+  {
+    "rank": 75,
+    "bought": false,
+    "company": "Merck",
+    "ticker": "MRK",
+    "price": 138.86,
+    "yearly_dividend": 3.4,
+    "notes": ""
+  },
+  {
+    "rank": 76,
+    "bought": false,
+    "company": "Illinois Tool Works",
+    "ticker": "ITW",
+    "price": 281.08,
+    "yearly_dividend": 6.88,
+    "notes": ""
+  },
+  {
+    "rank": 77,
+    "bought": false,
+    "company": "Air Products",
+    "ticker": "APD",
+    "price": 296.25,
+    "yearly_dividend": 7.24,
+    "notes": ""
+  },
+  {
+    "rank": 78,
+    "bought": false,
+    "company": "Commerce Bancshares",
+    "ticker": "CBSH",
+    "price": 45.21,
+    "yearly_dividend": 1.1,
+    "notes": ""
+  },
+  {
+    "rank": 79,
+    "bought": false,
+    "company": "Atmos Energy",
+    "ticker": "ATO",
+    "price": 167.05,
+    "yearly_dividend": 4.0,
+    "notes": ""
+  },
+  {
+    "rank": 80,
+    "bought": false,
+    "company": "IBM",
+    "ticker": "IBM",
+    "price": 284.24,
+    "yearly_dividend": 6.76,
+    "notes": ""
+  },
+  {
+    "rank": 81,
+    "bought": false,
+    "company": "AbbVie",
+    "ticker": "ABBV",
+    "price": 292.7,
+    "yearly_dividend": 6.92,
+    "notes": ""
+  },
+  {
+    "rank": 82,
+    "bought": false,
+    "company": "A.O. Smith",
+    "ticker": "AOS",
+    "price": 61.67,
+    "yearly_dividend": 1.44,
+    "notes": ""
+  },
+  {
+    "rank": 83,
+    "bought": false,
+    "company": "Abbott Laboratories",
+    "ticker": "ABT",
+    "price": 108.08,
+    "yearly_dividend": 2.52,
+    "notes": ""
+  },
+  {
+    "rank": 84,
+    "bought": false,
+    "company": "Lowe's",
+    "ticker": "LOW",
+    "price": 219.38,
+    "yearly_dividend": 5.0,
+    "notes": ""
+  },
+  {
+    "rank": 85,
+    "bought": false,
+    "company": "American States Water",
+    "ticker": "AWR",
+    "price": 88.71,
+    "yearly_dividend": 2.02,
+    "notes": ""
+  },
+  {
+    "rank": 86,
+    "bought": false,
+    "company": "Coca-Cola",
+    "ticker": "KO",
+    "price": 94.07,
+    "yearly_dividend": 2.12,
+    "notes": ""
+  },
+  {
+    "rank": 87,
+    "bought": false,
+    "company": "Qualcomm",
+    "ticker": "QCOM",
+    "price": 164.86,
+    "yearly_dividend": 3.68,
+    "notes": ""
+  },
+  {
+    "rank": 88,
+    "bought": false,
+    "company": "RPM International",
+    "ticker": "RPM",
+    "price": 102.37,
+    "yearly_dividend": 2.28,
+    "notes": ""
+  },
+  {
+    "rank": 89,
+    "bought": false,
+    "company": "Lockheed Martin",
+    "ticker": "LMT",
+    "price": 624.25,
+    "yearly_dividend": 13.8,
+    "notes": ""
+  },
+  {
+    "rank": 90,
+    "bought": false,
+    "company": "Colgate-Palmolive",
+    "ticker": "CL",
+    "price": 96.34,
+    "yearly_dividend": 2.12,
+    "notes": ""
+  },
+  {
+    "rank": 91,
+    "bought": false,
+    "company": "ABM Industries",
+    "ticker": "ABM",
+    "price": 53.41,
+    "yearly_dividend": 1.16,
+    "notes": ""
+  },
+  {
+    "rank": 92,
+    "bought": false,
+    "company": "Automatic Data Processing",
+    "ticker": "ADP",
+    "price": 317.56,
+    "yearly_dividend": 6.8,
+    "notes": ""
+  },
+  {
+    "rank": 93,
+    "bought": false,
+    "company": "JPMorgan Chase",
+    "ticker": "JPM",
+    "price": 311.93,
+    "yearly_dividend": 6.6,
+    "notes": ""
+  },
+  {
+    "rank": 94,
+    "bought": false,
+    "company": "Aflac",
+    "ticker": "AFL",
+    "price": 116.37,
+    "yearly_dividend": 2.44,
+    "notes": ""
+  },
+  {
+    "rank": 95,
+    "bought": false,
+    "company": "Cincinnati Financial",
+    "ticker": "CINF",
+    "price": 180.43,
+    "yearly_dividend": 3.76,
+    "notes": ""
+  },
+  {
+    "rank": 96,
+    "bought": false,
+    "company": "Johnson & Johnson",
+    "ticker": "JNJ",
+    "price": 257.8,
+    "yearly_dividend": 5.36,
+    "notes": ""
+  },
+  {
+    "rank": 97,
+    "bought": false,
+    "company": "Fastenal",
+    "ticker": "FAST",
+    "price": 52.44,
+    "yearly_dividend": 1.04,
+    "notes": ""
+  },
+  {
+    "rank": 98,
+    "bought": false,
+    "company": "Albemarle",
+    "ticker": "ALB",
+    "price": 82.75,
+    "yearly_dividend": 1.64,
+    "notes": ""
+  },
+  {
+    "rank": 99,
+    "bought": false,
+    "company": "Becton Dickinson",
+    "ticker": "BDX",
+    "price": 212.23,
+    "yearly_dividend": 4.2,
+    "notes": ""
+  },
+  {
+    "rank": 100,
+    "bought": false,
+    "company": "Texas Instruments",
+    "ticker": "TXN",
+    "price": 293.62,
+    "yearly_dividend": 5.68,
+    "notes": ""
+  },
+  {
+    "rank": 101,
+    "bought": false,
+    "company": "H.B. Fuller",
+    "ticker": "FUL",
+    "price": 46.23,
+    "yearly_dividend": 0.892,
+    "notes": ""
+  },
+  {
+    "rank": 102,
+    "bought": false,
+    "company": "C.H. Robinson",
+    "ticker": "CHRW",
+    "price": 147.29,
+    "yearly_dividend": 2.52,
+    "notes": ""
+  },
+  {
+    "rank": 103,
+    "bought": false,
+    "company": "General Dynamics",
+    "ticker": "GD",
+    "price": 381.05,
+    "yearly_dividend": 6.36,
+    "notes": ""
+  },
+  {
+    "rank": 104,
+    "bought": false,
+    "company": "Pentair",
+    "ticker": "PNR",
+    "price": 66.54,
+    "yearly_dividend": 1.08,
+    "notes": ""
+  },
+  {
+    "rank": 105,
+    "bought": false,
+    "company": "Emerson Electric",
+    "ticker": "EMR",
+    "price": 164.35,
+    "yearly_dividend": 2.22,
+    "notes": ""
+  },
+  {
+    "rank": 106,
+    "bought": false,
+    "company": "Cisco",
+    "ticker": "CSCO",
+    "price": 133.06,
+    "yearly_dividend": 1.68,
+    "notes": ""
+  },
+  {
+    "rank": 107,
+    "bought": false,
+    "company": "Linde",
+    "ticker": "LIN",
+    "price": 508.48,
+    "yearly_dividend": 6.4,
+    "notes": ""
+  },
+  {
+    "rank": 108,
+    "bought": false,
+    "company": "RLI Corp.",
+    "ticker": "RLI",
+    "price": 61.76,
+    "yearly_dividend": 0.72,
+    "notes": ""
+  },
+  {
+    "rank": 109,
+    "bought": false,
+    "company": "MSA Safety",
+    "ticker": "MSA",
+    "price": 190.56,
+    "yearly_dividend": 2.16,
+    "notes": ""
+  },
+  {
+    "rank": 110,
+    "bought": false,
+    "company": "Chubb",
+    "ticker": "CB",
+    "price": 362.73,
+    "yearly_dividend": 4.08,
+    "notes": ""
+  },
+  {
+    "rank": 111,
+    "bought": false,
+    "company": "Church & Dwight",
+    "ticker": "CHD",
+    "price": 110.89,
+    "yearly_dividend": 1.24,
+    "notes": ""
+  },
+  {
+    "rank": 112,
+    "bought": false,
+    "company": "Dover",
+    "ticker": "DOV",
+    "price": 196.04,
+    "yearly_dividend": 2.1,
+    "notes": ""
+  },
+  {
+    "rank": 113,
+    "bought": false,
+    "company": "Caterpillar",
+    "ticker": "CAT",
+    "price": 587.6,
+    "yearly_dividend": 6.28,
+    "notes": ""
+  },
+  {
+    "rank": 114,
+    "bought": false,
+    "company": "Tootsie Roll",
+    "ticker": "TR",
+    "price": 34.03,
+    "yearly_dividend": 0.36,
+    "notes": ""
+  },
+  {
+    "rank": 115,
+    "bought": false,
+    "company": "Nordson",
+    "ticker": "NDSN",
+    "price": 326.52,
+    "yearly_dividend": 3.28,
+    "notes": ""
+  },
+  {
+    "rank": 116,
+    "bought": false,
+    "company": "Ecolab",
+    "ticker": "ECL",
+    "price": 306.65,
+    "yearly_dividend": 2.92,
+    "notes": ""
+  },
+  {
+    "rank": 117,
+    "bought": false,
+    "company": "Sherwin-Williams",
+    "ticker": "SHW",
+    "price": 346.49,
+    "yearly_dividend": 3.2,
+    "notes": ""
+  },
+  {
+    "rank": 118,
+    "bought": false,
+    "company": "Cintas",
+    "ticker": "CTAS",
+    "price": 228.26,
+    "yearly_dividend": 2.08,
+    "notes": ""
+  },
+  {
+    "rank": 119,
+    "bought": false,
+    "company": "Brown & Brown",
+    "ticker": "BRO",
+    "price": 74.23,
+    "yearly_dividend": 0.66,
+    "notes": ""
+  },
+  {
+    "rank": 120,
+    "bought": false,
+    "company": "Parker Hannifin",
+    "ticker": "PH",
+    "price": 954.1,
+    "yearly_dividend": 8.0,
+    "notes": ""
+  },
+  {
+    "rank": 121,
+    "bought": false,
+    "company": "S&P Global",
+    "ticker": "SPGI",
+    "price": 470.17,
+    "yearly_dividend": 3.88,
+    "notes": ""
+  },
+  {
+    "rank": 122,
+    "bought": false,
+    "company": "Nucor",
+    "ticker": "NUE",
+    "price": 275.84,
+    "yearly_dividend": 2.24,
+    "notes": ""
+  },
+  {
+    "rank": 123,
+    "bought": false,
+    "company": "Roper Technologies",
+    "ticker": "ROP",
+    "price": 452.05,
+    "yearly_dividend": 3.64,
+    "notes": ""
+  },
+  {
+    "rank": 124,
+    "bought": false,
+    "company": "Walmart",
+    "ticker": "WMT",
+    "price": 124.47,
+    "yearly_dividend": 0.99,
+    "notes": ""
+  },
+  {
+    "rank": 125,
+    "bought": false,
+    "company": "Expeditors",
+    "ticker": "EXPD",
+    "price": 202.86,
+    "yearly_dividend": 1.54,
+    "notes": ""
+  },
+  {
+    "rank": 126,
+    "bought": false,
+    "company": "Cardinal Health",
+    "ticker": "CAH",
+    "price": 278.79,
+    "yearly_dividend": 2.06,
+    "notes": ""
+  },
+  {
+    "rank": 127,
+    "bought": false,
+    "company": "W.W. Grainger",
+    "ticker": "GWW",
+    "price": 1431.3,
+    "yearly_dividend": 9.96,
+    "notes": ""
+  },
+  {
+    "rank": 128,
+    "bought": false,
+    "company": "Broadcom",
+    "ticker": "AVGO",
+    "price": 396.79,
+    "yearly_dividend": 2.6,
+    "notes": ""
+  },
+  {
+    "rank": 129,
+    "bought": false,
+    "company": "Visa",
+    "ticker": "V",
+    "price": 448.07,
+    "yearly_dividend": 2.68,
+    "notes": ""
+  },
+  {
+    "rank": 130,
+    "bought": false,
+    "company": "Mastercard",
+    "ticker": "MA",
+    "price": 684.94,
+    "yearly_dividend": 3.48,
+    "notes": ""
+  },
+  {
+    "rank": 131,
+    "bought": false,
+    "company": "West Pharmaceutical",
+    "ticker": "WST",
+    "price": 383.02,
+    "yearly_dividend": 0.88,
+    "notes": ""
+  }
+]

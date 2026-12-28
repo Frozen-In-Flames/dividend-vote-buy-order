@@ -1,0 +1,20 @@
+[
+  {
+    "date": "Friday, 4:18 PM",
+    "action": "Buy",
+    "status": "Scheduled",
+    "broker": "Cash App",
+    "order_type": "Market buy",
+    "transaction": "1zg1xms",
+    "ticker": "GOOGL",
+    "cash_amount": 14.0,
+    "fees": 0.0,
+    "share_price": 293.04,
+    "shares": 0.04778,
+    "realized_gain_loss": 0.0,
+    "dividend_received": 0.0,
+    "notes": "Scheduled fractional buy (next market open 9:30 AM ET); update exact fill price & shares once executed.",
+    "funding_source": "Personal / Cash App",
+    "withdrawal_id": ""
+  }
+]
