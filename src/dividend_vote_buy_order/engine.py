@@ -114,7 +114,7 @@ def summary(stocks, ledger):
         "est_annual_dividend_income": round(sum(r["est_annual_dividend"] for r in h), 8),
     }
 
-ROYALTY_TYPES = ["streaming","youtube_ads","youtube_premium","downloads","sync","mechanical","performance_pro","neighboring_rights","ugc_content_id","physical","licensing","ghostwriting_production","sample_preset_instrument_sales","label_revenue","amazon_kindle","book","print","audiobook"]
+ROYALTY_TYPES = ["streaming","video_ads","video_premium","downloads","sync","mechanical","performance_pro","neighboring_rights","ugc_content_id","physical","licensing","ghostwriting_production","sample_preset_instrument_sales","label_revenue","ebook_publishing","book","print","audiobook"]
 
 def _royalty_slug(entry):
     src = (entry.funding_source or "").strip()
@@ -172,3 +172,47 @@ def export_holdings(stocks, ledger, csv_path, json_path):
         w = csv.DictWriter(f, fieldnames=rows[0].keys()); w.writeheader(); w.writerows(rows)
     Path(json_path).write_text(json.dumps(rows, indent=2) + "\n")
     return rows
+
+def current_holdings(stocks, ledger):
+    """Only positions actually held or scheduled; never sells, hold for life."""
+    return [r for r in holdings(stocks, ledger)
+            if r["shares_owned_complete"] > 0 or r["scheduled_shares"] > 0]
+
+def recommended_purchases(stocks, ledger, budget=None, limit=25):
+    """Next full-share voting targets.
+
+    Goal: reach one full (voting) share as fast as possible, hold for
+    life, never sell. Score balances the two stated drivers:
+        score = dividend yield / cost_to_one_full_share
+    so a lower cost to vote and a higher yield both rank higher.
+    cost_to_one_full_share credits fractional shares already held or
+    scheduled (top-up cost), otherwise it is the full share price.
+    Ties break by lower cost, then higher yield, then rank.
+    Voting-ready tickers (>=1 complete share) are excluded: the vote
+    is already gained. No prices are invented; dated input prices only.
+    """
+    held = {r["ticker"]: r for r in holdings(stocks, ledger)}
+    out = []
+    for s in stocks:
+        r = held[s.ticker]
+        if r["shares_owned_complete"] >= 1:
+            continue
+        total = r["shares_owned_complete"] + r["scheduled_shares"]
+        remaining = max(0.0, 1.0 - total)
+        cost = remaining * s.price
+        if cost <= 0:
+            continue
+        out.append({
+            "ticker": s.ticker, "company": s.company, "rank": s.rank,
+            "price": s.price, "yearly_dividend": s.yearly_dividend,
+            "yield": s.yield_, "shares_held_or_scheduled": total,
+            "shares_to_full": remaining, "cost_to_full_share": round(cost, 4),
+            "score": s.yield_ / cost,
+            "affordable": (budget is not None and cost <= budget),
+            "voting_goal_status": r["voting_goal_status"],
+            "source": s.source, "as_of": s.as_of, "notes": s.notes,
+        })
+    out.sort(key=lambda x: (-x["score"], x["cost_to_full_share"], -x["yield"], x["rank"]))
+    for i, row in enumerate(out, 1):
+        row["recommendation_rank"] = i
+    return out[:limit] if limit else out

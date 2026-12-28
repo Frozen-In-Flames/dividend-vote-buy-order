@@ -1,7 +1,7 @@
 slug,name,earnings,status,reporting_period
 streaming,Streaming royalties,61.43,known,November 2025 thru November 2026
-youtube_ads,YouTube ads royalties,,unknown,
-youtube_premium,YouTube Premium royalties,,unknown,
+video_ads,Video ads royalties,,unknown,
+video_premium,Video premium royalties,,unknown,
 downloads,Download royalties,,unknown,
 sync,Sync royalties,,unknown,
 mechanical,Mechanical royalties,,unknown,
@@ -13,7 +13,7 @@ licensing,Licensing royalties,,unknown,
 ghostwriting_production,Ghostwriting / production royalties,,unknown,
 sample_preset_instrument_sales,Sample / preset / instrument sales,,unknown,
 label_revenue,Label revenue,,unknown,
-amazon_kindle,Amazon Kindle royalties,,delayed_unknown,
+ebook_publishing,Ebook publishing royalties,,delayed_unknown,
 book,Book royalties,,unknown,
 print,Print royalties,,unknown,
 audiobook,Audiobook royalties,,unknown,

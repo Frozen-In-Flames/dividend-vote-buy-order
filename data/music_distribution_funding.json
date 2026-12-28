@@ -1,7 +1,7 @@
 {
   "reporting_period": "November 2025 thru November 2026",
   "earnings_known": 61.43,
-  "source_note": "Known streaming/distribution earnings $61.43; other royalty types unknown or delayed, amounts not invented and not treated as zero earned.",
+  "source_note": "Known streaming/distribution earnings $61.43; withdrawal MD-001 pending gross $61.43 minus $1.12 payout fee, expected net $60.31 not yet received. Cash on hand spent ($0). Other royalty types unknown or delayed, amounts not invented.",
   "royalty_types": [
     {
       "slug": "streaming",
@@ -9,19 +9,32 @@
       "earnings": 61.43,
       "status": "known",
       "reporting_period": "November 2025 thru November 2026",
-      "withdrawals": []
+      "withdrawals": [
+        {
+          "withdrawal_id": "MD-001",
+          "royalty_type": "streaming",
+          "date_initiated": "2026-12-27",
+          "date_received": null,
+          "period_covered": "November 2025 thru November 2026",
+          "status": "Pending",
+          "payout_method": "ACH",
+          "gross_amount": 61.43,
+          "payout_fees": 1.12,
+          "notes": "Withdrawal requested; payout pending, not cash in hand. Cash on hand spent."
+        }
+      ]
     },
     {
-      "slug": "youtube_ads",
-      "name": "YouTube ads royalties",
+      "slug": "video_ads",
+      "name": "Video ads royalties",
       "earnings": null,
       "status": "unknown",
       "reporting_period": null,
       "withdrawals": []
     },
     {
-      "slug": "youtube_premium",
-      "name": "YouTube Premium royalties",
+      "slug": "video_premium",
+      "name": "Video premium royalties",
       "earnings": null,
       "status": "unknown",
       "reporting_period": null,
@@ -116,8 +129,8 @@
       "withdrawals": []
     },
     {
-      "slug": "amazon_kindle",
-      "name": "Amazon Kindle royalties",
+      "slug": "ebook_publishing",
+      "name": "Ebook publishing royalties",
       "earnings": null,
       "status": "delayed_unknown",
       "reporting_period": null,
@@ -148,5 +161,6 @@
       "withdrawals": []
     }
   ],
-  "withdrawals": []
+  "withdrawals": [],
+  "cash_on_hand": 0.0
 }

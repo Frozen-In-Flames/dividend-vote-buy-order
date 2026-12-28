@@ -33,10 +33,10 @@ class SheetParity(unittest.TestCase):
         self.assertAlmostEqual(self.h["GOOGL"]["est_annual_dividend"],0.0420464,places=7)
     def test_music_distribution_funding(self):
         d=music_distribution_summary(self.fund,self.ledger,self.stocks)
-        self.assertEqual(d["earnings"],61.43); self.assertEqual(d["available"],61.43); self.assertEqual(d["by_royalty_type"]["streaming"]["earnings"],61.43)
-        self.assertIsNone(d["by_royalty_type"]["amazon_kindle"]["earnings"])
+        self.assertEqual(d["earnings"],61.43); self.assertEqual(d["available"],0); self.assertEqual(d["by_royalty_type"]["streaming"]["earnings"],61.43)
+        self.assertIsNone(d["by_royalty_type"]["ebook_publishing"]["earnings"])
         self.assertEqual(set(d["by_royalty_type"]),set(ROYALTY_TYPES))
-        self.assertEqual(d["allocated_to_stocks"],0); self.assertEqual(d["withdrawals"],[])
+        self.assertEqual(d["allocated_to_stocks"],0); self.assertEqual(len(d["withdrawals"]),1); self.assertEqual(d["withdrawals"][0]["status"],"Pending"); self.assertAlmostEqual(d["withdrawals"][0]["net_received"],60.31); self.assertEqual(d["net_cash_received"],0)
     def test_csv_json_parity(self):
         self.assertEqual(load_stocks(D/"stocks.csv"),self.stocks)
         self.assertEqual(load_ledger(D/"ledger.csv"),self.ledger)
@@ -54,4 +54,31 @@ class SheetParity(unittest.TestCase):
         d=music_distribution_summary(dk,led,stocks)
         self.assertAlmostEqual(d["net_cash_received"],60.31); self.assertEqual(d["allocated_to_stocks"],20)
         self.assertAlmostEqual(d["withdrawals"][0]["remaining_cash"],40.31)
+    def test_recommended_full_share_voting(self):
+        recs=recommended_purchases(self.stocks,self.ledger,budget=60.31,limit=25)
+        self.assertEqual(len(recs),25)
+        scores=[r["score"] for r in recs]; self.assertEqual(scores,sorted(scores,reverse=True))
+        self.assertTrue(all(r["cost_to_full_share"]>0 and r["yield"]>0 for r in recs))
+        self.assertTrue(all(abs(r["score"]-r["yield"]/r["cost_to_full_share"])<1e-12 for r in recs))
+        # current portfolio: only GOOGL fractional scheduled, cash spent, pending net budget
+        cur=current_holdings(self.stocks,self.ledger)
+        self.assertEqual([r["ticker"] for r in cur],["GOOGL"])
+        self.assertEqual(cur[0]["scheduled_shares"],0.04778)
+        googl=[r for r in recommended_purchases(self.stocks,self.ledger,limit=0) if r["ticker"]=="GOOGL"][0]
+        self.assertAlmostEqual(googl["shares_to_full"],1-0.04778)
+        self.assertAlmostEqual(googl["cost_to_full_share"],round((1-0.04778)*292.91,4))
+        self.assertFalse(googl["affordable"] if "affordable" in googl else False)
+        # voting-ready excluded, never-sell: a complete full share leaves recommendations
+        led=[LedgerEntry("d","Buy","Complete","broker","Market buy","x",recs[0]["ticker"],recs[0]["price"],0,recs[0]["price"],1.0)]
+        self.assertNotIn(recs[0]["ticker"],[r["ticker"] for r in recommended_purchases(self.stocks,led,limit=0)])
+    def test_demo_generated_no_brand_funding(self):
+        import subprocess,sys
+        subprocess.run([sys.executable,"scripts/build_demo.py"],cwd=ROOT,check=True,capture_output=True)
+        html=(ROOT/"docs/index.html").read_text(); data=json.loads((ROOT/"docs/data.json").read_text())
+        self.assertIn("Current holdings",html); self.assertIn("Next recommended",html)
+        self.assertEqual(data["current_holdings"][0]["ticker"],"GOOGL")
+        self.assertEqual(data["portfolio"]["cash_on_hand"],0.0)
+        self.assertEqual(data["portfolio"]["pending_expected_net"],60.31)
+        for brand in ("Distro"+"Kid","Ama"+"zon","Kind"+"le","You"+"Tube"):
+            self.assertNotIn(brand,html); self.assertNotIn(brand,json.dumps(data["music_distribution"]))
 if __name__=="__main__": unittest.main()
