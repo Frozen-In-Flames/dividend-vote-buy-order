@@ -73,7 +73,7 @@ def build_workbook(path):
     for h in current_holdings(stocks,ledger): ws.append([h["ticker"],h["company"],h["shares_owned_complete"],h["scheduled_shares"],h["total_invested"],round(h["market_value"],4),round(h["est_annual_dividend"],6),h["voting_eligibility"]+" ("+h["voting_goal_status"]+")"])
     ws=wb.create_sheet("Next Purchases")
     pend=pending_withdrawal_summary(fund)
-    ws.append(["Cash on hand",fund.get("cash_on_hand",0.0),"spent"]); ws.append(["Pending music distribution withdrawal gross",pend["pending_withdrawal_gross"],f"minus {pend['pending_payout_fees']} fee = {pend['pending_expected_net']} expected net, not yet received"])
+    ws.append(["Cash on hand",fund.get("cash_on_hand",0.0),"Dec 29, 2026 snapshot"]); ws.append(["Pending music distribution withdrawal gross",pend["pending_withdrawal_gross"],f"minus {pend['pending_payout_fees']} fee = {pend['pending_expected_net']} expected net, not yet received"])
     ws.append(["Score","yield / cost to one full share"]); ws.append([])
     ws.append(["Recommendation rank","Ticker","Company","Cost to 1 full share","Yield","Yearly dividend","Score","Affordable at pending net"])
     for r in recommended_purchases(stocks,ledger,budget=pend["pending_expected_net"],limit=100):
@@ -87,7 +87,7 @@ def build_workbook(path):
     ws.append([]); ws.append(["Source-to-purchase trace"])
     ws.append(["Amount","Source","Route","Ticker","Status","Transaction","Shares","Share price","Notes"])
     for x in d.get("source_trace",[]): ws.append([x.get("amount"),x.get("source"),x.get("route"),x.get("ticker"),x.get("status"),x.get("transaction"),x.get("shares"),x.get("share_price"),x.get("notes")])
-    ws.append(["Source trace total",d.get("source_trace_total"),"Production Consultations / ghostwriting production, spent through Personal / Cash App on GOOGL; cash on hand $0"])
+    ws.append(["Source trace total",d.get("source_trace_total"),"Production Consultations / ghostwriting production, spent through Personal / Cash App on GOOGL; cash balance $0.05 Dec 29, 2026"])
     ws=wb.create_sheet("Sync")
     ws.append(["Repo","https://github.com/Frozen-In-Flames/dividend-vote-buy-order"])
     ws.append(["Live demo","https://frozen-in-flames.github.io/dividend-vote-buy-order/"])

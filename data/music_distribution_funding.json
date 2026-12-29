@@ -1,7 +1,7 @@
 {
   "reporting_period": "November 2025 thru November 2026",
   "earnings_known": 75.43,
-  "source_note": "Known streaming/distribution earnings $61.43; withdrawal MD-001 pending gross $61.43 minus $1.12 payout fee, expected net $60.31 not yet received. Production Consultations known $14.00 from producing for someone else, spent through Personal / Cash App on GOOGL (source to purchase tracked, counted once). Cash on hand spent ($0). Other royalty types unknown or delayed, amounts not invented.",
+  "source_note": "Known streaming/distribution earnings $61.43; withdrawal MD-001 pending gross $61.43 minus $1.12 payout fee, expected net $60.31 not yet received. Production Consultations known $14.00 from producing for someone else, spent through Personal / Cash App on GOOGL (source to purchase tracked, counted once). Cash balance $0.05 on Dec 29, 2026. Other royalty types unknown or delayed, amounts not invented.",
   "royalty_types": [
     {
       "slug": "streaming",
@@ -20,7 +20,7 @@
           "payout_method": "ACH",
           "gross_amount": 61.43,
           "payout_fees": 1.12,
-          "notes": "Withdrawal requested; payout pending, not cash in hand. Cash on hand spent."
+          "notes": "Withdrawal requested; payout pending, not cash in hand. Cash balance $0.05 on Dec 29, 2026."
         }
       ]
     },
@@ -177,25 +177,25 @@
           "payout_method": "Personal / Cash App",
           "gross_amount": 14.0,
           "payout_fees": 0.0,
-          "notes": "$14.00 came from producing for someone else (Production Consultations / ghostwriting production); spent through Personal / Cash App on GOOGL. Cash on hand spent ($0). Counted once under Production Consultations; ghostwriting/production type remains unknown to avoid double-counting."
+          "notes": "$14.00 came from producing for someone else (Production Consultations / ghostwriting production); spent through Personal / Cash App on GOOGL. Cash balance $0.05 on Dec 29, 2026. Counted once under Production Consultations; ghostwriting/production type remains unknown to avoid double-counting."
         }
       ]
     }
   ],
   "withdrawals": [],
-  "cash_on_hand": 0.0,
+  "cash_on_hand": 0.05,
   "source_trace": [
     {
       "source": "Production Consultations / ghostwriting production (producing for someone else)",
       "amount": 14.0,
       "route": "Personal / Cash App",
-      "status": "spent_scheduled_buy",
+      "status": "spent_held_buy",
       "ticker": "GOOGL",
       "transaction": "1zg1xms",
       "shares": 0.04778,
       "share_price": 293.04,
       "withdrawal_id": "PC-001",
-      "notes": "Scheduled fractional buy (next market open 9:30 AM ET); update exact fill price & shares once executed. Source to purchase: $14.00 came from producing for someone else (Production Consultations / ghostwriting production), received/spent through Personal / Cash App (cash on hand spent, $0), spent on GOOGL."
+      "notes": "Fractional buy held. Dec 29, 2026 12:39 AM CST Cash App snapshot: $14.00 invested, $14.06 total value, +$0.06 gain (+0.43%); cash balance $0.05. Source to purchase: $14.00 came from producing for someone else (Production Consultations / ghostwriting production), received/spent through Personal / Cash App, spent on GOOGL."
     }
   ]
 }

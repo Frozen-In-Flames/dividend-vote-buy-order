@@ -2,7 +2,7 @@
   {
     "date": "Friday, 4:18 PM",
     "action": "Buy",
-    "status": "Scheduled",
+    "status": "Complete",
     "broker": "Cash App",
     "order_type": "Market buy",
     "transaction": "1zg1xms",
@@ -13,7 +13,7 @@
     "shares": 0.04778,
     "realized_gain_loss": 0.0,
     "dividend_received": 0.0,
-    "notes": "Scheduled fractional buy (next market open 9:30 AM ET); update exact fill price & shares once executed. Source to purchase: $14.00 came from producing for someone else (Production Consultations / ghostwriting production), received/spent through Personal / Cash App (cash on hand spent, $0), spent on GOOGL.",
+    "notes": "Fractional buy held. Dec 29, 2026 12:39 AM CST Cash App snapshot: $14.00 invested, $14.06 total value, +$0.06 gain (+0.43%); cash balance $0.05. Source to purchase: $14.00 came from producing for someone else (Production Consultations / ghostwriting production), received/spent through Personal / Cash App, spent on GOOGL.",
     "funding_source": "music_distribution:production_consultations",
     "withdrawal_id": "PC-001"
   }

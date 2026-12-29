@@ -53,7 +53,7 @@ Production Consultations known: $14.00 from producing for someone else
 Personal / Cash App on GOOGL. Source to purchase is tracked in the
 ledger, live demo, and spreadsheet, counted once under Production
 Consultations (ghostwriting/production remains unknown to avoid
-double-counting). Cash on hand spent ($0).
+double-counting). Cash balance $0.05 on Dec 29, 2026.
 
 Known: streaming/distribution $61.43 (Nov 2025 thru Nov 2026), withdrawal pending (see Live demo section). Every
 other type is `unknown` (ebook publishing `delayed_unknown`) with earnings
@@ -67,7 +67,7 @@ stocks, market value, and estimated dividends are auditable separately.
 - `data/stocks.csv` / `stocks.json` — 1,752 stocks with source/date.
 - `data/universe.json` — universe method, sources, exclusions, limits.
 - `data/ledger.csv` / `ledger.json` — trades; seed GOOGL $14.00
-  scheduled fractional buy, 0.04778 shares at $293.04, funding
+  fractional buy held, 0.04778 shares at $293.04; Dec 29, 2026 value $14.06, gain +$0.06 (+0.43%), funding
   source Production Consultations (producing for someone else),
   spent through Personal / Cash App.
 - `data/holdings.csv` / `holdings.json` — generated rollup and voting
@@ -103,8 +103,8 @@ Recommendation score (`recommended_purchases()` in the engine):
 higher yield both rank higher. Fractional shares already held or
 scheduled are credited (top-up cost); voting-ready tickers are excluded.
 
-Current portfolio basis (not generic): GOOGL $14.00 scheduled fractional
-buy, 0.04778 shares; cash on hand spent ($0); music distribution
+Current portfolio basis (not generic): GOOGL $14.00 invested fractional
+buy held, 0.04778 shares, $14.06 value, +$0.06 (+0.43%); cash balance $0.05; music distribution
 withdrawal MD-001 pending, $61.43 gross minus $1.12 payout fee =
 $60.31 expected net, not yet received. Demo budget defaults to that
 pending expected net and counts how many full-share votes it buys in

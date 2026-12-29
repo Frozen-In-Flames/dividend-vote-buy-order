@@ -22,12 +22,12 @@ class SheetParity(unittest.TestCase):
         self.assertEqual(self.s["cost_one_share_each"],round(self.s["original_131_subtotal"]+self.s["appended_subtotal"],2))
     def test_next_buy_and_voting(self):
         self.assertEqual(self.s["next_to_buy"],"GOOGL"); self.assertEqual(self.s["voting_ready_count"],0)
-        self.assertEqual(self.h["GOOGL"]["voting_goal_status"],"Scheduled")
+        self.assertEqual(self.h["GOOGL"]["voting_goal_status"],"Building")
         self.assertEqual(self.h["MSFT"]["voting_goal_status"],"Not Started")
     def test_googl_scheduled_ledger(self):
         self.assertEqual(len(self.ledger),1); e=self.ledger[0]
-        self.assertEqual((e.ticker,e.status,e.cash_amount,e.shares),("GOOGL","Scheduled",14.0,0.04778))
-        self.assertEqual(self.s["scheduled_pending"],14.0); self.assertEqual(self.s["total_invested_complete"],0)
+        self.assertEqual((e.ticker,e.status,e.cash_amount,e.shares),("GOOGL","Complete",14.0,0.04778))
+        self.assertEqual(self.s["scheduled_pending"],0); self.assertEqual(self.s["total_invested_complete"],14.0); self.assertEqual(round(self.s["current_portfolio_value"],2),14.06); self.assertEqual(round(self.s["unrealized_gain_loss"],2),0.06)
         self.assertAlmostEqual(self.h["GOOGL"]["market_value"],0.04778*self.stocks[0].price,places=7)
         self.assertAlmostEqual(self.h["GOOGL"]["est_annual_dividend"],0.04778*self.stocks[0].yearly_dividend,places=7)
     def test_music_distribution_funding(self):
@@ -72,7 +72,7 @@ class SheetParity(unittest.TestCase):
         # current portfolio: only GOOGL fractional scheduled, cash spent, pending net budget
         cur=current_holdings(self.stocks,self.ledger)
         self.assertEqual([r["ticker"] for r in cur],["GOOGL"])
-        self.assertEqual(cur[0]["scheduled_shares"],0.04778)
+        self.assertEqual(cur[0]["shares_owned_complete"],0.04778); self.assertEqual(cur[0]["scheduled_shares"],0); self.assertAlmostEqual(cur[0]["market_value"],14.06,places=2)
         googl=[r for r in recommended_purchases(self.stocks,self.ledger,limit=0) if r["ticker"]=="GOOGL"][0]
         self.assertAlmostEqual(googl["shares_to_full"],1-0.04778)
         self.assertAlmostEqual(googl["cost_to_full_share"],round((1-0.04778)*self.stocks[0].price,4))
@@ -88,7 +88,7 @@ class SheetParity(unittest.TestCase):
         self.assertEqual(data["ledger"][0]["cash_amount"],14.0); self.assertEqual(data["ledger"][0]["funding_source"],"music_distribution:production_consultations")
         self.assertIn("production_consultations",data["music_distribution"]["by_royalty_type"])
         self.assertEqual(data["current_holdings"][0]["ticker"],"GOOGL")
-        self.assertEqual(data["portfolio"]["cash_on_hand"],0.0)
+        self.assertEqual(data["portfolio"]["cash_on_hand"],0.05)
         self.assertEqual(data["portfolio"]["pending_expected_net"],60.31)
         for brand in ("Distro"+"Kid","Ama"+"zon","Kind"+"le","You"+"Tube"):
             self.assertNotIn(brand,html); self.assertNotIn(brand,json.dumps(data["music_distribution"]))
