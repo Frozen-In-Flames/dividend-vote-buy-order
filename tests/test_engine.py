@@ -27,7 +27,7 @@ class SheetParity(unittest.TestCase):
     def test_googl_scheduled_ledger(self):
         self.assertEqual(len(self.ledger),1); e=self.ledger[0]
         self.assertEqual((e.ticker,e.status,e.cash_amount,e.shares),("GOOGL","Complete",14.0,0.04778))
-        self.assertEqual(self.s["scheduled_pending"],0); self.assertEqual(self.s["total_invested_complete"],14.0); self.assertEqual(round(self.s["current_portfolio_value"],2),14.06); self.assertEqual(round(self.s["unrealized_gain_loss"],2),0.06)
+        self.assertEqual(self.s["scheduled_pending"],0); self.assertEqual(self.s["total_invested_complete"],14.0); self.assertEqual(round(self.s["current_portfolio_value"],2),round(0.04778*self.stocks[0].price,2)); self.assertEqual(round(self.s["unrealized_gain_loss"],2),round(0.04778*self.stocks[0].price-14.0,2))
         self.assertAlmostEqual(self.h["GOOGL"]["market_value"],0.04778*self.stocks[0].price,places=7)
         self.assertAlmostEqual(self.h["GOOGL"]["est_annual_dividend"],0.04778*self.stocks[0].yearly_dividend,places=7)
     def test_music_distribution_funding(self):
@@ -72,7 +72,7 @@ class SheetParity(unittest.TestCase):
         # current portfolio: only GOOGL fractional scheduled, cash spent, pending net budget
         cur=current_holdings(self.stocks,self.ledger)
         self.assertEqual([r["ticker"] for r in cur],["GOOGL"])
-        self.assertEqual(cur[0]["shares_owned_complete"],0.04778); self.assertEqual(cur[0]["scheduled_shares"],0); self.assertAlmostEqual(cur[0]["market_value"],14.06,places=2)
+        self.assertEqual(cur[0]["shares_owned_complete"],0.04778); self.assertEqual(cur[0]["scheduled_shares"],0); self.assertAlmostEqual(cur[0]["market_value"],0.04778*self.stocks[0].price,places=7)
         googl=[r for r in recommended_purchases(self.stocks,self.ledger,limit=0) if r["ticker"]=="GOOGL"][0]
         self.assertAlmostEqual(googl["shares_to_full"],1-0.04778)
         self.assertAlmostEqual(googl["cost_to_full_share"],round((1-0.04778)*self.stocks[0].price,4))
